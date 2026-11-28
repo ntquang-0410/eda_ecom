@@ -150,3 +150,16 @@ Không thể hoàn tất trong một phiên; registry + runner cho phép chạy 
   "B thua vì ít epoch" được xác nhận một phần; run-variance vẫn còn.
 - Provenance của cell mới: pass (adapter_final, md5 d789811f…, kernel `nadsa091/tiki-nllb-b-sub4842-s42`).
 - acc01 (EcomGPT v2) và acc02 (4B v5) đã chạy **>30 phút** — qua mốc OOM T4 (~14 phút) ⇒ đã nhận L4 24 GB.
+
+## 14. Cập nhật 19:10 UTC 28/11 — acc03 chạy tiếp NLLB seed 7
+
+- acc03 (nadsa091) đã xong NLLB seed 42 + scoring ⇒ slot trống; đã push
+  `nadsa091/tiki-nllb-b-sub4842-s7` (sample seed 7, **không resume ckpt** của seed 42) → RUNNING.
+- acc01 EcomGPT và acc02 4B đã chạy **>2 h 15 phút** (qua xa mốc OOM T4 ~14 phút) ⇒ chắc chắn trên L4 24 GB.
+- ETA: EcomGPT ~20:00–20:30; NLLB seed 7 ~23:00; 4B sẽ chạm trần 12 h ~04:50 và cần resume từ ckpt.
+- Đúng 1 kernel/account:
+  | Account | Kernel | Nội dung |
+  |---|---|---|
+  | nguynthanhquang | tiki-ecomgpt-b-natural-lr5e5-resume | EcomGPT lr5e-5 resume 125 |
+  | anhtamxinhdep | tiki-m4b-a-s2024-1792 | 4B A seed2024 @1792 |
+  | nadsa091 | tiki-nllb-b-sub4842-s7 | NLLB B subsample seed 7 |
