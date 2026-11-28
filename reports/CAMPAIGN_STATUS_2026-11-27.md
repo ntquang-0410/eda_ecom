@@ -134,3 +134,19 @@ Không thể hoàn tất trong một phiên; registry + runner cho phép chạy 
 - Đã sửa: thêm `competition_sources: gemma-4-developer-agent` (+ `docker_image` BYOD cho 4B) để xin đúng **L4 24 GB**;
   EcomGPT hạ `--micro-batch 1` cho chắc. Cả hai đã push lại và RUNNING.
 - Nếu sau ~20 phút vẫn RUNNING (không OOM ở phút 14) ⇒ đã thực sự nhận L4.
+
+## 13. Kết quả NLLB B subsample (seed 42) + trạng thái 17:25 UTC
+
+- **NLLB B subsample 4,842M — COMPLETE**: 500 step (resume 100), 315 phút trên T4, hyp 1.500 dòng,
+  **0 rỗng**; adapter_final đã tải về.
+- Điểm 858 (zero-fill): **COMET-da 0,6286 / COMET-QE −0,5326**, coverage 100%.
+- So sánh (cùng seed 42, cùng budget 4M):
+  | Tập B | Epoch @4M | COMET-da |
+  |---|---:|---:|
+  | B đầy đủ (15,71 M token) | 0,26 | 0,5494 |
+  | **B subsample (4,842 M)** | **0,83** | **0,6286** |
+  | B đầy đủ, seed 7 | 0,26 | 0,6382 |
+  → Cân bằng epoch kéo seed 42 từ 0,5494 lên 0,6286 (+0,079), sát seed 7 (0,6382) ⇒ giả thuyết
+  "B thua vì ít epoch" được xác nhận một phần; run-variance vẫn còn.
+- Provenance của cell mới: pass (adapter_final, md5 d789811f…, kernel `nadsa091/tiki-nllb-b-sub4842-s42`).
+- acc01 (EcomGPT v2) và acc02 (4B v5) đã chạy **>30 phút** — qua mốc OOM T4 (~14 phút) ⇒ đã nhận L4 24 GB.
