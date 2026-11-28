@@ -26,6 +26,7 @@ Human eval Tiki: **MISSING** (chưa có file annotation).
 | Moses A | 42 | 1 | 0.7862 | 100.0% | — | 100.0% | 42.48 | 44.82 |
 | EcomGPT-7B B-balanced | 42 | 1 | 0.7634 | 100.0% | — | 97.1% | 31.10 | 33.86 |
 | NLLB-600M A | 7,42 | 2 | 0.6324 ± 0.0029 | 100.0% | — | 100.0% | 18.43 | 24.31 |
+| nllb_b_sub4842 | 42 | 1 | 0.6286 | 100.0% | -0.5326 | 100.0% | 18.32 | 25.03 |
 | NLLB-600M B | 7,42 | 2 | 0.5938 ± 0.0628 | 99.8% | — | 99.8% | 15.41 | 22.94 |
 | OpenNMT A | 42 | 1 | 0.3488 | 100.0% | — | 100.0% | 1.26 | 1.86 |
 | OpenNMT B-natural | 42 | 1 | 0.3387 | 100.0% | — | 100.0% | 0.95 | 1.30 |
@@ -50,6 +51,7 @@ Human eval Tiki: **MISSING** (chưa có file annotation).
 | Moses A | 0.7694 | 0.7862 | -0.3418 | -0.2475 |
 | EcomGPT-7B B-balanced | 0.7261 | 0.7634 | -0.1897 | -0.1387 |
 | NLLB-600M A | 0.5960 | 0.6324 | -0.6659 | -0.5502 |
+| nllb_b_sub4842 | 0.6022 | 0.6286 | -0.6592 | -0.5326 |
 | NLLB-600M B | 0.5710 | 0.5938 | -0.7149 | -0.6036 |
 | OpenNMT A | 0.3421 | 0.3488 | -1.4814 | -1.4138 |
 | OpenNMT B-natural | 0.3433 | 0.3387 | -1.4326 | -1.4059 |
@@ -84,7 +86,7 @@ Human eval Tiki: **MISSING** (chưa có file annotation).
 
 ## 3. Vi phạm / khoảng trống so với policy
 
-- **Seed:** 17/17 cell có <5 seed. Các cell đã có ≥2 seed: Qwen3-4B A-natural (3), Qwen3-4B B-balanced (2), NLLB-600M A (2), NLLB-600M B (2).
+- **Seed:** 18/18 cell có <5 seed. Các cell đã có ≥2 seed: Qwen3-4B A-natural (3), Qwen3-4B B-balanced (2), NLLB-600M A (2), NLLB-600M B (2).
 - **Thiếu score từng dòng:** không còn cell nào.
 - **Coverage <100%:** 9 cell (Qwen 98,6% do 9 description dài; EcomGPT B 97,1%; NLLB B 99,8%) — đã zero-fill, chi tiết trong artefact.
 - **Human eval Tiki:** chưa có; bảng xếp hạng hiện chỉ dựa COMET-da 1688.

@@ -1,0 +1,36 @@
+{
+  "model": "NLLB-600M",
+  "commit_hash": "f83f25ce23a2ae26369be2b4eb59e28b7cf7f288",
+  "config_hash": "bbb824614f847908",
+  "token_budget": 4841703,
+  "adapter_path": null,
+  "base_model": null,
+  "source": "score_canonical",
+  "note": "B subsample 4,842M token, 500 step (resume 100), Kaggle L4",
+  "cell": "nllb_b_sub4842",
+  "seed": 42,
+  "eval_index": "data/cleaned/eval_paired_858.parquet",
+  "eval_index_hash": "9bb7df86899a93156ed6aad56313f764b11ec48abc425c04e2a3e6edc3a62fd6",
+  "n_rows": 858,
+  "coverage": {
+    "1688": 1.0,
+    "tiki": 1.0
+  },
+  "missing_scores": {
+    "1688": 0,
+    "tiki": 0
+  },
+  "created_at": "2026-11-28T17:22:22Z",
+  "data": "B",
+  "recipe": "balanced_sub4842",
+  "adapter_provenance": {
+    "source": "kernel_output",
+    "dataset_ref": "nadsa091/tiki-nllb-b-sub4842-s42",
+    "adapter_name": "adapter_final",
+    "step": 500,
+    "local_file": "/tmp/final_nllb/out/adapter_final/adapter_model.safetensors",
+    "base_model": "facebook/nllb-200-distilled-600M",
+    "md5": "d789811f610bcf696c152c087dc67f13",
+    "recorded": true
+  }
+}
