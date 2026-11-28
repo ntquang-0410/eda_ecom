@@ -33,6 +33,56 @@ def log(msg: str) -> None:
     print(f"[{time.strftime('%H:%M:%S')}] {msg}", flush=True)
 
 
+def _commit_hash() -> str:
+    try:
+        import subprocess
+        return subprocess.check_output(["git", "-C", str(Path(__file__).resolve().parents[1]),
+                                        "rev-parse", "HEAD"], text=True).strip()
+    except Exception:
+        return "unknown"
+
+
+def _config_hash(payload: dict) -> str:
+    import hashlib
+    return hashlib.sha256(json.dumps(payload, sort_keys=True, default=str)
+                          .encode("utf-8")).hexdigest()[:16]
+
+
+def _write_manifest(out_dir: Path, args, name: str, info: dict) -> None:
+    import time
+    payload = {"dataset": args.dataset, "config": name, "seed": args.seed,
+               "tokens": args.tokens, "steps": args.steps, "lr": args.lr,
+               "micro_batch": args.micro_batch, "max_seq": args.max_seq,
+               "dtype": args.dtype, "init_adapter": args.init_adapter or None,
+               "start_step": args.start_step, "base_model": args.model}
+    import hashlib
+    final_adapter = out_dir / f"adapter_{name}_seed{args.seed}"
+    final_file = final_adapter / "adapter_model.safetensors"
+    md5 = None
+    if final_file.exists():
+        h = hashlib.md5()
+        with final_file.open("rb") as f:
+            for chunk in iter(lambda: f.read(1 << 20), b""):
+                h.update(chunk)
+        md5 = h.hexdigest()
+    man = {
+        "cell_config": payload, "config_hash": _config_hash(payload),
+        "commit_hash": _commit_hash(), "seed": args.seed,
+        "token_budget": args.tokens, "adapter_path": args.init_adapter or None,
+        "base_model": args.model, "finished_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "adapter_provenance": {
+            "source": "trained_in_run",
+            "init_adapter": args.init_adapter or None,
+            "final_adapter": str(final_adapter),
+            "step": args.steps,
+            "md5": md5,
+            "base_model": args.model,
+        },
+        "result": info,
+    }
+    (out_dir / f"run_manifest_{name}_seed{args.seed}.json").write_text(
+        json.dumps(man, ensure_ascii=False, indent=2), encoding="utf-8")
+
 def train_one(args, config_name: str, config: dict | None, seed: int,
               train: pd.DataFrame, tokenizer, eval_frame: pd.DataFrame,
               out_dir: Path) -> dict:
@@ -121,7 +171,8 @@ def train_one(args, config_name: str, config: dict | None, seed: int,
     model.save_pretrained(adapter)
 
     model.eval(); model.gradient_checkpointing_disable(); model.config.use_cache = True
-    records = generate_rows(model, tokenizer, eval_frame, 0, 1, "cuda", args.max_seq)
+    eval_max = args.eval_max_seq or args.max_seq
+    records = generate_rows(model, tokenizer, eval_frame, 0, 1, "cuda", eval_max, truncate=True)
     part = eval_frame[["eval_id", "dataset", "pair_type", "source", "reference"]].merge(
         pd.DataFrame(records), on="eval_id", how="left")
     part["hypothesis"] = part["hypothesis"].fillna("")
@@ -161,6 +212,8 @@ def main() -> int:
     ap.add_argument("--tokens", type=int, default=4_000_000)
     ap.add_argument("--steps", type=int, default=500)
     ap.add_argument("--max-seq", type=int, default=960)
+    ap.add_argument("--eval-max-seq", type=int, default=0,
+                    help="max_seq riêng cho eval (0 = dùng --max-seq); eval không lọc dòng dài")
     ap.add_argument("--micro-batch", type=int, default=4)
     ap.add_argument("--save-every", type=int, default=100)
     ap.add_argument("--init-adapter", default="", help="thư mục adapter để warm-start")
@@ -173,6 +226,10 @@ def main() -> int:
     data = Path(args.data_root)
     train = pd.read_parquet(data / f"processed_{args.dataset}/units.parquet")
     eval_frame = pd.read_parquet(data / f"eval_{args.dataset}.parquet")
+    if "product_id" in train.columns and "product_id" in eval_frame.columns:
+        leaked = set(train.product_id.astype(str)) & set(eval_frame.product_id.astype(str))
+        log(f"leak-check product_id: {len(leaked)} sản phẩm trùng train/eval")
+        assert not leaked, f"LEAK: {len(leaked)} product_id xuất hiện cả train và eval"
     meta = json.loads((data / f"meta_{args.dataset}.json").read_text(encoding="utf-8"))
     configs = meta["configs"]
     if args.configs:
@@ -189,7 +246,9 @@ def main() -> int:
     out = Path(args.out); out.mkdir(parents=True, exist_ok=True)
     results = []
     for name, cfg in configs.items():
-        results.append(train_one(args, name, cfg, args.seed, train, tokenizer, eval_frame, out))
+        info = train_one(args, name, cfg, args.seed, train, tokenizer, eval_frame, out)
+        results.append(info)
+        _write_manifest(out, args, name, info)
         (out / "summary.json").write_text(json.dumps(results, ensure_ascii=False, indent=2), encoding="utf-8")
     log(json.dumps(results, ensure_ascii=False, indent=2))
     return 0

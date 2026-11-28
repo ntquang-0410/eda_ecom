@@ -1,0 +1,35 @@
+{
+  "model": "EcomGPT-7B",
+  "data": "A",
+  "recipe": "balanced",
+  "commit_hash": "74234d855b44726058e2f0901a5a1716eefed758",
+  "config_hash": "218f135f3b2d2f05",
+  "token_budget": 4000000,
+  "adapter_path": "nguynthanhquang/ecomgpt-ckpt@500",
+  "source": "retrofit",
+  "note": "tái lập 24/11; ≈1,42M token hiệu dụng",
+  "cell": "ecomgpt_a_balanced",
+  "seed": 42,
+  "eval_index": "data/cleaned/eval_paired_858.parquet",
+  "eval_index_hash": "9bb7df86899a93156ed6aad56313f764b11ec48abc425c04e2a3e6edc3a62fd6",
+  "n_rows": 858,
+  "coverage": {
+    "1688": 1.0,
+    "tiki": 1.0
+  },
+  "missing_scores": {
+    "1688": 0,
+    "tiki": 0
+  },
+  "created_at": "2026-11-27T10:39:30Z",
+  "adapter_provenance": {
+    "source": "dataset",
+    "dataset_ref": "nguynthanhquang/ecomgpt-ckpt",
+    "adapter_name": "adapter_balanced_seed42",
+    "step": 500,
+    "local_file": "/tmp/dlq/ecomgpt-ckpt/adapter_model.safetensors",
+    "base_model": "damo/nlp_ecomgpt_multilingual-7B-ecom",
+    "md5": "428e6efb0baa7d3e7f07810fa6dcfff2",
+    "recorded": true
+  }
+}
