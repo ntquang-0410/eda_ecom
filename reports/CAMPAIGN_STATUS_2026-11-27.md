@@ -124,3 +124,13 @@ Không thể hoàn tất trong một phiên; registry + runner cho phép chạy 
   | nguynthanhquang | tiki-ecomgpt-b-natural-lr5e5-resume | EcomGPT resume 125 | ~03:30 |
   | anhtamxinhdep | tiki-m4b-a-s2024-1792 | 4B A seed2024 @1792 (L4) | ~12 h (có thể chỉ ~350 step, resume sau) |
   | nadsa091 | tiki-nllb-b-sub4842-s42 | NLLB B resume 100 | ~05:30 |
+
+## 12. Cập nhật 16:55 UTC 28/11 — NLLB xong; sửa lỗi cấp GPU
+
+- **NLLB B subsample seed 42: COMPLETE** (acc03/nadsa091): 500 step (resume 100 → 500), 315 phút,
+  hyp **1.500 dòng, 0 rỗng**, adapter_final đã lưu. Đang chạy kernel chấm COMET-da + QE trên T4.
+- **EcomGPT retry (acc01) và 4B 1792 (acc02) trước đó ERROR do OOM trên T4 14,56 GB** — Kaggle
+  **bỏ qua `machine_shape`** khi kernel không có `competition_sources`, âm thầm cấp T4.
+- Đã sửa: thêm `competition_sources: gemma-4-developer-agent` (+ `docker_image` BYOD cho 4B) để xin đúng **L4 24 GB**;
+  EcomGPT hạ `--micro-batch 1` cho chắc. Cả hai đã push lại và RUNNING.
+- Nếu sau ~20 phút vẫn RUNNING (không OOM ở phút 14) ⇒ đã thực sự nhận L4.
