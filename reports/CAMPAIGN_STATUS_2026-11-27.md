@@ -163,3 +163,14 @@ Không thể hoàn tất trong một phiên; registry + runner cho phép chạy 
   | nguynthanhquang | tiki-ecomgpt-b-natural-lr5e5-resume | EcomGPT lr5e-5 resume 125 |
   | anhtamxinhdep | tiki-m4b-a-s2024-1792 | 4B A seed2024 @1792 |
   | nadsa091 | tiki-nllb-b-sub4842-s7 | NLLB B subsample seed 7 |
+
+## 15. Cập nhật 04:10 UTC 29/11
+
+- **NLLB B subsample seed 7: COMPLETE** — 500 step, 352 phút, hyp 1.500 dòng, 0 rỗng; kernel chấm
+  COMET đã push (QUEUED).
+- **EcomGPT retry: train đã xong 500/500** (log tới step 500, adapter_final đã lưu) nhưng **OOM ở inference**
+  (generate batch 8 trên L4 22,03 GiB). Đã cứu adapter_final, upload dataset
+  `nguynthanhquang/ecomgpt-b-natural-lr5e5-final`, patch `--infer-batch` và chạy kernel **inference-only
+  batch 2** (`tiki-ecomgpt-b-natural-lr5e5-infer`) → RUNNING.
+- **4B 1792 seed 2024**: vẫn RUNNING, sẽ chạm trần 12 h lúc ~04:52 và cần resume từ ckpt.
+- 1 kernel/account vẫn giữ: acc01 = EcomGPT infer, acc02 = 4B, acc03 = scoring NLLB s7.
