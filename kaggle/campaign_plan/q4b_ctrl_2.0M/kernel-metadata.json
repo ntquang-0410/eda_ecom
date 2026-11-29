@@ -1,0 +1,24 @@
+{
+  "id": "trinhnhatanh/q4b-ctrl-2.0M-1792",
+  "title": "q4b_ctrl_2.0M",
+  "code_file": "k.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "trinhnhatanh/tiki-matrix-data",
+    "trinhnhatanh/tiki-matrix-tools-v2"
+  ],
+  "kernel_sources": [],
+  "model_sources": [
+    "qwen-lm/qwen-3/Transformers/4b/1"
+  ],
+  "competition_sources": [
+    "gemma-4-developer-agent"
+  ],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+  "machine_shape": "NvidiaL4"
+}

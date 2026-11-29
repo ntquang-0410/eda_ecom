@@ -1,0 +1,23 @@
+{
+  "id": "trinhnhatanh/tiki-nllb-bsub-s2024",
+  "title": "Tiki Nllb Bsub S2024",
+  "code_file": "k.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "trinhnhatanh/nllb-campaign-data",
+    "trinhnhatanh/tiki-matrix-tools-v2"
+  ],
+  "kernel_sources": [],
+  "model_sources": [
+    "amritha18/nllb-200-distilled-600m/Transformers/600m/1"
+  ],
+  "competition_sources": [
+    "gemma-4-developer-agent"
+  ],
+  "machine_shape": "NvidiaL4"
+}
