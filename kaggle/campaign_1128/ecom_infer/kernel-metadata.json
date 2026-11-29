@@ -1,0 +1,23 @@
+{
+  "id": "nguynthanhquang/tiki-ecomgpt-b-natural-lr5e5-infer",
+  "title": "Tiki Ecomgpt B Natural Lr5e5 Infer",
+  "code_file": "ecom_infer.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "nguynthanhquang/ecomgpt-7b",
+    "nguynthanhquang/tiki-matrix-data",
+    "nguynthanhquang/ecomgpt-b-natural-lr5e5-final",
+    "nguynthanhquang/tiki-matrix-tools-v2"
+  ],
+  "kernel_sources": [],
+  "model_sources": [],
+  "competition_sources": [
+    "gemma-4-developer-agent"
+  ],
+  "machine_shape": "NvidiaL4"
+}

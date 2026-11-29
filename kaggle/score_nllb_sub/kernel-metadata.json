@@ -1,0 +1,16 @@
+{
+  "id": "nadsa091/tiki-score-nllb-b-sub4842",
+  "title": "Tiki Score Nllb B Sub4842",
+  "code_file": "score.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "nadsa091/nllb-b-sub4842-hyp"
+  ],
+  "kernel_sources": [],
+  "model_sources": []
+}

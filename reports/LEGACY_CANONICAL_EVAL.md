@@ -15,7 +15,7 @@ Human eval Tiki: **MISSING** (chưa có file annotation).
 | Qwen3-8B B-balanced | 42 | 1 | 0.8572 | 100.0% | 0.0470 | 98.6% | 53.81 | 54.56 |
 | Qwen3-8B A-natural | 42 | 1 | 0.8567 | 100.0% | 0.0487 | 98.6% | 51.77 | 51.37 |
 | Qwen3-8B A-balanced | 42 | 1 | 0.8553 | 100.0% | — | 98.6% | 48.25 | 48.03 |
-| Qwen3-4B A-natural | 7,42,123 | 3 | 0.8542 ± 0.0037 | 100.0% | 0.0597 ± 0.0030 | 100.0% | 46.76 | 47.25 |
+| Qwen3-4B A-natural | 7,42,123,2024 | 4 | 0.8530 ± 0.0039 | 100.0% | 0.0580 ± 0.0043 | 100.0% | 46.72 | 47.17 |
 | Qwen3-8B B-natural | 42 | 1 | 0.8514 | 100.0% | 0.0576 | 98.6% | 51.67 | 52.26 |
 | Qwen3-4B A-balanced | 42 | 1 | 0.8477 | 100.0% | — | 98.6% | 46.27 | 46.79 |
 | Qwen3-4B B-balanced | 42,123 | 2 | 0.8475 ± 0.0006 | 100.0% | — | 98.6% | 50.66 | 51.83 |
@@ -25,6 +25,7 @@ Human eval Tiki: **MISSING** (chưa có file annotation).
 | Moses B | 42 | 1 | 0.8037 | 100.0% | — | 100.0% | 49.06 | 50.90 |
 | Moses A | 42 | 1 | 0.7862 | 100.0% | — | 100.0% | 42.48 | 44.82 |
 | EcomGPT-7B B-balanced | 42 | 1 | 0.7634 | 100.0% | — | 97.1% | 31.10 | 33.86 |
+| nllb_b_sub4842 | 7,42 | 2 | 0.6328 ± 0.0058 | 100.0% | -0.5297 ± 0.0042 | 100.0% | 18.05 | 24.96 |
 | NLLB-600M A | 7,42 | 2 | 0.6324 ± 0.0029 | 100.0% | — | 100.0% | 18.43 | 24.31 |
 | NLLB-600M B | 7,42 | 2 | 0.5938 ± 0.0628 | 99.8% | — | 99.8% | 15.41 | 22.94 |
 | OpenNMT A | 42 | 1 | 0.3488 | 100.0% | — | 100.0% | 1.26 | 1.86 |
@@ -39,7 +40,7 @@ Human eval Tiki: **MISSING** (chưa có file annotation).
 | Qwen3-8B B-balanced | 0.8656 | 0.8572 | 0.0785 | 0.0470 |
 | Qwen3-8B A-natural | 0.8542 | 0.8567 | 0.0805 | 0.0487 |
 | Qwen3-8B A-balanced | 0.8549 | 0.8553 | 0.0861 | 0.0518 |
-| Qwen3-4B A-natural | 0.8548 | 0.8542 | 0.0964 | 0.0597 |
+| Qwen3-4B A-natural | 0.8534 | 0.8530 | 0.0951 | 0.0580 |
 | Qwen3-8B B-natural | 0.8615 | 0.8514 | 0.0917 | 0.0576 |
 | Qwen3-4B A-balanced | 0.8470 | 0.8477 | 0.0846 | 0.0483 |
 | Qwen3-4B B-balanced | 0.8569 | 0.8475 | 0.0822 | 0.0438 |
@@ -49,6 +50,7 @@ Human eval Tiki: **MISSING** (chưa có file annotation).
 | Moses B | 0.8081 | 0.8037 | -0.2068 | -0.1663 |
 | Moses A | 0.7694 | 0.7862 | -0.3418 | -0.2475 |
 | EcomGPT-7B B-balanced | 0.7261 | 0.7634 | -0.1897 | -0.1387 |
+| nllb_b_sub4842 | 0.6076 | 0.6328 | -0.6554 | -0.5297 |
 | NLLB-600M A | 0.5960 | 0.6324 | -0.6659 | -0.5502 |
 | NLLB-600M B | 0.5710 | 0.5938 | -0.7149 | -0.6036 |
 | OpenNMT A | 0.3421 | 0.3488 | -1.4814 | -1.4138 |
@@ -67,16 +69,16 @@ Human eval Tiki: **MISSING** (chưa có file annotation).
 | Qwen3-8B A-natural | Qwen3-8B B-balanced | -0.0005 | [-0.0112; +0.0099] | 231 |
 | Qwen3-8B A-natural | Qwen3-8B A-balanced | +0.0013 | [-0.0070; +0.0098] | 231 |
 | Qwen3-8B B-balanced | Qwen3-8B B-natural | +0.0057 | [-0.0017; +0.0140] | 231 |
-| Qwen3-4B A-natural | Qwen3-4B B-balanced | +0.0067 | [-0.0029; +0.0167] | 231 |
-| Qwen3-4B A-natural | Qwen3-4B A-balanced | +0.0065 | [-0.0014; +0.0156] | 231 |
+| Qwen3-4B A-natural | Qwen3-4B B-balanced | +0.0055 | [-0.0041; +0.0158] | 231 |
+| Qwen3-4B A-natural | Qwen3-4B A-balanced | +0.0053 | [-0.0029; +0.0143] | 231 |
 | Qwen3-4B B-balanced | Qwen3-4B B-natural | +0.0039 | [-0.0036; +0.0132] | 231 |
-| Qwen3-4B A-natural | Qwen3-8B A-natural | -0.0025 | [-0.0111; +0.0067] | 231 |
+| Qwen3-4B A-natural | Qwen3-8B A-natural | -0.0037 | [-0.0123; +0.0054] | 231 |
 | Qwen3-4B B-balanced | Qwen3-8B B-balanced | -0.0097* | [-0.0174; -0.0027] | 231 |
-| Qwen3-4B A-natural | EcomGPT-7B A-natural | +0.0292* | [+0.0171; +0.0409] | 231 |
+| Qwen3-4B A-natural | EcomGPT-7B A-natural | +0.0280* | [+0.0159; +0.0397] | 231 |
 | Qwen3-4B B-balanced | EcomGPT-7B B-balanced | +0.0841* | [+0.0639; +0.1055] | 231 |
 | NLLB-600M A | NLLB-600M B | +0.0387 | [+0.0229; +0.0533] | 231 |
 | OpenNMT A | OpenNMT B-natural | +0.0102 | [-0.0027; +0.0236] | 231 |
-| Qwen3-4B A-natural | NLLB-600M A | +0.2217* | [+0.1951; +0.2501] | 231 |
+| Qwen3-4B A-natural | NLLB-600M A | +0.2205* | [+0.1936; +0.2489] | 231 |
 | Qwen3-4B B-balanced | NLLB-600M B | +0.2537* | [+0.2313; +0.2768] | 231 |
 
 `*` = CI (chỉ phủ variance eval) không chứa 0. **NLLB A vs B không đánh dấu** vì chênh lệch đổi dấu giữa seed 42 và seed 7 — xem ghi chú §3.
@@ -84,7 +86,7 @@ Human eval Tiki: **MISSING** (chưa có file annotation).
 
 ## 3. Vi phạm / khoảng trống so với policy
 
-- **Seed:** 17/17 cell có <5 seed. Các cell đã có ≥2 seed: Qwen3-4B A-natural (3), Qwen3-4B B-balanced (2), NLLB-600M A (2), NLLB-600M B (2).
+- **Seed:** 18/18 cell có <5 seed. Các cell đã có ≥2 seed: Qwen3-4B A-natural (4), Qwen3-4B B-balanced (2), nllb_b_sub4842 (2), NLLB-600M A (2), NLLB-600M B (2).
 - **Thiếu score từng dòng:** không còn cell nào.
 - **Coverage <100%:** 9 cell (Qwen 98,6% do 9 description dài; EcomGPT B 97,1%; NLLB B 99,8%) — đã zero-fill, chi tiết trong artefact.
 - **Human eval Tiki:** chưa có; bảng xếp hạng hiện chỉ dựa COMET-da 1688.

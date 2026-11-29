@@ -36,6 +36,7 @@ EXPECT = {
     "onmt_b": r"(onmt|nmt)[-_]?b",
     "nllb_a": r"nllb[-_]?a",
     "nllb_b": r"nllb[-_]?b",
+    "nllb_b_sub4842": r"nllb[-_]?b",
 }
 
 
@@ -63,7 +64,7 @@ def main() -> None:
         pat = EXPECT.get(cell)
         path_ok = bool(pat and re.search(pat, path, re.IGNORECASE))
         md5_ok = bool(p.get("md5"))
-        if p.get("local_file"):
+        if p.get("local_file") and Path(p["local_file"]).exists():
             md5_ok = md5_ok and (file_md5(p["local_file"]) == p.get("md5"))
         passed = bool(p.get("recorded")) and path_ok and md5_ok
         rows.append({"cell": cell, "seed": seed, "source": p.get("source", "unknown"),

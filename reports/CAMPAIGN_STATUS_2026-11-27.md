@@ -124,3 +124,78 @@ Không thể hoàn tất trong một phiên; registry + runner cho phép chạy 
   | nguynthanhquang | tiki-ecomgpt-b-natural-lr5e5-resume | EcomGPT resume 125 | ~03:30 |
   | anhtamxinhdep | tiki-m4b-a-s2024-1792 | 4B A seed2024 @1792 (L4) | ~12 h (có thể chỉ ~350 step, resume sau) |
   | nadsa091 | tiki-nllb-b-sub4842-s42 | NLLB B resume 100 | ~05:30 |
+
+## 12. Cập nhật 16:55 UTC 28/11 — NLLB xong; sửa lỗi cấp GPU
+
+- **NLLB B subsample seed 42: COMPLETE** (acc03/nadsa091): 500 step (resume 100 → 500), 315 phút,
+  hyp **1.500 dòng, 0 rỗng**, adapter_final đã lưu. Đang chạy kernel chấm COMET-da + QE trên T4.
+- **EcomGPT retry (acc01) và 4B 1792 (acc02) trước đó ERROR do OOM trên T4 14,56 GB** — Kaggle
+  **bỏ qua `machine_shape`** khi kernel không có `competition_sources`, âm thầm cấp T4.
+- Đã sửa: thêm `competition_sources: gemma-4-developer-agent` (+ `docker_image` BYOD cho 4B) để xin đúng **L4 24 GB**;
+  EcomGPT hạ `--micro-batch 1` cho chắc. Cả hai đã push lại và RUNNING.
+- Nếu sau ~20 phút vẫn RUNNING (không OOM ở phút 14) ⇒ đã thực sự nhận L4.
+
+## 13. Kết quả NLLB B subsample (seed 42) + trạng thái 17:25 UTC
+
+- **NLLB B subsample 4,842M — COMPLETE**: 500 step (resume 100), 315 phút trên T4, hyp 1.500 dòng,
+  **0 rỗng**; adapter_final đã tải về.
+- Điểm 858 (zero-fill): **COMET-da 0,6286 / COMET-QE −0,5326**, coverage 100%.
+- So sánh (cùng seed 42, cùng budget 4M):
+  | Tập B | Epoch @4M | COMET-da |
+  |---|---:|---:|
+  | B đầy đủ (15,71 M token) | 0,26 | 0,5494 |
+  | **B subsample (4,842 M)** | **0,83** | **0,6286** |
+  | B đầy đủ, seed 7 | 0,26 | 0,6382 |
+  → Cân bằng epoch kéo seed 42 từ 0,5494 lên 0,6286 (+0,079), sát seed 7 (0,6382) ⇒ giả thuyết
+  "B thua vì ít epoch" được xác nhận một phần; run-variance vẫn còn.
+- Provenance của cell mới: pass (adapter_final, md5 d789811f…, kernel `nadsa091/tiki-nllb-b-sub4842-s42`).
+- acc01 (EcomGPT v2) và acc02 (4B v5) đã chạy **>30 phút** — qua mốc OOM T4 (~14 phút) ⇒ đã nhận L4 24 GB.
+
+## 14. Cập nhật 19:10 UTC 28/11 — acc03 chạy tiếp NLLB seed 7
+
+- acc03 (nadsa091) đã xong NLLB seed 42 + scoring ⇒ slot trống; đã push
+  `nadsa091/tiki-nllb-b-sub4842-s7` (sample seed 7, **không resume ckpt** của seed 42) → RUNNING.
+- acc01 EcomGPT và acc02 4B đã chạy **>2 h 15 phút** (qua xa mốc OOM T4 ~14 phút) ⇒ chắc chắn trên L4 24 GB.
+- ETA: EcomGPT ~20:00–20:30; NLLB seed 7 ~23:00; 4B sẽ chạm trần 12 h ~04:50 và cần resume từ ckpt.
+- Đúng 1 kernel/account:
+  | Account | Kernel | Nội dung |
+  |---|---|---|
+  | nguynthanhquang | tiki-ecomgpt-b-natural-lr5e5-resume | EcomGPT lr5e-5 resume 125 |
+  | anhtamxinhdep | tiki-m4b-a-s2024-1792 | 4B A seed2024 @1792 |
+  | nadsa091 | tiki-nllb-b-sub4842-s7 | NLLB B subsample seed 7 |
+
+## 15. Cập nhật 04:10 UTC 29/11
+
+- **NLLB B subsample seed 7: COMPLETE** — 500 step, 352 phút, hyp 1.500 dòng, 0 rỗng; kernel chấm
+  COMET đã push (QUEUED).
+- **EcomGPT retry: train đã xong 500/500** (log tới step 500, adapter_final đã lưu) nhưng **OOM ở inference**
+  (generate batch 8 trên L4 22,03 GiB). Đã cứu adapter_final, upload dataset
+  `nguynthanhquang/ecomgpt-b-natural-lr5e5-final`, patch `--infer-batch` và chạy kernel **inference-only
+  batch 2** (`tiki-ecomgpt-b-natural-lr5e5-infer`) → RUNNING.
+- **4B 1792 seed 2024**: vẫn RUNNING, sẽ chạm trần 12 h lúc ~04:52 và cần resume từ ckpt.
+- 1 kernel/account vẫn giữ: acc01 = EcomGPT infer, acc02 = 4B, acc03 = scoring NLLB s7.
+
+## 16. Cập nhật 05:45 UTC 29/11 — 2 kết quả lớn
+
+- **Qwen3-4B A seed 2024 @1792: COMPLETE** (679,5 phút ≈ 11,3 h, 500 step, 4.000.231 token) — vừa trong
+  trần 12 h. Đang chấm COMET (kernel acc02).
+- **NLLB B subsample seed 7: COMPLETE** → DA **0,6369**, QE −0,5268.
+- **Hiệu ứng epoch được xác nhận mạnh:**
+  | Tập B | Seed | DA | Std qua seed |
+  |---|---:|---:|---:|
+  | B đầy đủ (0,26 epoch) | 42 / 7 | 0,5494 / 0,6382 | **0,0628** |
+  | B subsample (0,83 epoch) | 42 / 7 | 0,6286 / 0,6369 | **0,0058** |
+  → Cân bằng epoch không chỉ nâng điểm thấp nhất (+0,079) mà còn **giảm phương sai seed ~10 lần**.
+- **EcomGPT inference-only (batch 2)**: vẫn RUNNING trên acc01.
+
+## 17. Cập nhật 07:25 UTC 29/11 — kết quả 4B @1792
+
+- **Qwen3-4B A-natural seed 2024 @1792: COMPLETE** (679,5 phút, 500 step, 4.000.231 token):
+  **COMET-da 0,8494**, QE 0,0527, coverage **100%**.
+- So với @960 (3 seed: 0,8584 / 0,8511 / 0,8530; mean 0,8542 ± 0,0037):
+  Δ = **−0,0048** — nằm trong 1,3× std seed ⇒ giữ 100% token (1792) **trung tính** với cell A,
+  không cải thiện điểm. Có thể vì phần token từng bị bỏ (3,2%) chủ yếu là description dài, ít ảnh hưởng
+  phân bố A (attribute chiếm 67%).
+- Đã đẩy **Qwen3-4B A seed 42 @1792** lên acc03 (`nadsa091/tiki-m4b-a-s42-1792`) để so trực tiếp
+  với seed 42 @960 (0,8584) — cùng seed, khác max_seq.
+- EcomGPT inference-only (batch 2) vẫn RUNNING trên acc01 (>3 h; 1.500 dòng, 300 dòng max_new=768).

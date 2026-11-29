@@ -1,0 +1,40 @@
+{
+  "model": "Qwen3-4B",
+  "commit_hash": "52e6d149aac7d61130bff53b5b9d4fa26683a23a",
+  "config_hash": "968deb000e2dc852",
+  "token_budget": 4000231,
+  "adapter_path": null,
+  "base_model": null,
+  "source": "score_canonical",
+  "note": "max_seq=1792, Kaggle L4, 679 min",
+  "cell": "qwen4b_a",
+  "seed": 2024,
+  "eval_index": "data/cleaned/eval_paired_858.parquet",
+  "eval_index_hash": "9bb7df86899a93156ed6aad56313f764b11ec48abc425c04e2a3e6edc3a62fd6",
+  "n_rows": 858,
+  "coverage": {
+    "1688": 1.0,
+    "tiki": 1.0
+  },
+  "missing_scores": {
+    "1688": 0,
+    "tiki": 0
+  },
+  "created_at": "2026-11-29T07:24:04Z",
+  "data": "A",
+  "recipe": "natural",
+  "cell_config": {
+    "max_seq": 1792,
+    "eval_max_seq": 1792
+  },
+  "adapter_provenance": {
+    "source": "kernel_output",
+    "dataset_ref": "anhtamxinhdep/tiki-m4b-a-s2024-1792",
+    "adapter_name": "adapter_natural_seed2024",
+    "step": 500,
+    "local_file": "/tmp/q4b_final/out/adapter_natural_seed2024/adapter_model.safetensors",
+    "base_model": "Qwen/Qwen3-4B",
+    "md5": "ab41c7de9f80238a2d1d3075e15e7f1d",
+    "recorded": true
+  }
+}

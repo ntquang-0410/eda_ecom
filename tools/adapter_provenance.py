@@ -24,6 +24,11 @@ KNOWN = {
                          "adapter_name": "adapter_natural_seed123", "step": 500,
                          "local_file": "/tmp/k123/out_A_qwen4b_natural/adapter_natural_seed123/adapter_model.safetensors",
                          "base_model": "Qwen/Qwen3-4B"},
+    ("qwen4b_a", 2024): {"source": "kernel_output",
+                          "dataset_ref": "anhtamxinhdep/tiki-m4b-a-s2024-1792",
+                          "adapter_name": "adapter_natural_seed2024", "step": 500,
+                          "local_file": "/tmp/q4b_final/out/adapter_natural_seed2024/adapter_model.safetensors",
+                          "base_model": "Qwen/Qwen3-4B"},
     ("qwen4b_a", 7): {"source": "dataset", "dataset_ref": "nguynthanhquang/qwen4b-a-s7-ckpt",
                        "adapter_name": "adapter_natural_seed7_ckpt", "step": 500,
                        "local_file": "/tmp/s7ad/adapter_model.safetensors",
@@ -52,6 +57,16 @@ KNOWN = {
                      "adapter_name": "adapters/nllb_a_s7_adapter", "step": 500,
                      "local_file": "/tmp/dlq/tiki-matrix-checkpoints/adapters/nllb_a_s7_adapter/adapter_model.safetensors",
                      "base_model": "facebook/nllb-200-distilled-600M"},
+    ("nllb_b_sub4842", 42): {"source": "kernel_output",
+                              "dataset_ref": "nadsa091/tiki-nllb-b-sub4842-s42",
+                              "adapter_name": "adapter_final", "step": 500,
+                              "local_file": "/tmp/final_nllb/out/adapter_final/adapter_model.safetensors",
+                              "base_model": "facebook/nllb-200-distilled-600M"},
+    ("nllb_b_sub4842", 7): {"source": "kernel_output",
+                              "dataset_ref": "nadsa091/tiki-nllb-b-sub4842-s7",
+                              "adapter_name": "adapter_final", "step": 500,
+                              "local_file": "/tmp/nllb_s7_out/out/adapter_final/adapter_model.safetensors",
+                              "base_model": "facebook/nllb-200-distilled-600M"},
     ("nllb_b", 7): {"source": "dataset", "dataset_ref": "nguynthanhquang/tiki-matrix-checkpoints",
                      "adapter_name": "adapters/nllb_b_s7_adapter", "step": 500,
                      "local_file": "/tmp/dlq/tiki-matrix-checkpoints/adapters/nllb_b_s7_adapter/adapter_model.safetensors",
@@ -83,7 +98,9 @@ def main() -> None:
             "step": None, "local_file": None, "base_model": man.get("base_model"),
         })
         prov = dict(prov)
-        prov["md5"] = md5(prov.get("local_file"))
+        new_md5 = md5(prov.get("local_file"))
+        old_md5 = (man.get("adapter_provenance") or {}).get("md5")
+        prov["md5"] = new_md5 or old_md5
         prov["recorded"] = prov["source"] != "unknown"
         man["adapter_provenance"] = prov
         mp.write_text(json.dumps(man, ensure_ascii=False, indent=2), encoding="utf-8")

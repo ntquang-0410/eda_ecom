@@ -153,6 +153,7 @@ def main() -> int:
     ap.add_argument("--start-step", type=int, default=0)
     ap.add_argument("--upload-script", default=None)
     ap.add_argument("--skip-infer", action="store_true")
+    ap.add_argument("--infer-batch", type=int, default=8)
     ap.add_argument("--log-every", type=int, default=5)
     args = ap.parse_args()
 
@@ -267,8 +268,8 @@ def main() -> int:
     pred: dict[str, str] = {}
     for max_new, part in eval_frame.groupby("max_new"):
         log(f"generate max_new={max_new} rows={len(part)}")
-        for s0 in range(0, len(part), 8):
-            batch = part.iloc[s0:s0 + 8]
+        for s0 in range(0, len(part), args.infer_batch):
+            batch = part.iloc[s0:s0 + args.infer_batch]
             enc = tokenizer([build(r) for _, r in batch.iterrows()], return_tensors="pt",
                             padding=True, truncation=True, max_length=1024).to("cuda")
             with torch.inference_mode():
