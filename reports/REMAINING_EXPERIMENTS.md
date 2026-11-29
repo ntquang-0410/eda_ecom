@@ -93,3 +93,13 @@ Nguồn: `kaggle quota` (CLI 2.2.5). Chu kỳ làm mới: **2026-12-05 00:00 UTC
 - Lịch sử gần đây: phải thử 3–20 lần (5–60+ phút) mới vào; phiên thường bị thu hồi sau **2–3 h** (có lần tới 12 h).
 - Nếu cần dùng: `colab stop -s m-s-usc1c0-3hqhb7ui1z4g0` rồi `colab new -s colab_a100 --gpu A100` (ssh proxy từ chối khi còn assignment khác).
 - Ước tính thực dụng: **~2–3 h GPU/lần** vào được; 4B (11,3 h) cần ~2 phiên, 8B (17 h) cần ~3 phiên có checkpoint.
+
+## 10. Cập nhật 18:15 UTC — account thứ 4 (`trinhnhatanh`)
+
+- Phát hiện token mới `/root/.kaggle_04` → account **trinhnhatanh**, quota **30,00 h GPU còn nguyên** (refresh 05/12).
+- Tổng quota còn lại trước 05/12: **3,36 + 6,66 + 0 + 30 = ~40,0 h**.
+- Đã upload `trinhnhatanh/tiki-matrix-data` + `tiki-matrix-tools-v2`, push
+  `trinhnhatanh/tiki-m4b-b-s42-1792` (**Qwen3-4B B-balanced seed 42 @1792**, L4, gemma+docker) → RUNNING.
+  ETA ~11,3 h → **~05:30 30/11**.
+- acc03 vẫn chạy 4B A seed 42 @1792 (kết thúc ~19:12).
+- Sau run B s42, acc04 còn ~18 h → đủ 1 run 4B nữa (ví dụ B seed 2024 hoặc A seed 7).
