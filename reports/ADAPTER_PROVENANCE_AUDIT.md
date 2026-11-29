@@ -16,6 +16,7 @@
 | nllb_b | 42 | unknown |  |  | ✗ | ✗ | ❌ | chưa ghi provenance |
 | nllb_b | 7 | dataset | nguynthanhquang/tiki-matrix-checkpoints | adapters/nllb_b_s7_adapter | ✓ | ✓ | ✅ |  |
 | nllb_b_sub4842 | 42 | kernel_output | nadsa091/tiki-nllb-b-sub4842-s42 | adapter_final | ✓ | ✓ | ✅ |  |
+| nllb_b_sub4842 | 7 | kernel_output | nadsa091/tiki-nllb-b-sub4842-s7 | adapter_final | ✓ | ✓ | ✅ |  |
 | onmt_a | 42 | unknown |  |  | ✗ | ✗ | ❌ | chưa ghi provenance |
 | onmt_b | 42 | unknown |  |  | ✗ | ✗ | ❌ | chưa ghi provenance |
 | qwen4b_a | 123 | kernel_output | anhtamxinhdep/tiki-m4b-a-s123 | adapter_natural_seed123 | ✓ | ✓ | ✅ |  |
@@ -41,7 +42,7 @@
 | moses_b | 1 | ❌ | **ẩn** |
 | nllb_a | 2 | ❌ | **ẩn** |
 | nllb_b | 2 | ❌ | **ẩn** |
-| nllb_b_sub4842 | 1 | ✅ | có |
+| nllb_b_sub4842 | 2 | ✅ | có |
 | onmt_a | 1 | ❌ | **ẩn** |
 | onmt_b | 1 | ❌ | **ẩn** |
 | qwen4b_a | 3 | ✅ | có |
@@ -53,6 +54,6 @@
 | qwen8b_b | 1 | ✅ | có |
 | qwen8b_b_natural | 1 | ✅ | có |
 
-**Tổng:** 11/23 run pass; 6/18 cell pass.
+**Tổng:** 12/24 run pass; 6/18 cell pass.
 
 Cell fail bị **ẩn cột COMET-QE** trong `LEGACY_CANONICAL_EVAL.md` (QE là chẩn đoán); COMET-da và xếp hạng chính thức giữ nguyên.

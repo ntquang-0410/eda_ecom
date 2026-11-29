@@ -174,3 +174,16 @@ Không thể hoàn tất trong một phiên; registry + runner cho phép chạy 
   batch 2** (`tiki-ecomgpt-b-natural-lr5e5-infer`) → RUNNING.
 - **4B 1792 seed 2024**: vẫn RUNNING, sẽ chạm trần 12 h lúc ~04:52 và cần resume từ ckpt.
 - 1 kernel/account vẫn giữ: acc01 = EcomGPT infer, acc02 = 4B, acc03 = scoring NLLB s7.
+
+## 16. Cập nhật 05:45 UTC 29/11 — 2 kết quả lớn
+
+- **Qwen3-4B A seed 2024 @1792: COMPLETE** (679,5 phút ≈ 11,3 h, 500 step, 4.000.231 token) — vừa trong
+  trần 12 h. Đang chấm COMET (kernel acc02).
+- **NLLB B subsample seed 7: COMPLETE** → DA **0,6369**, QE −0,5268.
+- **Hiệu ứng epoch được xác nhận mạnh:**
+  | Tập B | Seed | DA | Std qua seed |
+  |---|---:|---:|---:|
+  | B đầy đủ (0,26 epoch) | 42 / 7 | 0,5494 / 0,6382 | **0,0628** |
+  | B subsample (0,83 epoch) | 42 / 7 | 0,6286 / 0,6369 | **0,0058** |
+  → Cân bằng epoch không chỉ nâng điểm thấp nhất (+0,079) mà còn **giảm phương sai seed ~10 lần**.
+- **EcomGPT inference-only (batch 2)**: vẫn RUNNING trên acc01.

@@ -9,6 +9,7 @@ nllb_a,7,dataset,nguynthanhquang/tiki-matrix-checkpoints,adapters/nllb_a_s7_adap
 nllb_b,42,unknown,,,False,False,False,False,chưa ghi provenance
 nllb_b,7,dataset,nguynthanhquang/tiki-matrix-checkpoints,adapters/nllb_b_s7_adapter,True,True,True,True,
 nllb_b_sub4842,42,kernel_output,nadsa091/tiki-nllb-b-sub4842-s42,adapter_final,True,True,True,True,
+nllb_b_sub4842,7,kernel_output,nadsa091/tiki-nllb-b-sub4842-s7,adapter_final,True,True,True,True,
 onmt_a,42,unknown,,,False,False,False,False,chưa ghi provenance
 onmt_b,42,unknown,,,False,False,False,False,chưa ghi provenance
 qwen4b_a,123,kernel_output,anhtamxinhdep/tiki-m4b-a-s123,adapter_natural_seed123,True,True,True,True,
