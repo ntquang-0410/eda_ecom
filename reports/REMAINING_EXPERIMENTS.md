@@ -71,3 +71,25 @@ Chỉ tính run **chưa có artefact canonical**. Run 960 hiện có là **legac
 - `machine_shape: NvidiaL4` chỉ được cấp khi kernel có `competition_sources` (+ docker BYOD với 4B); nếu không Kaggle fallback T4 14,56 GB → OOM.
 - 4B @1792 trên L4: ~11,3 h/500 step; 8B @1792 cần kiểm tra lại thời gian (có thể vượt 12 h → cần chia 2 phiên với checkpoint 25 step).
 - Mọi run phải log `adapter_provenance` + `config_hash`; checkpoint 25 step để resume khi bị cắt.
+
+## 8. Quota GPU còn lại (kiểm tra 29/11 18:05 UTC)
+
+Nguồn: `kaggle quota` (CLI 2.2.5). Chu kỳ làm mới: **2026-12-05 00:00 UTC**.
+
+| Account | Đã dùng | Còn lại | Tổng |
+|---|---:|---:|---:|
+| `nguynthanhquang` | 26,64 h | **3,36 h** | 30 h |
+| `anhtamxinhdep` | 23,34 h | **6,66 h** | 30 h |
+| `nadsa091` | 32,96 h | **0,00 h** (vượt 2,96 h) | 30 h |
+| **Tổng** | | **~10,0 h** | |
+
+- Chỉ đủ cho: 1 NLLB (~5–6 h) trên acc02, 1 EcomGPT (~2,7 h) trên acc01; **không đủ** cho 4B (11,3 h) hay 8B (17 h) trước 05/12.
+- acc03 đang chạy 4B A seed 42 @1792 (vượt quota nhưng kernel đang chạy sẽ tiếp tục tới trần 12 h ~19:12).
+- Sau 05/12: 90 h/tuần (3 account). Với 259 h còn lại ⇒ **~3 tuần** (kể cả Colab).
+
+## 9. colab_a100 — ước lượng
+
+- Hiện chỉ có phiên CPU `m-s-usc1c0-3hqhb7ui1z4g0`; thử `colab new --gpu A100` lúc 18:04 → **503 (hết capacity)**.
+- Lịch sử gần đây: phải thử 3–20 lần (5–60+ phút) mới vào; phiên thường bị thu hồi sau **2–3 h** (có lần tới 12 h).
+- Nếu cần dùng: `colab stop -s m-s-usc1c0-3hqhb7ui1z4g0` rồi `colab new -s colab_a100 --gpu A100` (ssh proxy từ chối khi còn assignment khác).
+- Ước tính thực dụng: **~2–3 h GPU/lần** vào được; 4B (11,3 h) cần ~2 phiên, 8B (17 h) cần ~3 phiên có checkpoint.
