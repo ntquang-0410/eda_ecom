@@ -187,3 +187,15 @@ Không thể hoàn tất trong một phiên; registry + runner cho phép chạy 
   | B subsample (0,83 epoch) | 42 / 7 | 0,6286 / 0,6369 | **0,0058** |
   → Cân bằng epoch không chỉ nâng điểm thấp nhất (+0,079) mà còn **giảm phương sai seed ~10 lần**.
 - **EcomGPT inference-only (batch 2)**: vẫn RUNNING trên acc01.
+
+## 17. Cập nhật 07:25 UTC 29/11 — kết quả 4B @1792
+
+- **Qwen3-4B A-natural seed 2024 @1792: COMPLETE** (679,5 phút, 500 step, 4.000.231 token):
+  **COMET-da 0,8494**, QE 0,0527, coverage **100%**.
+- So với @960 (3 seed: 0,8584 / 0,8511 / 0,8530; mean 0,8542 ± 0,0037):
+  Δ = **−0,0048** — nằm trong 1,3× std seed ⇒ giữ 100% token (1792) **trung tính** với cell A,
+  không cải thiện điểm. Có thể vì phần token từng bị bỏ (3,2%) chủ yếu là description dài, ít ảnh hưởng
+  phân bố A (attribute chiếm 67%).
+- Đã đẩy **Qwen3-4B A seed 42 @1792** lên acc03 (`nadsa091/tiki-m4b-a-s42-1792`) để so trực tiếp
+  với seed 42 @960 (0,8584) — cùng seed, khác max_seq.
+- EcomGPT inference-only (batch 2) vẫn RUNNING trên acc01 (>3 h; 1.500 dòng, 300 dòng max_new=768).

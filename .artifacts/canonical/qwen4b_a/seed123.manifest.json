@@ -1,5 +1,5 @@
 {
-  "model": "qwen4b_a",
+  "model": "Qwen3-4B",
   "commit_hash": "9bff50fd358597a3c37a6a1581d6fb24537737d5",
   "config_hash": "d57f8038ae859153",
   "token_budget": 4000000,
@@ -30,5 +30,7 @@
     "base_model": "Qwen/Qwen3-4B",
     "md5": "ca9272ec7a6410593ad9a1b02e9ef41c",
     "recorded": true
-  }
+  },
+  "data": "A",
+  "recipe": "natural"
 }

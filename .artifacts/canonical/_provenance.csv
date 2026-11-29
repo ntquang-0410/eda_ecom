@@ -13,6 +13,7 @@ nllb_b_sub4842,7,kernel_output,nadsa091/tiki-nllb-b-sub4842-s7,adapter_final,Tru
 onmt_a,42,unknown,,,False,False,False,False,chưa ghi provenance
 onmt_b,42,unknown,,,False,False,False,False,chưa ghi provenance
 qwen4b_a,123,kernel_output,anhtamxinhdep/tiki-m4b-a-s123,adapter_natural_seed123,True,True,True,True,
+qwen4b_a,2024,kernel_output,anhtamxinhdep/tiki-m4b-a-s2024-1792,adapter_natural_seed2024,True,True,True,True,
 qwen4b_a,42,kernel_output,nguynthanhquang/tiki-matrix-m4b-a,adapter_natural_seed42,True,True,True,True,
 qwen4b_a,7,dataset,nguynthanhquang/qwen4b-a-s7-ckpt,adapter_natural_seed7_ckpt,True,True,True,True,
 qwen4b_a_balanced,42,unknown,,,False,False,False,False,chưa ghi provenance
