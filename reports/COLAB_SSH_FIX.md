@@ -37,6 +37,12 @@ ssh colab_a100                        # lúc này colab-ssh thấy session -> ex
   → chống idle disconnect và có dấu hiệu sống.
 - Khi bị thu hồi: chạy lại `a100_run_4b_b_s42.sh` với `--init-adapter` trỏ dataset checkpoint.
 
+## 3b. Lỗi 403 khi bootstrap (đã sửa)
+
+Lần chạy đầu dùng token `trinhnhatanh` nhưng tải `nguynthanhquang/tiki-matrix-data` (private) → **403**.
+Đã sửa `a100_bootstrap_data.sh` thử `trinhnhatanh/tiki-matrix-data` trước (đã upload cho acc04),
+fallback acc01. Sau đó job chạy bình thường (leak-check 0, GPU 100%).
+
 ## 4. Job giao cho A100
 
 | Thứ tự | Job | Ước tính A100 |
