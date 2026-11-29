@@ -1,0 +1,73 @@
+# Thực nghiệm còn lại — 29/11/2026
+
+Nguồn: `.artifacts/canonical/*/seed*.parquet` + `campaign/jobs.json` + `reports/SEED_MATRIX.md`.
+Chỉ tính run **chưa có artefact canonical**. Run 960 hiện có là **legacy**, không tính vào campaign 1792.
+
+## 1. Tổng quan
+
+- Cell chính @1792: **48 run còn thiếu ≈ 178 giờ GPU** (50 run theo policy, đã xong 1, đang chạy 1).
+- Control: **13 run ≈ 81 giờ**.
+- **Tổng: 61 run ≈ 259 giờ GPU** (~22 ngày nếu chỉ 1 A100 12h/ngày; ~11 ngày nếu 3 account Kaggle chạy song song ~8h/ngày/account).
+
+## 2. Cell chính — 5 seed @ `max_seq=1792`
+
+| Cell | Seed đã xong @1792 | Đang chạy | Seed còn thiếu | # | Giờ GPU | Ghi chú |
+|---|---|---|---|---:|---:|---|
+| Qwen3-8B A-natural | — | — | 7, 42, 123, 2024, 2025 | 5 | 42.5 |  |
+| Qwen3-8B B-balanced | — | — | 7, 42, 123, 2024, 2025 | 5 | 42.5 |  |
+| Qwen3-4B A-natural | 2024 | 42 | 7, 123, 2025 | 3 | 18.0 |  |
+| Qwen3-4B B-balanced | — | — | 7, 42, 123, 2024, 2025 | 5 | 30.0 |  |
+| EcomGPT-7B A-natural | — | — | 7, 42, 123, 2024, 2025 | 5 | 13.5 | token budget hiệu dụng ~1,42M (recipe encoded) |
+| EcomGPT-7B B-balanced | — | — | 7, 42, 123, 2024, 2025 | 5 | 13.5 |  |
+| Moses A | — | — | 7, 42, 123, 2024, 2025 | 5 | 3.0 | CPU |
+| Moses B | — | — | 7, 42, 123, 2024, 2025 | 5 | 3.0 | CPU |
+| OpenNMT A | — | — | 7, 42, 123, 2024, 2025 | 5 | 6.0 |  |
+| OpenNMT B-natural | — | — | 7, 42, 123, 2024, 2025 | 5 | 6.0 |  |
+
+## 3. Control — ≥3 seed
+
+| Cell | Seed đã có | Seed còn thiếu | # | Giờ GPU |
+|---|---|---|---:|---:|
+| Qwen3-8B A-balanced | 42 | 7, 123 | 2 | 17.0 |
+| Qwen3-8B B-natural | 42 | 7, 123 | 2 | 17.0 |
+| Qwen3-4B A-balanced | 42 | 7, 123 | 2 | 12.0 |
+| Qwen3-4B B-natural | 42 | 7, 123 | 2 | 12.0 |
+| EcomGPT-7B A-balanced | 42 | 7, 123 | 2 | 5.4 |
+| NLLB-600M A | 7, 42 | 123 | 1 | 7.0 |
+| NLLB-600M B (full) | 7, 42 | 123 | 1 | 5.0 |
+| NLLB-600M B subsample 4,84M | 7, 42 | 123 | 1 | 6.0 |
+
+## 4. Bị chặn / thất bại
+
+| Hạng mục | Trạng thái | Ghi chú |
+|---|---|---|
+| EcomGPT-7B B-natural | ❌ FAILED 2 lần (lr 1e-4: 1.471/1.500 rỗng; lr 5e-5: 1.499/1.500 rỗng) | Không phải lỗi LR; cần đổi recipe (prompt có ngữ cảnh, dừng sớm 200–300 step) hoặc bỏ cell |
+| Human eval Tiki (metric chính thức) | ❌ chưa có người chấm | Sheet đã sinh: 120 item × 4 hệ thống, ẩn danh; cần ≥2 rater + Krippendorff α |
+| Provenance cho 13 cell | ⚠️ thiếu adapter/md5 | QE đang bị ẩn; muốn hiện phải chạy lại cell @1792 (manifest tự ghi) |
+| Audit 858 | ✅ xong | 27 dòng Tiki zero-fill, báo cáo `AUDIT_858.md` |
+| Harness eval (`truncate` + `--eval-max-seq`) | ✅ xong | đã dùng cho run 1792 |
+
+## 5. Việc không cần GPU
+
+| Việc | Trạng thái |
+|---|---|
+| Chấm COMET cho hyp mới | ✅ tự động theo kernel |
+| Cập nhật bảng canonical sau mỗi run | ✅ `score_canonical.py` + `aggregate_canonical.py` |
+| Human eval Tiki | ❌ cần người |
+| Rà soát provenance | ⚠️ 13 cell còn thiếu |
+
+## 6. Thứ tự ưu tiên đề xuất
+
+1. **Qwen3-4B A/B** (6 h/run) — nơi có tuyên bố so sánh A/B; 4B A đã có 1 seed @1792, đang chạy seed 42.
+2. **Qwen3-8B A/B** (8,5 h/run) — nặng nhất, ưu tiên sau khi 4B xong.
+3. **NLLB B subsample** thêm seed 123/2024/2025 (6 h) — củng cố kết luận epoch (std đã giảm 10× với 2 seed).
+4. **EcomGPT A/B** @1792 (2,7 h/run) — nhanh, nhưng phải xử lý vấn đề ngân sách token hiệu dụng trước.
+5. **Moses/OpenNMT** (0,6–1,2 h/run) — rẻ, chạy cuối.
+6. **EcomGPT B-natural**: chỉ quay lại nếu đổi recipe; hiện không dùng.
+
+## 7. Ghi chú vận hành
+
+- Kaggle: 3 account (`nguynthanhquang`, `anhtamxinhdep`, `nadsa091`), **1 kernel/account**, tối đa 12 h/kernel.
+- `machine_shape: NvidiaL4` chỉ được cấp khi kernel có `competition_sources` (+ docker BYOD với 4B); nếu không Kaggle fallback T4 14,56 GB → OOM.
+- 4B @1792 trên L4: ~11,3 h/500 step; 8B @1792 cần kiểm tra lại thời gian (có thể vượt 12 h → cần chia 2 phiên với checkpoint 25 step).
+- Mọi run phải log `adapter_provenance` + `config_hash`; checkpoint 25 step để resume khi bị cắt.
