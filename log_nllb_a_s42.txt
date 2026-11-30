@@ -1,0 +1,8 @@
+[18:02:48] units 103883 | sample draws 97004 steps 500 | eval 858
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights:  41%|████      | 208/512 [00:00<00:00, 2079.58it/s]Loading weights:  81%|████████▏ | 416/512 [00:00<00:00, 934.27it/s] Loading weights: 100%|██████████| 512/512 [00:00<00:00, 817.67it/s]
+/usr/local/lib/python3.12/dist-packages/transformers/modeling_utils.py:3204: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
+[18:04:12] step 0/499 min=1.2 lr=3.00e-06
+[18:27:42] step 25/499 min=24.7 lr=2.98e-05
+[18:53:05] step 50/499 min=50.1 lr=2.92e-05

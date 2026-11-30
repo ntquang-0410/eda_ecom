@@ -1,0 +1,171 @@
+{
+  "A_train (vi->zh, title+attribute)": {
+    "rows": 103883,
+    "products": 24933,
+    "direction": "vi->zh",
+    "domains": {
+      "1688": 81041,
+      "tiki": 22842
+    },
+    "src_chars": 10055798,
+    "tgt_chars": 3804313,
+    "src_med": 35.0,
+    "src_p95": 349.0,
+    "tgt_med": 15.0,
+    "tgt_p95": 141.0,
+    "empty": 0,
+    "dup_source": 3431,
+    "cjk_src": 0.017587093172126336,
+    "cjk_tgt": 0.8464426325770338,
+    "vi_src": 0.7877997362417335,
+    "vi_tgt": 0.004168150708008048,
+    "eval_product_overlap": 0
+  },
+  "B_train_sub (vi->zh, 4.27M)": {
+    "rows": 15494,
+    "products": 12954,
+    "direction": "vi->zh",
+    "domains": {
+      "1688": 9327,
+      "tiki": 6167
+    },
+    "src_chars": 10353142,
+    "tgt_chars": 3724171,
+    "src_med": 177.0,
+    "src_p95": 2071.0,
+    "tgt_med": 74.0,
+    "tgt_p95": 755.0,
+    "empty": 0,
+    "dup_source": 13,
+    "cjk_src": 0.0,
+    "cjk_tgt": 0.9996127533238673,
+    "vi_src": 0.9983219310700916,
+    "vi_tgt": 0.021879437201497355,
+    "eval_product_overlap": 0
+  },
+  "H1_1688_desc (zh->vi)": {
+    "rows": 394662,
+    "products": 16342,
+    "direction": "zh->vi",
+    "domains": {
+      "shoes": 85443,
+      "mother_baby": 61509,
+      "home": 55253,
+      "bags": 51534,
+      "fashion": 45909,
+      "food": 28193,
+      "beauty": 26103,
+      "electronics": 20948,
+      "auto": 19770
+    },
+    "src_chars": 6104927,
+    "tgt_chars": 16979757,
+    "src_med": 9.0,
+    "src_p95": 36.0,
+    "tgt_med": 29.0,
+    "tgt_p95": 78.0,
+    "empty": 0,
+    "dup_source": 336785,
+    "cjk_src": 0.9998733093127791,
+    "cjk_tgt": 0.006278790458670964,
+    "vi_src": 5.06762748883855e-06,
+    "vi_tgt": 0.9981148425741521,
+    "confidence": {
+      "cao": 188708,
+      "vua": 187755,
+      "thap": 18199
+    },
+    "eval_product_overlap": 157
+  },
+  "H2_tiki_desc (vi->zh)": {
+    "rows": 87056,
+    "products": 13187,
+    "direction": "vi->zh",
+    "domains": {
+      "food": 16100,
+      "home": 15837,
+      "electronics": 15198,
+      "auto": 14914,
+      "mother_baby": 12937,
+      "beauty": 12070
+    },
+    "src_chars": 3416097,
+    "tgt_chars": 1360756,
+    "src_med": 29.0,
+    "src_p95": 76.0,
+    "tgt_med": 10.0,
+    "tgt_p95": 38.0,
+    "empty": 0,
+    "dup_source": 67602,
+    "cjk_src": 0.0,
+    "cjk_tgt": 0.9994256570483367,
+    "vi_src": 0.9742694357654843,
+    "vi_tgt": 0.012141609998162103,
+    "confidence": {
+      "cao": 77018,
+      "vua": 9181,
+      "thap": 857
+    },
+    "eval_product_overlap": 483
+  },
+  "H3_tiki_desc_ctx (vi->zh)": {
+    "rows": 87112,
+    "products": 13187,
+    "direction": "vi->zh",
+    "domains": {
+      "food": 16110,
+      "home": 15854,
+      "electronics": 15201,
+      "auto": 14931,
+      "mother_baby": 12944,
+      "beauty": 12072
+    },
+    "src_chars": 3424905,
+    "tgt_chars": 1364616,
+    "src_med": 29.0,
+    "src_p95": 76.0,
+    "tgt_med": 10.0,
+    "tgt_p95": 38.0,
+    "empty": 0,
+    "dup_source": 67605,
+    "cjk_src": 0.0,
+    "cjk_tgt": 0.9994719441638351,
+    "vi_src": 0.9742744971990082,
+    "vi_tgt": 0.012283037928184406,
+    "confidence": {
+      "cao": 76820,
+      "vua": 8967,
+      "thap": 1325
+    },
+    "eval_product_overlap": 483
+  },
+  "_overlap_products": {
+    "A_train (vi->zh, title+attribute) ∩ B_train_sub (vi->zh, 4.27M)": 12929,
+    "A_train (vi->zh, title+attribute) ∩ H1_1688_desc (zh->vi)": 14534,
+    "A_train (vi->zh, title+attribute) ∩ H2_tiki_desc (vi->zh)": 10383,
+    "A_train (vi->zh, title+attribute) ∩ H3_tiki_desc_ctx (vi->zh)": 10383,
+    "B_train_sub (vi->zh, 4.27M) ∩ H1_1688_desc (zh->vi)": 7747,
+    "B_train_sub (vi->zh, 4.27M) ∩ H2_tiki_desc (vi->zh)": 5196,
+    "B_train_sub (vi->zh, 4.27M) ∩ H3_tiki_desc_ctx (vi->zh)": 5196,
+    "H1_1688_desc (zh->vi) ∩ H2_tiki_desc (vi->zh)": 0,
+    "H1_1688_desc (zh->vi) ∩ H3_tiki_desc_ctx (vi->zh)": 0,
+    "H2_tiki_desc (vi->zh) ∩ H3_tiki_desc_ctx (vi->zh)": 13187
+  },
+  "_eval_products": 641,
+  "_leak_check": {
+    "A_all": {
+      "rows_hit": 2469,
+      "splits": {
+        "test": 2469
+      },
+      "in_train": 0
+    },
+    "B_all": {
+      "rows_hit": 1237,
+      "splits": {
+        "test": 1237
+      },
+      "in_train": 0
+    }
+  }
+}
