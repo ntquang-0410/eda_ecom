@@ -1,0 +1,10 @@
+{
+  "seed": 42,
+  "target_tokens_A_train": 4272050.6595,
+  "actual_tokens_B": 4272415.7594,
+  "rows_A_train": 103883,
+  "rows_B_train": 49166,
+  "rows_subsampled": 15494,
+  "epochs_at_4M": 0.9362384714547872,
+  "note": "train split only (loai test chua eval products)"
+}

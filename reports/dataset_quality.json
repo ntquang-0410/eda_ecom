@@ -1,0 +1,387 @@
+{
+  "sets": {
+    "A_train": {
+      "rows": 103883,
+      "tokens": 4344029,
+      "tokens_per_row_med": 7.0,
+      "tokens_per_row_p95": 71.0,
+      "src_chars_med": 35.0,
+      "tgt_chars_med": 15.0,
+      "vocab": 49720,
+      "ttr": 0.011445595782164439,
+      "hapax_ratio": 0.18290426387771522,
+      "distinct_2": 0.18556689940077242,
+      "distinct_3": 0.3921779303697733,
+      "within_row_rep_3": 0.04586778902716721,
+      "rows_with_repeat_3": 0.13845383749025345,
+      "top_trigram_share": 0.00244081184905069,
+      "top_trigram": "ga trải giường",
+      "dup_source_ratio": 0.03302754059855795,
+      "unique_sources": 100452,
+      "unique_pairs": 103883,
+      "unique_source_tokens": 2135217,
+      "top_sources": [
+        [
+          "Kiểu nút bấm",
+          59
+        ],
+        [
+          "Khác",
+          45
+        ],
+        [
+          "Loại nút",
+          42
+        ],
+        [
+          "Là",
+          36
+        ],
+        [
+          "Không",
+          34
+        ]
+      ]
+    },
+    "B_train_sub": {
+      "rows": 15494,
+      "tokens": 4489823,
+      "tokens_per_row_med": 39.0,
+      "tokens_per_row_p95": 437.0,
+      "src_chars_med": 177.0,
+      "tgt_chars_med": 74.0,
+      "vocab": 37182,
+      "ttr": 0.00828139550267349,
+      "hapax_ratio": 0.22371039750416868,
+      "distinct_2": 0.16647087102148878,
+      "distinct_3": 0.3561075658981635,
+      "within_row_rep_3": 0.04294975867616756,
+      "rows_with_repeat_3": 0.5095520846779399,
+      "top_trigram_share": 0.0015476940011827905,
+      "top_trigram": "xuyên biên giới",
+      "dup_source_ratio": 0.000839034464954147,
+      "unique_sources": 15481,
+      "unique_pairs": 15494,
+      "unique_source_tokens": 2172651,
+      "top_sources": [
+        [
+          "Đặc điểm nổi bật Đệm thấm xanh bảo vệ vùng xương cụt: Cải tiến mới với đệm thấm ",
+          3
+        ],
+        [
+          "Tuyển sỉ và CTV toàn quốc, chiêt khẩu cao. gọi là ship ngay! Địa chỉ nhà 93 A9 Đ",
+          2
+        ],
+        [
+          "Gói Thức Ăn Ướt Whiskas Cho Mèo Trưởng Thành Từ 1 Tuổi Mèo từ 1-6 tuổi cần có nh",
+          2
+        ],
+        [
+          "Bạt phủ ô tô chất liệu vải không dệt cao cấp thương hiệu MACSIM dành cho xe ô tô",
+          2
+        ],
+        [
+          "– Chất liệu da tuyệt đẹp mang vẻ đẹp độc đáo, sang trọng và rất bền bỉ. – Phần ố",
+          2
+        ]
+      ]
+    },
+    "H1_1688_desc": {
+      "rows": 394662,
+      "tokens": 7413896,
+      "tokens_per_row_med": 6.0,
+      "tokens_per_row_p95": 18.0,
+      "src_chars_med": 9.0,
+      "tgt_chars_med": 29.0,
+      "vocab": 31170,
+      "ttr": 0.004204267230077142,
+      "hapax_ratio": 0.1012512030798845,
+      "distinct_2": 0.05021991662157195,
+      "distinct_3": 0.11681760202149352,
+      "within_row_rep_3": 0.008761973640151204,
+      "rows_with_repeat_3": 0.024707217821832352,
+      "top_trigram_share": 0.003123740732549015,
+      "top_trigram": "是 否 跨",
+      "dup_source_ratio": 0.8533504619142456,
+      "unique_sources": 57877,
+      "unique_pairs": 57877,
+      "unique_source_tokens": 1324073,
+      "top_sources": [
+        [
+          "是否跨境出口专供货源: 是",
+          5872
+        ],
+        [
+          "是否进口: 否",
+          4732
+        ],
+        [
+          "货源类别: 现货",
+          4517
+        ],
+        [
+          "图案: 纯色",
+          4337
+        ],
+        [
+          "有可授权的自有品牌: 是",
+          3733
+        ]
+      ]
+    },
+    "H2_tiki_desc": {
+      "rows": 87056,
+      "tokens": 1494906,
+      "tokens_per_row_med": 6.0,
+      "tokens_per_row_p95": 16.0,
+      "src_chars_med": 29.0,
+      "tgt_chars_med": 10.0,
+      "vocab": 16862,
+      "ttr": 0.01127963898733432,
+      "hapax_ratio": 0.09838690546791602,
+      "distinct_2": 0.13608702375998635,
+      "distinct_3": 0.2504521682787985,
+      "within_row_rep_3": 0.0024938541765623535,
+      "rows_with_repeat_3": 0.021790571586105496,
+      "top_trigram_share": 0.02345906419215995,
+      "top_trigram": "xuất xứ made",
+      "dup_source_ratio": 0.7765461312258776,
+      "unique_sources": 19453,
+      "unique_pairs": 19454,
+      "unique_source_tokens": 279089,
+      "top_sources": [
+        [
+          "Sản phẩm có được bảo hành không?: Không",
+          9425
+        ],
+        [
+          "Xuất xứ thương hiệu: Việt Nam",
+          5984
+        ],
+        [
+          "Xuất xứ (Made in): Việt Nam",
+          4828
+        ],
+        [
+          "Xuất xứ (Made in): Trung Quốc",
+          3411
+        ],
+        [
+          "Sản phẩm có được bảo hành không?: Có",
+          2918
+        ]
+      ]
+    },
+    "H3_tiki_desc_ctx": {
+      "rows": 87112,
+      "tokens": 1499475,
+      "tokens_per_row_med": 6.0,
+      "tokens_per_row_p95": 16.0,
+      "src_chars_med": 29.0,
+      "tgt_chars_med": 10.0,
+      "vocab": 16959,
+      "ttr": 0.011309958485469914,
+      "hapax_ratio": 0.10071348546494487,
+      "distinct_2": 0.13682254400592628,
+      "distinct_3": 0.2516242243302439,
+      "within_row_rep_3": 0.0025287422979528066,
+      "rows_with_repeat_3": 0.021971714574341078,
+      "top_trigram_share": 0.023382187688554868,
+      "top_trigram": "xuất xứ made",
+      "dup_source_ratio": 0.7760813665166681,
+      "unique_sources": 19506,
+      "unique_pairs": 19651,
+      "unique_source_tokens": 280600,
+      "top_sources": [
+        [
+          "Sản phẩm có được bảo hành không?: Không",
+          9425
+        ],
+        [
+          "Xuất xứ thương hiệu: Việt Nam",
+          5984
+        ],
+        [
+          "Xuất xứ (Made in): Việt Nam",
+          4828
+        ],
+        [
+          "Xuất xứ (Made in): Trung Quốc",
+          3411
+        ],
+        [
+          "Sản phẩm có được bảo hành không?: Có",
+          2918
+        ]
+      ]
+    }
+  },
+  "filtered": {
+    "H1_1688_desc": {
+      "rows": 394662,
+      "rows_hit_eval_product": 3672,
+      "rows_hit_eval_source": 0,
+      "rows_after_product_filter": 390990,
+      "pct_removed": 0.009304164069507579,
+      "tokens_after_filter": 7344915,
+      "unique_pairs_after_filter": 57260,
+      "unique_source_tokens_after_filter": 1309728,
+      "quality_after_filter": {
+        "rows": 390990,
+        "tokens": 7342978,
+        "tokens_per_row_med": 6.0,
+        "tokens_per_row_p95": 18.0,
+        "src_chars_med": 9.0,
+        "tgt_chars_med": 29.0,
+        "vocab": 30878,
+        "ttr": 0.0042051058848331015,
+        "hapax_ratio": 0.10126951227411102,
+        "distinct_2": 0.05018476490630937,
+        "distinct_3": 0.11659291599221454,
+        "within_row_rep_3": 0.008763479161099869,
+        "rows_with_repeat_3": 0.02471930228394588,
+        "top_trigram_share": 0.0031207786548393653,
+        "top_trigram": "是 否 跨",
+        "dup_source_ratio": 0.8535512417197371,
+        "unique_sources": 57260,
+        "unique_pairs": 57260,
+        "unique_source_tokens": 1309728,
+        "top_sources": [
+          [
+            "是否跨境出口专供货源: 是",
+            5827
+          ],
+          [
+            "是否进口: 否",
+            4678
+          ],
+          [
+            "货源类别: 现货",
+            4484
+          ],
+          [
+            "图案: 纯色",
+            4297
+          ],
+          [
+            "有可授权的自有品牌: 是",
+            3706
+          ]
+        ]
+      }
+    },
+    "H2_tiki_desc": {
+      "rows": 87056,
+      "rows_hit_eval_product": 3415,
+      "rows_hit_eval_source": 0,
+      "rows_after_product_filter": 83641,
+      "pct_removed": 0.0392276235986032,
+      "tokens_after_filter": 1436264,
+      "unique_pairs_after_filter": 18751,
+      "unique_source_tokens_after_filter": 267495,
+      "quality_after_filter": {
+        "rows": 83641,
+        "tokens": 1433297,
+        "tokens_per_row_med": 6.0,
+        "tokens_per_row_p95": 16.0,
+        "src_chars_med": 29.0,
+        "tgt_chars_med": 10.0,
+        "vocab": 16547,
+        "ttr": 0.01154471124965726,
+        "hapax_ratio": 0.09953465885054692,
+        "distinct_2": 0.1377366584967592,
+        "distinct_3": 0.2524736698773353,
+        "within_row_rep_3": 0.0024297653765519662,
+        "rows_with_repeat_3": 0.02153250200260638,
+        "top_trigram_share": 0.023565290785374494,
+        "top_trigram": "xuất xứ made",
+        "dup_source_ratio": 0.7758276443371074,
+        "unique_sources": 18750,
+        "unique_pairs": 18751,
+        "unique_source_tokens": 267495,
+        "top_sources": [
+          [
+            "Sản phẩm có được bảo hành không?: Không",
+            9078
+          ],
+          [
+            "Xuất xứ thương hiệu: Việt Nam",
+            5755
+          ],
+          [
+            "Xuất xứ (Made in): Việt Nam",
+            4645
+          ],
+          [
+            "Xuất xứ (Made in): Trung Quốc",
+            3275
+          ],
+          [
+            "Sản phẩm có được bảo hành không?: Có",
+            2809
+          ]
+        ]
+      }
+    },
+    "H3_tiki_desc_ctx": {
+      "rows": 87112,
+      "rows_hit_eval_product": 3419,
+      "rows_hit_eval_source": 0,
+      "rows_after_product_filter": 83693,
+      "pct_removed": 0.03924832399669391,
+      "tokens_after_filter": 1440623,
+      "unique_pairs_after_filter": 18936,
+      "unique_source_tokens_after_filter": 268944,
+      "quality_after_filter": {
+        "rows": 83693,
+        "tokens": 1437694,
+        "tokens_per_row_med": 6.0,
+        "tokens_per_row_p95": 16.0,
+        "src_chars_med": 29.0,
+        "tgt_chars_med": 10.0,
+        "vocab": 16647,
+        "ttr": 0.011578959083087221,
+        "hapax_ratio": 0.10176007689073106,
+        "distinct_2": 0.1384556209878508,
+        "distinct_3": 0.2536252947687569,
+        "within_row_rep_3": 0.002466288612845997,
+        "rows_with_repeat_3": 0.021722246782885066,
+        "top_trigram_share": 0.023487174551229607,
+        "top_trigram": "xuất xứ made",
+        "dup_source_ratio": 0.7753814536460636,
+        "unique_sources": 18799,
+        "unique_pairs": 18936,
+        "unique_source_tokens": 268944,
+        "top_sources": [
+          [
+            "Sản phẩm có được bảo hành không?: Không",
+            9078
+          ],
+          [
+            "Xuất xứ thương hiệu: Việt Nam",
+            5755
+          ],
+          [
+            "Xuất xứ (Made in): Việt Nam",
+            4645
+          ],
+          [
+            "Xuất xứ (Made in): Trung Quốc",
+            3275
+          ],
+          [
+            "Sản phẩm có được bảo hành không?: Có",
+            2809
+          ]
+        ]
+      }
+    }
+  },
+  "h2_h3_overlap": {
+    "pairs_H2": 19454,
+    "pairs_H3": 19651,
+    "pairs_common": 16816,
+    "pct_H2_in_H3": 0.8643980672355299,
+    "pct_H3_in_H2": 0.8557325326955372
+  }
+}

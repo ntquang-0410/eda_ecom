@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "target_tokens": 4841702.6313000005,
+  "actual_tokens": 4841872.6371,
+  "rows_source": 57406,
+  "rows_subsampled": 17695,
+  "epochs_at_4M": 0.8261266455773127,
+  "baseline_A_epochs": 0.8261556532078875,
+  "group_share": {
+    "1688_description": 0.5295,
+    "1688_title": 0.0473,
+    "tiki_description": 0.3918,
+    "tiki_title": 0.0314
+  }
+}

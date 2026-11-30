@@ -50,20 +50,25 @@ def compute_comet(hyp: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
     da = load_from_checkpoint(download_model("Unbabel/wmt22-comet-da"))
     qe = load_from_checkpoint(download_model("Unbabel/wmt20-comet-qe-da"))
 
+    def _predict(model, data, batch_size=16):
+        try:
+            return model.predict(data, batch_size=batch_size, gpus=1)
+        except Exception as e:  # ROCm/VRAM không ổn định -> chấm CPU
+            print(f"COMET GPU fail ({type(e).__name__}: {e}); fallback CPU", flush=True)
+            return model.predict(data, batch_size=batch_size, gpus=0)
+
     a = ev[(ev.dataset == "1688")].copy()
     a["hyp"] = [h.hyp.get(e, "") for e in a.eval_id]
     a = a[a.hyp.str.strip().ne("")]
-    out_a = da.predict([{"src": s, "mt": m, "ref": r}
-                        for s, m, r in zip(a.source, a.hyp, a.reference)],
-                       batch_size=16, gpus=1)
+    out_a = _predict(da, [{"src": s, "mt": m, "ref": r}
+                          for s, m, r in zip(a.source, a.hyp, a.reference)])
     da_df = pd.DataFrame({"eval_id": a.eval_id.to_numpy(),
                           "score": np.asarray(out_a.scores, dtype=float)})
 
     t = ev[(ev.dataset == "tiki")].copy()
     t["hyp"] = [h.hyp.get(e, "") for e in t.eval_id]
     t = t[t.hyp.str.strip().ne("")]
-    out_t = qe.predict([{"src": s, "mt": m} for s, m in zip(t.source, t.hyp)],
-                       batch_size=16, gpus=1)
+    out_t = _predict(qe, [{"src": s, "mt": m} for s, m in zip(t.source, t.hyp)])
     qe_df = pd.DataFrame({"eval_id": t.eval_id.to_numpy(),
                           "score": np.asarray(out_t.scores, dtype=float)})
     return da_df, qe_df

@@ -1,0 +1,26 @@
+[18:02:48] units 15494 | sample draws 52264 steps 500 | eval 858
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights:  49%|████▉     | 252/512 [00:00<00:00, 2496.17it/s]Loading weights:  98%|█████████▊| 502/512 [00:00<00:00, 1262.68it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 990.93it/s] 
+/usr/local/lib/python3.12/dist-packages/transformers/modeling_utils.py:3204: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
+[18:03:20] step 0/499 min=0.3 lr=3.00e-06
+[18:07:55] step 25/499 min=4.9 lr=2.98e-05
+[18:12:49] step 50/499 min=9.8 lr=2.92e-05
+[18:17:18] step 75/499 min=14.3 lr=2.83e-05
+[18:21:56] save adapter_ckpt step 100 md5=55d2d02b88ff29e4c67701d523033cea
+[18:21:58] HF push ntquang0410/nllb-tiki-campaign-1792:nllb_b_s2025/step100
+[18:22:12] step 100/499 min=19.2 lr=2.71e-05
+[18:26:45] step 125/499 min=23.8 lr=2.55e-05
+[18:31:14] step 150/499 min=28.3 lr=2.37e-05
+[18:35:45] step 175/499 min=32.8 lr=2.17e-05
+[18:39:55] save adapter_ckpt step 200 md5=9dfa894e796b1b4cf9a324c4db408528
+[18:39:58] HF push ntquang0410/nllb-tiki-campaign-1792:nllb_b_s2025/step200
+[18:40:08] step 200/499 min=37.1 lr=1.95e-05
+[18:44:44] step 225/499 min=41.7 lr=1.73e-05
+[18:49:43] step 250/499 min=46.7 lr=1.49e-05
+[18:54:48] step 275/499 min=51.8 lr=1.26e-05
+[18:59:16] save adapter_ckpt step 300 md5=42ddb362784f4266da334b000d5ac3ad
+[18:59:18] HF push ntquang0410/nllb-tiki-campaign-1792:nllb_b_s2025/step300
+[18:59:28] step 300/499 min=56.5 lr=1.03e-05
+[19:03:51] step 325/499 min=60.9 lr=8.11e-06
+[19:08:35] step 350/499 min=65.6 lr=6.11e-06
