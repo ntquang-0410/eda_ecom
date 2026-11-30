@@ -7,3 +7,6 @@
 [18:21:50] step 25/499 min=18.9 lr=2.98e-05
 [18:39:10] step 50/499 min=36.2 lr=2.92e-05
 [18:55:56] step 75/499 min=52.9 lr=2.83e-05
+[19:11:37] save adapter_ckpt step 100 md5=156878467f5883ce40199ee3be53db79
+[19:11:39] HF push ntquang0410/nllb-tiki-campaign-1792:nllb_b_s42/step100
+[19:12:30] step 100/499 min=69.5 lr=2.71e-05

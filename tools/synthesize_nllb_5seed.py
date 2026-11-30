@@ -262,7 +262,15 @@ def main() -> None:
     aq = [r["A_qe"] for r in rows]
     bq = [r["B_qe"] for r in rows]
     dq = [r["delta_qe"] for r in rows]
-    sig = "CÓ" if boot["ci_low"] > 0 else ("NGƯỢC" if boot["ci_high"] < 0 else "KHÔNG")
+    if boot["ci_low"] > 0:
+        concl = "CI hoàn toàn > 0 → **A tốt hơn B có ý nghĩa thống kê**."
+        sig_label = "A > B"
+    elif boot["ci_high"] < 0:
+        concl = "CI hoàn toàn < 0 → **B tốt hơn A có ý nghĩa thống kê**."
+        sig_label = "B > A"
+    else:
+        concl = "CI chứa 0 → **chưa đủ bằng chứng A khác B**."
+        sig_label = "không kết luận"
     sign_pos = sum(1 for v in d_vals if v > 0)
 
     md = [
@@ -290,10 +298,7 @@ def main() -> None:
            f"- 95% CI: **[{boot['ci_low']:+.4f}, {boot['ci_high']:+.4f}]**",
            f"- Bootstrap mean ± SD: {boot['boot_mean']:+.4f} ± {boot['boot_sd']:.4f}",
            f"- p (một phía, A > B): **{boot['p_one_sided_A_gt_B']:.4f}**; p (hai phía): {boot['p_two_sided']:.4f}",
-           f"- Kết luận: CI **{sig}** chứa 0 → "
-           + ("**A tốt hơn B có ý nghĩa thống kê**." if sig == "CÓ"
-              else ("**B tốt hơn A có ý nghĩa thống kê**." if sig == "NGƯỢC"
-                    else "**chưa đủ bằng chứng A khác B**.")), "",
+           f"- Kết luận: {concl}", "",
            "Phương pháp: lấy trung bình COMET-da của 5 seed cho từng `eval_id`, rồi resample "
            "**cluster `product_id`** 2.000 lần (giữ toàn bộ dòng trong cluster); tính lại Δ mean. "
            "Đây là bootstrap theo cụm, phù hợp vì các dòng cùng sản phẩm không độc lập.", "",
@@ -330,7 +335,7 @@ def main() -> None:
            f"- Sau khi cân bằng epoch (cùng 4M token, ~0,936 epoch), A-natural đạt "
            f"**{np.mean(a_vals):.4f} ± {np.std(a_vals, ddof=1):.4f}**, B-subsample đạt "
            f"**{np.mean(b_vals):.4f} ± {np.std(b_vals, ddof=1):.4f}** trên COMET-da 1688.",
-           f"- Δ = **{np.mean(d_vals):+.4f}**, 95% CI **[{boot['ci_low']:+.4f}, {boot['ci_high']:+.4f}]** → {sig}.",
+           f"- Δ = **{np.mean(d_vals):+.4f}**, 95% CI **[{boot['ci_low']:+.4f}, {boot['ci_high']:+.4f}]** → {sig_label}.",
            "- Nếu CI chứa 0: không thể khẳng định A hơn B; nếu CI > 0: A thực sự tốt hơn B sau khi "
            "đã cân bằng epoch. Đây là kết luận chính thức thay cho so sánh 2 seed trước đó.", "",
            "## 7. Hình", "",
@@ -367,7 +372,7 @@ def main() -> None:
         f"- Δ (A−B) = **{boot['observed']:+.4f}**, 95% CI **[{boot['ci_low']:+.4f}, {boot['ci_high']:+.4f}]**, "
         f"p một phía = {boot['p_one_sided_A_gt_B']:.4f} (2.000 lần, cluster = `product_id`, "
         f"{boot['n_clusters']} cluster / {boot['n_rows']} dòng).",
-        f"- Kết luận: CI **{sig}** chứa 0.", "",
+        f"- Kết luận: {concl}", "",
         "## 3. Per-seed", "",
         "| Seed | A COMET-da | B COMET-da | Δ | A QE | B QE |", "|---:|---:|---:|---:|---:|---:|"]
     for r in rows:

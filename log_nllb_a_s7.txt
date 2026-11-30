@@ -5,3 +5,4 @@
 /opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
 [18:04:24] step 0/499 min=1.4 lr=3.00e-06
 [18:37:06] step 25/499 min=34.1 lr=2.98e-05
+[19:09:09] step 50/499 min=66.2 lr=2.92e-05

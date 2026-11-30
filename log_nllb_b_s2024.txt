@@ -7,3 +7,4 @@
 [18:21:40] step 25/499 min=18.7 lr=2.98e-05
 [18:39:37] step 50/499 min=36.6 lr=2.92e-05
 [18:58:38] step 75/499 min=55.7 lr=2.83e-05
+[19:16:19] save adapter_ckpt step 100 md5=53273bad2b817526e0e1cb4f1d30fb58
