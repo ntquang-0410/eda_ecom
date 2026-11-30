@@ -29,3 +29,4 @@
 [22:36:27] HF push ntquang0410/nllb-tiki-campaign-1792:nllb_b_s123/step400
 [22:36:56] step 400/499 min=274.0 lr=2.81e-06
 [22:54:23] step 425/499 min=291.4 lr=1.59e-06
+[23:10:42] step 450/499 min=307.7 lr=7.05e-07
