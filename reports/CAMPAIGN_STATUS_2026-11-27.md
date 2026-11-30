@@ -199,3 +199,16 @@ Không thể hoàn tất trong một phiên; registry + runner cho phép chạy 
 - Đã đẩy **Qwen3-4B A seed 42 @1792** lên acc03 (`nadsa091/tiki-m4b-a-s42-1792`) để so trực tiếp
   với seed 42 @960 (0,8584) — cùng seed, khác max_seq.
 - EcomGPT inference-only (batch 2) vẫn RUNNING trên acc01 (>3 h; 1.500 dòng, 300 dòng max_new=768).
+
+## 18. Cập nhật 17:45 UTC 29/11 — EcomGPT retry THẤT BẠI; SSH Colab không có A100
+
+- **EcomGPT B-natural retry (lr 5e-5): FAILED.** Train xong 500/500 nhưng inference cho
+  **1.499/1.500 hyp rỗng** (1 dòng còn lại lặp "phí phí … 费费费 …"). So với lr 1e-4 (1.471 rỗng) →
+  **giảm LR không cứu được**; đây là suy biến do dữ liệu/recipe B-natural, không phải LR.
+  Artefact giữ để điều tra: `.artifacts/hyp/hyp_ecomgpt_b_natural_lr5e5_seed42_FAILED.parquet`.
+  Không chấm, không dùng cell này.
+- **Colab `colab_a100`:** không có phiên A100; `ssh colab_a100` báo
+  *"đang có 1 assignment khác nên KHÔNG tạo thêm"* (phiên CPU `m-s-usc1c0-3hqhb7ui1z4g0` đang chiếm slot).
+  Muốn thử lại A100 phải `colab stop` phiên CPU rồi `colab new -s colab_a100 --gpu A100` (không dùng ssh proxy).
+- acc03 (4B A seed 42 @1792) vẫn RUNNING, sẽ chạm 12 h ~19:12.
+- acc02 đang trống.
