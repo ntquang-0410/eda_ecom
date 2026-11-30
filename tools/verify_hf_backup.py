@@ -42,6 +42,8 @@ def expected(run: str) -> list[str]:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--json", action="store_true")
+    ap.add_argument("--final", action="store_true",
+                    help="kiểm tra thêm báo cáo khoa học cuối cùng + chi phí GPU")
     args = ap.parse_args()
 
     api = HfApi(token=os.environ.get("HF_TOKEN"))
@@ -65,7 +67,11 @@ def main() -> None:
                "reports/figures/nllb_comet_by_seed.png",
                "reports/figures/nllb_bootstrap_delta.png",
                "reports/figures/nllb_loss_curve.png",
+               "reports/figures/nllb_loss_curve_by_seed.png",
                "reports/figures/nllb_delta_by_stratum.png"]
+    if args.final:
+        reports += ["reports/FINAL_SCIENTIFIC_REPORT.md", "reports/GPU_COST.md",
+                    "reports/gpu_cost.json", "reports/logs_archive.tar.gz"]
     for path in reports:
         ok = path in sizes and sizes[path] > 0
         rows.append({"run": "reports", "path": path, "ok": ok, "size": sizes.get(path, 0)})
