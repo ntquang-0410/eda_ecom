@@ -17,3 +17,4 @@
 [22:16:15] HF push ntquang0410/nllb-tiki-campaign-1792:nllb_a_s2025/step200
 [22:17:35] step 200/499 min=254.6 lr=1.95e-05
 [22:47:03] step 225/499 min=284.1 lr=1.73e-05
+[23:18:27] step 250/499 min=315.5 lr=1.49e-05
