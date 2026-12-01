@@ -8,3 +8,5 @@
 [07:36:37] balanced step 25/500 min=25.3
 [07:58:57] balanced step 50/500 min=47.6
 [08:22:11] balanced step 75/500 min=70.8
+[08:44:00] checkpoint adapter_balanced_seed123_ckpt step 100
+[08:44:41] balanced step 100/500 min=93.3
