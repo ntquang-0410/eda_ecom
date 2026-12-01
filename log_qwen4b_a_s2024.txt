@@ -20,3 +20,4 @@
 [17:04:31] natural step 275/500 min=428.1
 [17:30:30] checkpoint adapter_natural_seed2024_ckpt step 300
 [17:31:51] natural step 300/500 min=455.5
+[17:58:28] natural step 325/500 min=482.1
