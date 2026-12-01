@@ -226,3 +226,35 @@ Traceback (most recent call last):
     import sacrebleu
 ModuleNotFoundError: No module named 'sacrebleu'
 [2026-12-01T03:34:15Z] SCORE FAIL nllb_a_1792 seed 7 (attempt 3); sleep 120
+[2026-12-01T03:36:16Z] SCORE nllb_b_sub427_1792 seed 7 (attempt 1)
+Traceback (most recent call last):
+  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
+    import canonical_eval as ce
+  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
+    import sacrebleu
+ModuleNotFoundError: No module named 'sacrebleu'
+[2026-12-01T03:36:16Z] SCORE FAIL nllb_b_sub427_1792 seed 7 (attempt 1); sleep 120
+[2026-12-01T03:38:16Z] SCORE nllb_b_sub427_1792 seed 7 (attempt 2)
+Traceback (most recent call last):
+  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
+    import canonical_eval as ce
+  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
+    import sacrebleu
+ModuleNotFoundError: No module named 'sacrebleu'
+[2026-12-01T03:38:16Z] SCORE FAIL nllb_b_sub427_1792 seed 7 (attempt 2); sleep 120
+[2026-12-01T03:40:16Z] SCORE nllb_b_sub427_1792 seed 7 (attempt 3)
+Traceback (most recent call last):
+  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
+    import canonical_eval as ce
+  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
+    import sacrebleu
+ModuleNotFoundError: No module named 'sacrebleu'
+[2026-12-01T03:40:17Z] SCORE FAIL nllb_b_sub427_1792 seed 7 (attempt 3); sleep 120
+[2026-12-01T03:42:17Z] SCORE nllb_a_1792 seed 42 (attempt 1)
+Traceback (most recent call last):
+  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
+    import canonical_eval as ce
+  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
+    import sacrebleu
+ModuleNotFoundError: No module named 'sacrebleu'
+[2026-12-01T03:42:17Z] SCORE FAIL nllb_a_1792 seed 42 (attempt 1); sleep 120
