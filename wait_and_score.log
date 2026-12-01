@@ -105,3 +105,8 @@
 [2026-12-01T03:17:47Z] === wait_and_score start (repo=ntquang0410/nllb-tiki-campaign-1792) ===
 [2026-12-01T03:17:47Z] training in progress: 2 job(s)
 [2026-12-01T03:22:47Z] training in progress: 2 job(s)
+[2026-12-01T03:27:47Z] all training processes finished; chờ 120s để GPU nhả VRAM
+[2026-12-01T03:29:47Z] fix empty hyp BEFORE scoring
+[03:29:51] nllb_a_s7: 3 hyp rỗng -> sinh lại
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights:  78%|███████▊  | 397/512 [00:00<00:00, 3943.85it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 3526.23it/s]
+/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
