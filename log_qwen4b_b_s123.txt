@@ -5,3 +5,4 @@
   warnings.warn(
 /opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
 [07:12:33] balanced step 0/500 min=1.2
+[07:36:37] balanced step 25/500 min=25.3
