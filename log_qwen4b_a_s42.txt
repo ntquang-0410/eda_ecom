@@ -1,8 +1,7 @@
-[05:31:54] leak-check product_id: 0 sản phẩm trùng train/eval
-[05:31:57] natural: 500 steps, actual share {'1688_attribute': 0.675, '1688_title': 0.159, 'tiki_attribute': 0.076, 'tiki_title': 0.09}
-Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 10489.25it/s]
+[07:03:20] leak-check product_id: 0 sản phẩm trùng train/eval
+[07:03:22] natural: 500 steps, actual share {'1688_attribute': 0.675, '1688_title': 0.159, 'tiki_attribute': 0.076, 'tiki_title': 0.09}
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 5231.12it/s]
 /usr/local/lib/python3.12/dist-packages/transformers/modeling_utils.py:3204: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
   warnings.warn(
 /opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
-[05:37:56] natural step 0/500 min=4.9
-[06:46:22] natural step 25/500 min=73.4
+[07:05:24] natural step 0/500 min=1.4
