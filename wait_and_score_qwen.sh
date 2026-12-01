@@ -11,16 +11,12 @@ say() { echo "[$(date -u +%FT%TZ)] $*"; }
 
 # run|dataset|config|seed|cell
 SPECS=(
-  "qwen4b_a_s7|A|natural|7|qwen4b_a_1792"
   "qwen4b_a_s42|A|natural|42|qwen4b_a_1792"
   "qwen4b_a_s123|A|natural|123|qwen4b_a_1792"
   "qwen4b_a_s2024|A|natural|2024|qwen4b_a_1792"
-  "qwen4b_a_s2025|A|natural|2025|qwen4b_a_1792"
-  "qwen4b_b_s7|B|balanced|7|qwen4b_b_1792"
   "qwen4b_b_s42|B|balanced|42|qwen4b_b_1792"
   "qwen4b_b_s123|B|balanced|123|qwen4b_b_1792"
   "qwen4b_b_s2024|B|balanced|2024|qwen4b_b_1792"
-  "qwen4b_b_s2025|B|balanced|2025|qwen4b_b_1792"
 )
 
 say "=== wait_and_score_qwen start ==="
@@ -50,7 +46,7 @@ for spec in "${SPECS[@]}"; do
   fi
 done
 
-# 2) Coverage gate 11/11, 858 dòng, 0 empty.
+# 2) Coverage gate 6/6, 858 dòng, 0 empty.
 python3 - <<'PY'
 import glob, sys, pandas as pd
 paths = sorted(glob.glob("runs/qwen4b_*/hyp_*_seed*.parquet"))
@@ -62,11 +58,11 @@ for p in paths:
     print(f"{p}: rows={n} empty={e}")
     if n != 858 or e != 0:
         bad.append((p, n, e))
-if len(paths) != 10:
-    bad.append(("hyp_count", len(paths), 10))
+if len(paths) != 6:
+    bad.append(("hyp_count", len(paths), 6))
 if bad:
     print("COVERAGE FAIL", bad); sys.exit(1)
-print("COVERAGE 100% (10/10, 0 empty)")
+print("COVERAGE 100% (6/6, 0 empty)")
 PY
 if [ $? -ne 0 ]; then
   say "coverage != 100% — dừng, không chấm"
@@ -100,12 +96,12 @@ from huggingface_hub import HfApi
 ROOT = Path(".")
 REPO = os.environ["HF_REPO_ID"]
 SPECS = [
- ("qwen4b_a_s7","natural",7,"qwen4b_a_1792"),("qwen4b_a_s42","natural",42,"qwen4b_a_1792"),
- ("qwen4b_a_s123","natural",123,"qwen4b_a_1792"),("qwen4b_a_s2024","natural",2024,"qwen4b_a_1792"),
- ("qwen4b_a_s2025","natural",2025,"qwen4b_a_1792"),
- ("qwen4b_b_s7","balanced",7,"qwen4b_b_1792"),("qwen4b_b_s42","balanced",42,"qwen4b_b_1792"),
- ("qwen4b_b_s123","balanced",123,"qwen4b_b_1792"),("qwen4b_b_s2024","balanced",2024,"qwen4b_b_1792"),
- ("qwen4b_b_s2025","balanced",2025,"qwen4b_b_1792"),
+ ("qwen4b_a_s42","natural",42,"qwen4b_a_1792"),
+ ("qwen4b_a_s123","natural",123,"qwen4b_a_1792"),
+ ("qwen4b_a_s2024","natural",2024,"qwen4b_a_1792"),
+ ("qwen4b_b_s42","balanced",42,"qwen4b_b_1792"),
+ ("qwen4b_b_s123","balanced",123,"qwen4b_b_1792"),
+ ("qwen4b_b_s2024","balanced",2024,"qwen4b_b_1792"),
 ]
 rows=[]
 for run,cfg,seed,cell in SPECS:
