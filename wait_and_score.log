@@ -282,3 +282,27 @@ Traceback (most recent call last):
     import sacrebleu
 ModuleNotFoundError: No module named 'sacrebleu'
 [2026-12-01T03:48:19Z] SCORE FAIL nllb_b_sub427_1792 seed 42 (attempt 1); sleep 120
+[2026-12-01T03:50:19Z] SCORE nllb_b_sub427_1792 seed 42 (attempt 2)
+Traceback (most recent call last):
+  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
+    import canonical_eval as ce
+  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
+    import sacrebleu
+ModuleNotFoundError: No module named 'sacrebleu'
+[2026-12-01T03:50:19Z] SCORE FAIL nllb_b_sub427_1792 seed 42 (attempt 2); sleep 120
+[2026-12-01T03:52:19Z] SCORE nllb_b_sub427_1792 seed 42 (attempt 3)
+Traceback (most recent call last):
+  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
+    import canonical_eval as ce
+  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
+    import sacrebleu
+ModuleNotFoundError: No module named 'sacrebleu'
+[2026-12-01T03:52:19Z] SCORE FAIL nllb_b_sub427_1792 seed 42 (attempt 3); sleep 120
+[2026-12-01T03:54:20Z] SCORE nllb_a_1792 seed 123 (attempt 1)
+Traceback (most recent call last):
+  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
+    import canonical_eval as ce
+  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
+    import sacrebleu
+ModuleNotFoundError: No module named 'sacrebleu'
+[2026-12-01T03:54:20Z] SCORE FAIL nllb_a_1792 seed 123 (attempt 1); sleep 120
