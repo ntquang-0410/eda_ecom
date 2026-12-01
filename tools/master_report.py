@@ -49,6 +49,34 @@ def pct(v: float) -> str:
     return f"{100*v:.1f}%"
 
 
+
+def qwen_bootstrap():
+    try:
+        idx = pd.read_parquet(ROOT / "data/cleaned/eval_paired_858.parquet")[["eval_id", "product_id"]]
+        idx["eval_id"] = idx.eval_id.astype(str)
+        idx["product_id"] = idx.product_id.astype(str)
+        def mean(cell):
+            ss = []
+            for sd in QWEN_SEEDS["A"]:
+                d = pd.read_parquet(ROOT / f".artifacts/canonical/{cell}/seed{sd}.parquet")
+                d["eval_id"] = d.eval_id.astype(str)
+                ss.append(d[d.dataset == "1688"][["eval_id", "comet_da"]]
+                          .set_index("eval_id")["comet_da"].rename(sd))
+            return pd.concat(ss, axis=1).mean(axis=1)
+        a, b = mean(QWEN_CELLS["A"]), mean(QWEN_CELLS["B"])
+        df = pd.DataFrame({"a": a, "b": b}).join(idx.set_index("eval_id"), how="inner").dropna()
+        cl = df.groupby("product_id").agg(sa=("a", "sum"), sb=("b", "sum"), n=("a", "size"))
+        sa, sb, nn = cl.sa.to_numpy(), cl.sb.to_numpy(), cl.n.to_numpy()
+        obs = float((sa.sum() - sb.sum()) / nn.sum())
+        rng = np.random.default_rng(2026)
+        pick = rng.integers(0, len(cl), size=(2000, len(cl)))
+        boot = (sa[pick].sum(1) - sb[pick].sum(1)) / nn[pick].sum(1)
+        lo, hi = np.percentile(boot, [2.5, 97.5])
+        p1 = float((boot <= 0).mean())
+        return obs, float(lo), float(hi), p1
+    except Exception:
+        return None
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--push", action="store_true")
@@ -105,6 +133,13 @@ def main() -> None:
         f"| Qwen A-natural | {fmt(qa)} | 42, 123, 2024 |",
         f"| Qwen B-balanced | {fmt(qb)} | 42, 123, 2024 |",
         f"| Qwen H2H3 ablation | {fmt(qh)} | 42 |", "",
+    ]
+    qbs = qwen_bootstrap()
+    if qbs:
+        obs, lo, hi, p1 = qbs
+        md += [f"- Qwen A/B paired cluster bootstrap (2.000 lần, cluster `product_id`): "
+               f"Δ = **{obs:+.4f}**, 95% CI **[{lo:+.4f}, {hi:+.4f}]**, p một phía = {p1:.4f}.", ""]
+    md += [
         "## 3. So sánh dữ liệu A/B vs H1/H2/H3", "",
         "| Bộ | Dòng | Cặp unique | Source trùng | distinct-3 | Leak |", "|---|---:|---:|---:|---:|---:|",
     ]

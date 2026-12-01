@@ -46,8 +46,7 @@ def main() -> None:
     sizes = {getattr(x, "path", ""): getattr(x, "size", 0) for x in tree if getattr(x, "path", "")}
     exp = expected()
     if args.ab_only:
-        exp = [p for p in exp if not p.startswith("qwen4b_h2h3_ablation_s42/")
-               and not p.startswith("scores/qwen4b_h2h3_ablation/")]
+        exp = [p for p in exp if "qwen4b_h2h3_ablation" not in p]
     missing = [p for p in exp if p not in sizes or sizes[p] <= 0]
     if args.json:
         print(json.dumps({"repo": REPO, "ok": not missing, "missing": missing}, ensure_ascii=False, indent=2))
