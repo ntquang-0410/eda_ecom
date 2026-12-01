@@ -27,3 +27,11 @@
 [17:59:20] natural step 400/500 min=483.0
 [18:12:26] natural step 425/500 min=496.1
 [18:25:30] natural step 450/500 min=509.1
+[18:37:51] natural step 475/500 min=521.5
+[18:45:41] checkpoint adapter_natural_seed42_ckpt step 500
+/usr/local/lib/python3.12/dist-packages/transformers/modeling_utils.py:3289: FutureWarning: `gradient_checkpointing_disable` is deprecated and will be removed in v6. Use `activation_checkpointing_disable` instead.
+  warnings.warn(
+[18:45:45] generate max_new=64 bucket=64 rows=1
+[18:45:47] generate max_new=64 bucket=128 rows=373
+[18:48:05] generate max_new=64 bucket=256 rows=7
+[18:48:11] generate max_new=256 bucket=64 rows=161
