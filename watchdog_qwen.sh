@@ -32,14 +32,16 @@ while true; do
   for run in runs/qwen4b_*; do
     [ -d "$run" ] || continue
     name=$(basename "$run")
-    if ! pgrep -f -- "--out $run" >/dev/null 2>&1; then
-      continue
-    fi
+    pid=$(pgrep -f -- "--out $run" | head -1)
+    [ -z "$pid" ] && continue
     log="log_${name}.txt"
     if [ -f "$log" ]; then
       age=$(( $(date +%s) - $(stat -c %Y "$log") ))
-      if [ "$age" -gt 3600 ]; then
-        alerts+=("$name stalled: log ${age}s")
+      cpu=$(ps -o pcpu= -p "$pid" 2>/dev/null | tr -d ' ')
+      cpu_int=${cpu%%.*}
+      # Chỉ coi là chết nếu log cũ >2h VÀ CPU gần 0; CPU cao = đang chạy chậm.
+      if [ "$age" -gt 7200 ] && [ "${cpu_int:-0}" -lt 5 ]; then
+        alerts+=("$name stalled: log ${age}s cpu=${cpu:-?}%")
       fi
     fi
   done
