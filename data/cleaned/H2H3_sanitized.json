@@ -1,0 +1,17 @@
+{
+  "H2_raw": 87056,
+  "H3_raw": 87112,
+  "H2_after_leak_filter": 83641,
+  "H3_after_leak_filter": 83693,
+  "H2_after_dedup": 18751,
+  "H3_after_dedup": 18936,
+  "H3_new_vs_H2": 2717,
+  "combined_rows": 21468,
+  "unique_products": 8770,
+  "eff_tokens_million": 1.149,
+  "group_counts": {
+    "h2_attribute": 18751,
+    "h3_attribute": 2717
+  },
+  "eval_products": 641
+}

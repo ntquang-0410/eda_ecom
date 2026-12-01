@@ -204,7 +204,7 @@ def train_one(args, config_name: str, config: dict | None, seed: int,
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default="/kaggle/input/models/qwen-lm/qwen-3/transformers/4b/1")
-    ap.add_argument("--dataset", choices=("A", "B"), required=True)
+    ap.add_argument("--dataset", choices=("A", "B", "H"), required=True)
     ap.add_argument("--data-root", default="/kaggle/input/tiki-weight-ab-processed")
     ap.add_argument("--out", required=True)
     ap.add_argument("--seed", type=int, default=42)

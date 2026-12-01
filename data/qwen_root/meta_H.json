@@ -1,0 +1,11 @@
+{
+  "rows": 21468,
+  "tokens_million": 1.149,
+  "configs": {
+    "natural": null,
+    "balanced": {
+      "h2_attribute": 0.5,
+      "h3_attribute": 0.5
+    }
+  }
+}
