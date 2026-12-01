@@ -17,7 +17,16 @@ SPECS=(
   "qwen4b_b_s42|B|balanced|42|qwen4b_b_1792"
   "qwen4b_b_s123|B|balanced|123|qwen4b_b_1792"
   "qwen4b_b_s2024|B|balanced|2024|qwen4b_b_1792"
+  "qwen4b_h2h3_ablation_s42|H|natural|42|qwen4b_h2h3_ablation"
 )
+
+
+resolve_adapter() {
+  local run="$1" cfg="$2" seed="$3"
+  local a="runs/$run/adapter_${cfg}_seed${seed}"
+  if [ -d "$a" ]; then echo "$a"; return; fi
+  ls -d "runs/$run/adapter_${cfg}_seed${seed}_ckpt" 2>/dev/null | tail -1
+}
 
 say "=== wait_and_score_qwen start ==="
 while pgrep -f 'train_weight_quota_gpu[.]py' >/dev/null 2>&1; do
@@ -32,7 +41,7 @@ sleep 120
 for spec in "${SPECS[@]}"; do
   IFS='|' read -r run ds cfg seed cell <<<"$spec"
   hyp="runs/$run/hyp_${cfg}_seed${seed}.parquet"
-  adapter="runs/$run/adapter_${cfg}_seed${seed}"
+  adapter=$(resolve_adapter "$run" "$cfg" "$seed")
   if [ ! -s "$hyp" ]; then
     say "MISS hyp $hyp"
     continue
@@ -58,11 +67,11 @@ for p in paths:
     print(f"{p}: rows={n} empty={e}")
     if n != 858 or e != 0:
         bad.append((p, n, e))
-if len(paths) != 6:
-    bad.append(("hyp_count", len(paths), 6))
+if len(paths) != 7:
+    bad.append(("hyp_count", len(paths), 7))
 if bad:
     print("COVERAGE FAIL", bad); sys.exit(1)
-print("COVERAGE 100% (6/6, 0 empty)")
+print("COVERAGE 100% (7/7, 0 empty)")
 PY
 if [ $? -ne 0 ]; then
   say "coverage != 100% — dừng, không chấm"
@@ -77,7 +86,7 @@ fail=0
 for spec in "${SPECS[@]}"; do
   IFS='|' read -r run ds cfg seed cell <<<"$spec"
   hyp="runs/$run/hyp_${cfg}_seed${seed}.parquet"
-  adapter="runs/$run/adapter_${cfg}_seed${seed}"
+  adapter=$(resolve_adapter "$run" "$cfg" "$seed")
   say "SCORE $cell seed $seed"
   python3 tools/score_canonical.py --cell "$cell" --seed "$seed" --hyp "$hyp" \
     --compute-comet --adapter-path "$adapter" --base-model /mnt/scratch/models/Qwen3-4B \
@@ -102,6 +111,7 @@ SPECS = [
  ("qwen4b_b_s42","balanced",42,"qwen4b_b_1792"),
  ("qwen4b_b_s123","balanced",123,"qwen4b_b_1792"),
  ("qwen4b_b_s2024","balanced",2024,"qwen4b_b_1792"),
+ ("qwen4b_h2h3_ablation_s42","natural",42,"qwen4b_h2h3_ablation"),
 ]
 rows=[]
 for run,cfg,seed,cell in SPECS:

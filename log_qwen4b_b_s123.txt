@@ -11,3 +11,81 @@
 [08:44:00] checkpoint adapter_balanced_seed123_ckpt step 100
 [08:44:41] balanced step 100/500 min=93.3
 [09:08:23] balanced step 125/500 min=117.0
+[09:29:54] balanced step 150/500 min=138.6
+[09:53:16] balanced step 175/500 min=161.9
+[10:16:17] checkpoint adapter_balanced_seed123_ckpt step 200
+[10:17:24] balanced step 200/500 min=186.0
+[10:40:23] balanced step 225/500 min=209.0
+[11:03:09] balanced step 250/500 min=231.8
+[11:26:44] balanced step 275/500 min=255.4
+[11:50:03] checkpoint adapter_balanced_seed123_ckpt step 300
+[11:50:55] balanced step 300/500 min=279.6
+[12:14:44] balanced step 325/500 min=303.4
+[12:36:01] balanced step 350/500 min=324.7
+[12:58:41] balanced step 375/500 min=347.3
+[13:21:46] checkpoint adapter_balanced_seed123_ckpt step 400
+[13:22:29] balanced step 400/500 min=371.1
+[13:47:06] balanced step 425/500 min=395.7
+[14:10:57] balanced step 450/500 min=419.6
+[14:33:25] balanced step 475/500 min=442.1
+[14:46:38] checkpoint adapter_balanced_seed123_ckpt step 500
+/usr/local/lib/python3.12/dist-packages/transformers/modeling_utils.py:3289: FutureWarning: `gradient_checkpointing_disable` is deprecated and will be removed in v6. Use `activation_checkpointing_disable` instead.
+  warnings.warn(
+[14:46:42] generate max_new=64 bucket=64 rows=1
+[14:46:46] generate max_new=64 bucket=128 rows=373
+[14:57:46] generate max_new=64 bucket=256 rows=7
+[14:58:17] generate max_new=256 bucket=64 rows=161
+[14:59:25] generate max_new=256 bucket=128 rows=140
+[15:03:24] generate max_new=256 bucket=256 rows=10
+[15:04:41] generate max_new=256 bucket=512 rows=5
+[15:06:38] generate max_new=256 bucket=1024 rows=4
+[15:07:37] generate max_new=768 bucket=256 rows=12
+[15:09:17] generate max_new=768 bucket=512 rows=73
+[15:36:04] generate max_new=768 bucket=1024 rows=64
+[16:15:06] generate max_new=768 bucket=1280 rows=8
+[16:19:24] done {'config': 'balanced', 'seed': 123, 'steps': 500, 'tokens': 4004373, 'minutes': 548.1, 'actual_share': {'1688_description': 0.25008930192684276, '1688_title': 0.24993646596684083, 'tiki_description': 0.2500467622339546, 'tiki_title': 0.24992746987236183}, 'exposure': {'1688_description': {'population_rows': 15157, 'draws': 2041, 'unique_rows': 1925, 'coverage_pct': 12.7, 'draws_per_row': 1.06}, '1688_title': {'population_rows': 14540, 'draws': 21442, 'unique_rows': 11295, 'coverage_pct': 77.68, 'draws_per_row': 1.898}, 'tiki_description': {'population_rows': 9113, 'draws': 1800, 'unique_rows': 1611, 'coverage_pct': 17.68, 'draws_per_row': 1.117}, 'tiki_title': {'population_rows': 10356, 'draws': 26755, 'unique_rows': 9567, 'coverage_pct': 92.38, 'draws_per_row': 2.797}}}
+[16:19:25] [
+  {
+    "config": "balanced",
+    "seed": 123,
+    "steps": 500,
+    "tokens": 4004373,
+    "minutes": 548.1,
+    "actual_share": {
+      "1688_description": 0.25008930192684276,
+      "1688_title": 0.24993646596684083,
+      "tiki_description": 0.2500467622339546,
+      "tiki_title": 0.24992746987236183
+    },
+    "exposure": {
+      "1688_description": {
+        "population_rows": 15157,
+        "draws": 2041,
+        "unique_rows": 1925,
+        "coverage_pct": 12.7,
+        "draws_per_row": 1.06
+      },
+      "1688_title": {
+        "population_rows": 14540,
+        "draws": 21442,
+        "unique_rows": 11295,
+        "coverage_pct": 77.68,
+        "draws_per_row": 1.898
+      },
+      "tiki_description": {
+        "population_rows": 9113,
+        "draws": 1800,
+        "unique_rows": 1611,
+        "coverage_pct": 17.68,
+        "draws_per_row": 1.117
+      },
+      "tiki_title": {
+        "population_rows": 10356,
+        "draws": 26755,
+        "unique_rows": 9567,
+        "coverage_pct": 92.38,
+        "draws_per_row": 2.797
+      }
+    }
+  }
+]

@@ -1,8 +1,7 @@
 # Chi phí GPU — campaign NLLB 10 run
 
 - Sinh lúc: 2026-12-01 05:22 UTC
-- Droplet boot: 2026-11-30 16:06 UTC
-- Campaign bắt đầu (log đầu): 2026-11-30 18:02 UTC
+- Droplet boot: 2026-11-30 16:06 UTCaw
 - Ngân sách: **$95**
 
 ## 1. Thời gian

@@ -14,6 +14,7 @@ repo = "ntquang0410/qwen4b-tiki-campaign-1792"
 api = HfApi(token=os.environ["HF_TOKEN"])
 api.create_repo(repo, repo_type="model", private=True, exist_ok=True)
 api.upload_folder(folder_path=ckpt, path_in_repo=dest, repo_id=repo,
-                  repo_type="model", commit_message=f"ckpt {dest}")
+                  repo_type="model", commit_message=f"ckpt {dest}",
+                  ignore_patterns=["README.md"])
 print("uploaded", dest, flush=True)
 PY

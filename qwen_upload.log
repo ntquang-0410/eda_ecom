@@ -118,3 +118,51 @@ Traceback (most recent call last):
     raise ValueError(f"Invalid metadata in README.md.\n{message}") from e
 ValueError: Invalid metadata in README.md.
 - "base_model.0" with value "/mnt/scratch/models/Qwen3-4B" is not valid. Use a model id from https://hf.co/models.
+[2026-12-01T09:26:30Z] upload qwen4b_b_s42 step 100 -> qwen4b-tiki-campaign-1792
+uploaded qwen4b_b_s42/step100
+[2026-12-01T09:27:11Z] upload qwen4b_b_s123 step 100 -> qwen4b-tiki-campaign-1792
+uploaded qwen4b_b_s123/step100
+[2026-12-01T09:27:15Z] upload qwen4b_b_s2024 step 100 -> qwen4b-tiki-campaign-1792
+uploaded qwen4b_b_s2024/step100
+[2026-12-01T10:16:17Z] upload qwen4b_b_s123 step 200 -> qwen4b-tiki-campaign-1792
+uploaded qwen4b_b_s123/step200
+[2026-12-01T10:17:23Z] upload qwen4b_b_s42 step 200 -> qwen4b-tiki-campaign-1792
+uploaded qwen4b_b_s42/step200
+[2026-12-01T10:18:29Z] upload qwen4b_b_s2024 step 200 -> qwen4b-tiki-campaign-1792
+uploaded qwen4b_b_s2024/step200
+[2026-12-01T11:50:03Z] upload qwen4b_b_s123 step 300 -> qwen4b-tiki-campaign-1792
+uploaded qwen4b_b_s123/step300
+[2026-12-01T11:50:49Z] upload qwen4b_b_s42 step 300 -> qwen4b-tiki-campaign-1792
+uploaded qwen4b_b_s42/step300
+[2026-12-01T11:52:01Z] upload qwen4b_b_s2024 step 300 -> qwen4b-tiki-campaign-1792
+uploaded qwen4b_b_s2024/step300
+[2026-12-01T12:42:11Z] upload qwen4b_a_s2024 step 100 -> qwen4b-tiki-campaign-1792
+uploaded qwen4b_a_s2024/step100
+[2026-12-01T12:43:37Z] upload qwen4b_a_s42 step 100 -> qwen4b-tiki-campaign-1792
+uploaded qwen4b_a_s42/step100
+[2026-12-01T12:44:32Z] upload qwen4b_a_s123 step 100 -> qwen4b-tiki-campaign-1792
+uploaded qwen4b_a_s123/step100
+[2026-12-01T13:21:46Z] upload qwen4b_b_s123 step 400 -> qwen4b-tiki-campaign-1792
+uploaded qwen4b_b_s123/step400
+[2026-12-01T13:24:31Z] upload qwen4b_b_s42 step 400 -> qwen4b-tiki-campaign-1792
+uploaded qwen4b_b_s42/step400
+[2026-12-01T13:25:47Z] upload qwen4b_b_s2024 step 400 -> qwen4b-tiki-campaign-1792
+uploaded qwen4b_b_s2024/step400
+[2026-12-01T14:46:22Z] upload qwen4b_b_s42 step 500 -> qwen4b-tiki-campaign-1792
+uploaded qwen4b_b_s42/step500
+[2026-12-01T14:46:38Z] upload qwen4b_b_s123 step 500 -> qwen4b-tiki-campaign-1792
+uploaded qwen4b_b_s123/step500
+[2026-12-01T14:48:51Z] upload qwen4b_b_s2024 step 500 -> qwen4b-tiki-campaign-1792
+uploaded qwen4b_b_s2024/step500
+[2026-12-01T15:28:07Z] upload qwen4b_a_s2024 step 200 -> qwen4b-tiki-campaign-1792
+uploaded qwen4b_a_s2024/step200
+[2026-12-01T15:28:18Z] upload qwen4b_a_s42 step 200 -> qwen4b-tiki-campaign-1792
+uploaded qwen4b_a_s42/step200
+[2026-12-01T15:32:17Z] upload qwen4b_a_s123 step 200 -> qwen4b-tiki-campaign-1792
+uploaded qwen4b_a_s123/step200
+[2026-12-01T16:56:08Z] upload qwen4b_a_s42 step 300 -> qwen4b-tiki-campaign-1792
+uploaded qwen4b_a_s42/step300
+[2026-12-01T17:30:30Z] upload qwen4b_a_s2024 step 300 -> qwen4b-tiki-campaign-1792
+uploaded qwen4b_a_s2024/step300
+[2026-12-01T17:31:54Z] upload qwen4b_a_s123 step 300 -> qwen4b-tiki-campaign-1792
+uploaded qwen4b_a_s123/step300

@@ -1,9 +1,22 @@
-[07:10:44] leak-check product_id: 0 sản phẩm trùng train/eval
-[07:10:46] natural: 500 steps, actual share {'1688_attribute': 0.675, '1688_title': 0.159, 'tiki_attribute': 0.076, 'tiki_title': 0.091}
-Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 10073.94it/s]
+[09:56:00] leak-check product_id: 0 sản phẩm trùng train/eval
+[09:56:02] natural: 500 steps, actual share {'1688_attribute': 0.675, '1688_title': 0.159, 'tiki_attribute': 0.076, 'tiki_title': 0.091}
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 10433.85it/s]
 /usr/local/lib/python3.12/dist-packages/transformers/modeling_utils.py:3204: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
   warnings.warn(
 /opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
-[07:13:48] natural step 0/500 min=2.4
-[07:56:30] natural step 25/500 min=45.1
-[08:38:21] natural step 50/500 min=87.0
+[09:58:49] natural step 0/500 min=2.4
+[10:41:24] natural step 25/500 min=45.0
+[11:23:00] natural step 50/500 min=86.6
+[12:04:28] natural step 75/500 min=128.1
+[12:44:32] checkpoint adapter_natural_seed123_ckpt step 100
+[12:46:16] natural step 100/500 min=169.9
+[13:29:53] natural step 125/500 min=213.5
+[14:12:44] natural step 150/500 min=256.4
+[14:56:15] natural step 175/500 min=299.9
+[15:32:17] checkpoint adapter_natural_seed123_ckpt step 200
+[15:34:07] natural step 200/500 min=337.8
+[16:13:06] natural step 225/500 min=376.7
+[16:41:52] natural step 250/500 min=405.5
+[17:07:06] natural step 275/500 min=430.7
+[17:31:54] checkpoint adapter_natural_seed123_ckpt step 300
+[17:33:01] natural step 300/500 min=456.6
