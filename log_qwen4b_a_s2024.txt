@@ -27,3 +27,4 @@
 [19:09:48] natural step 400/500 min=553.4
 [19:22:36] natural step 425/500 min=566.2
 [19:35:13] natural step 450/500 min=578.8
+[19:47:46] natural step 475/500 min=591.4
