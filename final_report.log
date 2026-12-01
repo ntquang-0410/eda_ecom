@@ -60,3 +60,116 @@
 [2026-12-01T04:27:49Z] finalize still running
 [2026-12-01T04:32:49Z] finalize still running
 [2026-12-01T04:37:49Z] finalize đã xong; chờ 60s
+[2026-12-01T04:38:49Z] verify HF (campaign)
+repo: ntquang0410/nllb-tiki-campaign-1792
+OK  nllb_a_s7/final/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s7/final/manifest_step500.json (398 B)
+OK  nllb_a_s7/step100/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s7/step200/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s7/step300/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s7/step400/adapter_model.safetensors (34,656,568 B)
+MISS hyps/nllb_a_s7/manifest.json
+MISS hyps/nllb_a_s7/hyp_seed7.parquet
+MISS scores/nllb_a_1792/seed7.parquet
+MISS scores/nllb_a_1792/seed7.manifest.json
+OK  nllb_a_s42/final/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s42/final/manifest_step500.json (401 B)
+OK  nllb_a_s42/step100/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s42/step200/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s42/step300/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s42/step400/adapter_model.safetensors (34,656,568 B)
+MISS hyps/nllb_a_s42/manifest.json
+MISS hyps/nllb_a_s42/hyp_seed42.parquet
+MISS scores/nllb_a_1792/seed42.parquet
+MISS scores/nllb_a_1792/seed42.manifest.json
+OK  nllb_a_s123/final/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s123/final/manifest_step500.json (404 B)
+OK  nllb_a_s123/step100/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s123/step200/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s123/step300/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s123/step400/adapter_model.safetensors (34,656,568 B)
+MISS hyps/nllb_a_s123/manifest.json
+MISS hyps/nllb_a_s123/hyp_seed123.parquet
+MISS scores/nllb_a_1792/seed123.parquet
+MISS scores/nllb_a_1792/seed123.manifest.json
+OK  nllb_a_s2024/final/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s2024/final/manifest_step500.json (407 B)
+OK  nllb_a_s2024/step100/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s2024/step200/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s2024/step300/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s2024/step400/adapter_model.safetensors (34,656,568 B)
+MISS hyps/nllb_a_s2024/manifest.json
+MISS hyps/nllb_a_s2024/hyp_seed2024.parquet
+MISS scores/nllb_a_1792/seed2024.parquet
+MISS scores/nllb_a_1792/seed2024.manifest.json
+OK  nllb_a_s2025/final/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s2025/final/manifest_step500.json (407 B)
+OK  nllb_a_s2025/step100/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s2025/step200/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s2025/step300/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s2025/step400/adapter_model.safetensors (34,656,568 B)
+MISS hyps/nllb_a_s2025/manifest.json
+MISS hyps/nllb_a_s2025/hyp_seed2025.parquet
+MISS scores/nllb_a_1792/seed2025.parquet
+MISS scores/nllb_a_1792/seed2025.manifest.json
+OK  nllb_b_s7/final/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s7/final/manifest_step500.json (419 B)
+OK  nllb_b_s7/step100/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s7/step200/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s7/step300/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s7/step400/adapter_model.safetensors (34,656,568 B)
+MISS hyps/nllb_b_s7/manifest.json
+MISS hyps/nllb_b_s7/hyp_seed7.parquet
+MISS scores/nllb_b_sub427_1792/seed7.parquet
+MISS scores/nllb_b_sub427_1792/seed7.manifest.json
+OK  nllb_b_s42/final/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s42/final/manifest_step500.json (422 B)
+OK  nllb_b_s42/step100/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s42/step200/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s42/step300/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s42/step400/adapter_model.safetensors (34,656,568 B)
+MISS hyps/nllb_b_s42/manifest.json
+MISS hyps/nllb_b_s42/hyp_seed42.parquet
+MISS scores/nllb_b_sub427_1792/seed42.parquet
+MISS scores/nllb_b_sub427_1792/seed42.manifest.json
+OK  nllb_b_s123/final/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s123/final/manifest_step500.json (425 B)
+OK  nllb_b_s123/step100/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s123/step200/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s123/step300/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s123/step400/adapter_model.safetensors (34,656,568 B)
+MISS hyps/nllb_b_s123/manifest.json
+MISS hyps/nllb_b_s123/hyp_seed123.parquet
+MISS scores/nllb_b_sub427_1792/seed123.parquet
+MISS scores/nllb_b_sub427_1792/seed123.manifest.json
+OK  nllb_b_s2024/final/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s2024/final/manifest_step500.json (428 B)
+OK  nllb_b_s2024/step100/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s2024/step200/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s2024/step300/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s2024/step400/adapter_model.safetensors (34,656,568 B)
+MISS hyps/nllb_b_s2024/manifest.json
+MISS hyps/nllb_b_s2024/hyp_seed2024.parquet
+MISS scores/nllb_b_sub427_1792/seed2024.parquet
+MISS scores/nllb_b_sub427_1792/seed2024.manifest.json
+OK  nllb_b_s2025/final/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s2025/final/manifest_step500.json (428 B)
+OK  nllb_b_s2025/step100/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s2025/step200/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s2025/step300/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s2025/step400/adapter_model.safetensors (34,656,568 B)
+MISS hyps/nllb_b_s2025/manifest.json
+MISS hyps/nllb_b_s2025/hyp_seed2025.parquet
+MISS scores/nllb_b_sub427_1792/seed2025.parquet
+MISS scores/nllb_b_sub427_1792/seed2025.manifest.json
+MISS reports/NLLB_5SEED_RESULTS.md
+MISS reports/CANONICAL_EVAL_V2.md
+MISS reports/loss_curve.json
+MISS reports/figures/nllb_comet_by_seed.png
+MISS reports/figures/nllb_bootstrap_delta.png
+MISS reports/figures/nllb_loss_curve.png
+MISS reports/figures/nllb_loss_curve_by_seed.png
+MISS reports/figures/nllb_delta_by_stratum.png
+
+60/108 file OK; missing=48
+[2026-12-01T04:38:49Z] VERIFY CAMPAIGN FAILED — không tắt daemon, không dọn log

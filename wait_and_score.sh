@@ -149,7 +149,7 @@ for cell, desc in cells.items():
 df = pd.DataFrame(rows)
 out = {"cells": {}}
 for cell in cells:
-    sub = df[df.cell == cell]
+    sub = df[df["cell"] == cell]
     out["cells"][cell] = {
         "description": cells[cell],
         "seeds": sub.seed.tolist(),
