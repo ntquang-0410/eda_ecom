@@ -184,6 +184,9 @@ def main() -> None:
             "H1_1688_desc": "H1 1688 desc", "H2_tiki_desc": "H2 Tiki desc",
             "H3_tiki_desc_ctx": "H3 Tiki desc+ctx",
         }
+        dirs = {"A_train": "vi->zh", "B_train_sub": "vi->zh",
+                "H1_1688_desc": "zh->vi", "H2_tiki_desc": "vi->zh",
+                "H3_tiki_desc_ctx": "vi->zh"}
         for key, name in label.items():
             v = dq["sets"].get(key)
             if not v:
@@ -193,7 +196,7 @@ def main() -> None:
                 leak = f"{fmt(f.get('rows_hit_eval_product', 0))} / {fmt(leak_products.get(key, 0))}"
             else:
                 leak = "0"
-            md.append(f"| {name} | {v['direction']} | {fmt(v['rows'])} | {fmt(v['unique_pairs'])} | "
+            md.append(f"| {name} | {v.get('direction', dirs.get(key, ''))} | {fmt(v['rows'])} | {fmt(v['unique_pairs'])} | "
                       f"{v['tokens_per_row_med']:.0f} | {v['dup_source_ratio']*100:.1f}% | "
                       f"{v['distinct_3']:.3f} | {leak} |")
         md += [

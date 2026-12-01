@@ -66,3 +66,4 @@
 [2026-12-01T05:08:48Z] đã gửi cảnh báo qua opencode session
 [2026-12-01T05:09:16Z] watchdog start (pid=351388, interval=600s, send=1)
 [2026-12-01T05:09:16Z] trainers=0 vram=285 alerts=0
+[2026-12-01T05:19:16Z] campaign hoàn tất; watchdog dừng
