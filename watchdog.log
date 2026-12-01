@@ -61,3 +61,8 @@
 [2026-12-01T04:48:47Z] trainers=0 vram=285 alerts=2
 ⚠️ NLLB watchdog 2026-12-01T04:48:47Z | trainers=0 vram=285 | wait_and_score.sh không chạy; finalize_nllb_campaign.sh không chạy; 
 [2026-12-01T04:58:47Z] trainers=0 vram=285 alerts=0
+[2026-12-01T05:08:48Z] trainers=0 vram=285 alerts=1
+⚠️ NLLB watchdog 2026-12-01T05:08:47Z | trainers=0 vram=285 | wait_and_score.sh không chạy; 
+[2026-12-01T05:08:48Z] đã gửi cảnh báo qua opencode session
+[2026-12-01T05:09:16Z] watchdog start (pid=351388, interval=600s, send=1)
+[2026-12-01T05:09:16Z] trainers=0 vram=285 alerts=0

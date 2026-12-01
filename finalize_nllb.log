@@ -128,3 +128,27 @@ chưa có artefact canonical cho cả A và B
 [2026-12-01T04:33:53Z] === finalize done ===
 [2026-12-01T04:58:46Z] === finalize start; chờ wait_and_score.sh ===
 [2026-12-01T04:58:46Z] wait_and_score still running
+[2026-12-01T05:03:46Z] wait_and_score still running
+[2026-12-01T05:08:46Z] wait_and_score đã kết thúc; chờ 60s
+[2026-12-01T05:09:46Z] canonical artefacts: 10/10
+[2026-12-01T05:09:46Z] kiểm tra hyp rỗng
+[05:09:50] fixed 0 run(s) -> reports/fixed_runs.txt
+[]
+[2026-12-01T05:09:51Z] không có hyp rỗng cần sửa
+[2026-12-01T05:09:51Z] chạy check_loss_curve (train + dev)
+/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
+batch a: train 64 | dev 64
+batch b: train 64 | dev 64
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights:  88%|████████▊ | 448/512 [00:00<00:00, 4478.97it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 3566.32it/s]
+nllb_a_s7 step 100: train 2.2016 | dev 2.6603
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights:  91%|█████████ | 465/512 [00:00<00:00, 4554.30it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4105.35it/s]
+nllb_a_s7 step 200: train 1.8870 | dev 2.2944
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4388.71it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4383.86it/s]
+nllb_a_s7 step 300: train 1.8178 | dev 2.2044
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4310.18it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4305.14it/s]
+nllb_a_s7 step 400: train 1.7972 | dev 2.1745
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4422.58it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4417.55it/s]
+nllb_a_s7 step final: train 1.7947 | dev 2.1715
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4081.74it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4077.23it/s]
+nllb_a_s42 step 100: train 2.2165 | dev 2.6712
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4568.49it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4562.79it/s]

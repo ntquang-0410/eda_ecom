@@ -175,3 +175,5 @@ MISS reports/figures/nllb_delta_by_stratum.png
 [2026-12-01T04:38:49Z] VERIFY CAMPAIGN FAILED — không tắt daemon, không dọn log
 [2026-12-01T04:58:47Z] === final report/cleanup start; chờ finalize_nllb_campaign.sh ===
 [2026-12-01T04:58:47Z] finalize still running
+[2026-12-01T05:03:47Z] finalize still running
+[2026-12-01T05:08:47Z] finalize still running

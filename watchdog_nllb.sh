@@ -71,12 +71,17 @@ while true; do
     fi
   done
 
-  # Daemon sống.
-  for d in wait_and_score.sh finalize_nllb_campaign.sh keep-alive.sh; do
-    if ! pgrep -f "$d" >/dev/null 2>&1; then
-      alerts+=("$d không chạy")
-    fi
-  done
+  # Handoff giữa các stage là bình thường: chỉ báo nếu không còn daemon nào
+  # và chưa có báo cáo cuối.
+  if ! pgrep -f 'wait_and_score[.]sh' >/dev/null 2>&1 \
+     && ! pgrep -f 'finalize_nllb_campaign[.]sh' >/dev/null 2>&1 \
+     && ! pgrep -f 'final_report_and_cleanup[.]sh' >/dev/null 2>&1 \
+     && [ ! -f reports/FINAL_SCIENTIFIC_REPORT.md ]; then
+    alerts+=("không còn daemon điều phối (wait/finalize/final_report)")
+  fi
+  if ! pgrep -f 'keep-alive[.]sh' >/dev/null 2>&1; then
+    alerts+=("keep-alive.sh không chạy")
+  fi
 
   say "trainers=$trainers vram=${vram:-?} alerts=${#alerts[@]}"
   if [ ${#alerts[@]} -gt 0 ]; then
