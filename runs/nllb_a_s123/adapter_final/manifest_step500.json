@@ -1,0 +1,14 @@
+{
+  "run": "nllb_a_s123",
+  "seed": 123,
+  "step": 500,
+  "final": true,
+  "units": "data/cleaned/nllb_a_train.parquet",
+  "sample": "data/cleaned/nllb_samples/sample_A_train_natural_seed123.parquet",
+  "max_seq": 1792,
+  "eval_max_seq": 1792,
+  "base_model": "facebook/nllb-200-distilled-600M",
+  "lr": 3e-05,
+  "adapter_md5": "fc77589782330f131c5c66e4cef17283",
+  "created_at": "2026-12-01T01:42:04Z"
+}
