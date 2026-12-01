@@ -110,3 +110,119 @@
 [03:29:51] nllb_a_s7: 3 hyp rỗng -> sinh lại
 Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights:  78%|███████▊  | 397/512 [00:00<00:00, 3943.85it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 3526.23it/s]
 /opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[03:29:59]   tikiv1:00480: '没有'
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[03:29:59]   tikiv1:00558: '子子子'
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[03:29:59]   tikiv1:00568: '狮子座'
+[03:30:00] nllb_a_s42: 3 hyp rỗng -> sinh lại
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights:  97%|█████████▋| 497/512 [00:00<00:00, 4804.48it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 3919.73it/s]
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[03:30:01]   tikiv1:00480: '子子子'
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[03:30:01]   tikiv1:00558: '子子子'
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[03:30:01]   tikiv1:00568: '狮子座'
+[03:30:01] nllb_a_s123: 4 hyp rỗng -> sinh lại
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4106.44it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4102.34it/s]
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[03:30:02]   tikiv1:00480: '没有'
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[03:30:03]   ! tikiv1:00549 vẫn rỗng, fallback = source
+[03:30:03]   tikiv1:00549: 'ĐẦU BẰNG'
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[03:30:03]   tikiv1:00558: '子子子'
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[03:30:03]   tikiv1:00568: '狮子座'
+[03:30:03] nllb_a_s2024: 4 hyp rỗng -> sinh lại
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4285.00it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4279.91it/s]
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[03:30:04]   tikiv1:00480: '子子子'
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[03:30:04]   tikiv1:00549: '色'
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[03:30:05]   tikiv1:00558: '子子子'
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[03:30:05]   tikiv1:00568: '狮子座'
+[03:30:05] nllb_a_s2025: 4 hyp rỗng -> sinh lại
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4463.21it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4458.27it/s]
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[03:30:06]   tikiv1:00480: '子子子'
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[03:30:06]   ! tikiv1:00549 vẫn rỗng, fallback = source
+[03:30:06]   tikiv1:00549: 'ĐẦU BẰNG'
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[03:30:06]   tikiv1:00558: '子子子'
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[03:30:07]   tikiv1:00568: '狮子座'
+[03:30:07] nllb_b_s7: 2 hyp rỗng -> sinh lại
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4504.45it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4498.62it/s]
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[03:30:08]   tikiv1:00549: '子子'
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[03:30:08]   tikiv1:00568: '狮子座'
+[03:30:08] nllb_b_s42: 1 hyp rỗng -> sinh lại
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights:  99%|█████████▊| 505/512 [00:00<00:00, 4858.14it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4115.66it/s]
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[03:30:09]   tikiv1:00568: '狮子座'
+[03:30:09] nllb_b_s123: 1 hyp rỗng -> sinh lại
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4350.77it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4346.27it/s]
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[03:30:10]   tikiv1:00568: '狮子座'
+[03:30:11] nllb_b_s2024: 1 hyp rỗng -> sinh lại
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4433.15it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4427.96it/s]
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[03:30:12]   tikiv1:00568: '狮子座'
+[03:30:12] nllb_b_s2025: 1 hyp rỗng -> sinh lại
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4573.00it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4568.02it/s]
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[03:30:13]   tikiv1:00568: '狮子座'
+[03:30:13] fixed 10 run(s) -> reports/fixed_runs.txt
+[{"run": "nllb_a_s7", "cell": "nllb_a_1792", "seed": 7, "n_fixed": 3}, {"run": "nllb_a_s42", "cell": "nllb_a_1792", "seed": 42, "n_fixed": 3}, {"run": "nllb_a_s123", "cell": "nllb_a_1792", "seed": 123, "n_fixed": 4}, {"run": "nllb_a_s2024", "cell": "nllb_a_1792", "seed": 2024, "n_fixed": 4}, {"run": "nllb_a_s2025", "cell": "nllb_a_1792", "seed": 2025, "n_fixed": 4}, {"run": "nllb_b_s7", "cell": "nllb_b_sub427_1792", "seed": 7, "n_fixed": 2}, {"run": "nllb_b_s42", "cell": "nllb_b_sub427_1792", "seed": 42, "n_fixed": 1}, {"run": "nllb_b_s123", "cell": "nllb_b_sub427_1792", "seed": 123, "n_fixed": 1}, {"run": "nllb_b_s2024", "cell": "nllb_b_sub427_1792", "seed": 2024, "n_fixed": 1}, {"run": "nllb_b_s2025", "cell": "nllb_b_sub427_1792", "seed": 2025, "n_fixed": 1}]
+runs/nllb_a_s123/hyp_seed123.parquet: rows=858 empty=0
+runs/nllb_a_s2024/hyp_seed2024.parquet: rows=858 empty=0
+runs/nllb_a_s2025/hyp_seed2025.parquet: rows=858 empty=0
+runs/nllb_a_s42/hyp_seed42.parquet: rows=858 empty=0
+runs/nllb_a_s7/hyp_seed7.parquet: rows=858 empty=0
+runs/nllb_b_s123/hyp_seed123.parquet: rows=858 empty=0
+runs/nllb_b_s2024/hyp_seed2024.parquet: rows=858 empty=0
+runs/nllb_b_s2025/hyp_seed2025.parquet: rows=858 empty=0
+runs/nllb_b_s42/hyp_seed42.parquet: rows=858 empty=0
+runs/nllb_b_s7/hyp_seed7.parquet: rows=858 empty=0
+COVERAGE 100% (10/10 run, 0 empty)
+[2026-12-01T03:30:14Z] coverage 100% — bắt đầu chấm COMET
+[2026-12-01T03:30:14Z] SCORE nllb_a_1792 seed 7 (attempt 1)
+Traceback (most recent call last):
+  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
+    import canonical_eval as ce
+  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
+    import sacrebleu
+ModuleNotFoundError: No module named 'sacrebleu'
+[2026-12-01T03:30:15Z] SCORE FAIL nllb_a_1792 seed 7 (attempt 1); sleep 120
+[2026-12-01T03:32:15Z] SCORE nllb_a_1792 seed 7 (attempt 2)
+Traceback (most recent call last):
+  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
+    import canonical_eval as ce
+  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
+    import sacrebleu
+ModuleNotFoundError: No module named 'sacrebleu'
+[2026-12-01T03:32:15Z] SCORE FAIL nllb_a_1792 seed 7 (attempt 2); sleep 120
+[2026-12-01T03:34:15Z] SCORE nllb_a_1792 seed 7 (attempt 3)
+Traceback (most recent call last):
+  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
+    import canonical_eval as ce
+  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
+    import sacrebleu
+ModuleNotFoundError: No module named 'sacrebleu'
+[2026-12-01T03:34:15Z] SCORE FAIL nllb_a_1792 seed 7 (attempt 3); sleep 120
