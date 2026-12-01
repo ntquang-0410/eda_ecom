@@ -16,12 +16,50 @@ say "=== wait_and_score start (repo=$HF_REPO_ID) ==="
 
 # 1) Đợi đến khi không còn tiến trình train nào.
 while pgrep -f 'tools/train_nllb[.]py' >/dev/null 2>&1; do
-  n=$(pgrep -fc 'tools/train_nllb[.]py' 2>/dev/null || echo 0)
+  n=$(pgrep -fc 'tools/train_nllb[.]py' 2>/dev/null || true)
+  n=${n:-0}
   say "training in progress: $n job(s)"
   sleep 300
 done
 say "all training processes finished; chờ 120s để GPU nhả VRAM"
 sleep 120
+
+
+# 1b) SỬA HYP RỖNG TRƯỚC KHI CHẤM ĐIỂM (coverage phải 100%).
+say "fix empty hyp BEFORE scoring"
+rm -f reports/fixed_runs.txt
+if ! python3 tools/fix_empty_hyp.py --out-list reports/fixed_runs.txt; then
+  say "fix_empty_hyp FAILED — dừng, không chấm điểm"
+  exit 1
+fi
+# Xoá artefact cũ (nếu có) để chắc chắn score lại từ hyp đã fix.
+rm -f .artifacts/canonical/nllb_a_1792/seed*.parquet \
+      .artifacts/canonical/nllb_a_1792/seed*.manifest.json \
+      .artifacts/canonical/nllb_b_sub427_1792/seed*.parquet \
+      .artifacts/canonical/nllb_b_sub427_1792/seed*.manifest.json
+python3 - <<'PYEOF'
+import glob, sys, pandas as pd
+paths = sorted(glob.glob("runs/nllb_*/hyp_seed*.parquet"))
+bad = []
+for p in paths:
+    d = pd.read_parquet(p)
+    n = len(d)
+    e = int(d.hypothesis.fillna("").astype(str).str.strip().eq("").sum())
+    print(f"{p}: rows={n} empty={e}")
+    if n != 858 or e != 0:
+        bad.append((p, n, e))
+if len(paths) != 10:
+    bad.append(("hyp_count", len(paths), 10))
+if bad:
+    print("COVERAGE FAIL", bad)
+    sys.exit(1)
+print("COVERAGE 100% (10/10 run, 0 empty)")
+PYEOF
+if [ $? -ne 0 ]; then
+  say "coverage != 100% — dừng, không chấm điểm"
+  exit 1
+fi
+say "coverage 100% — bắt đầu chấm COMET"
 
 score_one() {
   local run="$1" cell="$2" seed="$3" label="$4"

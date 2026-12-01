@@ -96,5 +96,5 @@ while true; do
   fi
 
   [ "$ONCE" = "1" ] && break
-  sleep "$INTERVAL"
+  sleep "$INTERVAL" 9>&-
 done

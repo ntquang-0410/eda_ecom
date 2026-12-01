@@ -43,3 +43,8 @@
 [2026-12-01T02:46:44Z] trainers=5 vram=111425 alerts=0
 [2026-12-01T02:56:44Z] trainers=5 vram=111622 alerts=0
 [2026-12-01T03:06:44Z] trainers=2 vram=47094 alerts=0
+[2026-12-01T03:16:45Z] trainers=2 vram=47094 alerts=0
+[2026-12-01T03:17:50Z] watchdog đã chạy, bỏ qua instance mới
+[2026-12-01T03:18:11Z] watchdog đã chạy, bỏ qua instance mới
+[2026-12-01T03:18:46Z] watchdog start (pid=288740, interval=600s, send=1)
+[2026-12-01T03:18:46Z] trainers=2 vram=47094 alerts=0
