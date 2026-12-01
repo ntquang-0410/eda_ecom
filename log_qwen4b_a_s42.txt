@@ -42,3 +42,50 @@
 [18:49:56] generate max_new=768 bucket=256 rows=12
 [18:50:14] generate max_new=768 bucket=512 rows=73
 [18:54:24] generate max_new=768 bucket=1024 rows=64
+[19:01:05] generate max_new=768 bucket=1280 rows=8
+[19:02:21] done {'config': 'natural', 'seed': 42, 'steps': 500, 'tokens': 4000391, 'minutes': 546.0, 'actual_share': {'1688_attribute': 0.6751440551340397, '1688_title': 0.15869691196878502, 'tiki_attribute': 0.07566105143061602, 'tiki_title': 0.09049798146655924}, 'exposure': {'1688_attribute': {'population_rows': 66501, 'draws': 61764, 'unique_rows': 40224, 'coverage_pct': 60.49, 'draws_per_row': 1.536}, '1688_title': {'population_rows': 14540, 'draws': 13617, 'unique_rows': 8866, 'coverage_pct': 60.98, 'draws_per_row': 1.536}, 'tiki_attribute': {'population_rows': 12486, 'draws': 12050, 'unique_rows': 7719, 'coverage_pct': 61.82, 'draws_per_row': 1.561}, 'tiki_title': {'population_rows': 10356, 'draws': 9573, 'unique_rows': 6204, 'coverage_pct': 59.91, 'draws_per_row': 1.543}}}
+[19:02:22] [
+  {
+    "config": "natural",
+    "seed": 42,
+    "steps": 500,
+    "tokens": 4000391,
+    "minutes": 546.0,
+    "actual_share": {
+      "1688_attribute": 0.6751440551340397,
+      "1688_title": 0.15869691196878502,
+      "tiki_attribute": 0.07566105143061602,
+      "tiki_title": 0.09049798146655924
+    },
+    "exposure": {
+      "1688_attribute": {
+        "population_rows": 66501,
+        "draws": 61764,
+        "unique_rows": 40224,
+        "coverage_pct": 60.49,
+        "draws_per_row": 1.536
+      },
+      "1688_title": {
+        "population_rows": 14540,
+        "draws": 13617,
+        "unique_rows": 8866,
+        "coverage_pct": 60.98,
+        "draws_per_row": 1.536
+      },
+      "tiki_attribute": {
+        "population_rows": 12486,
+        "draws": 12050,
+        "unique_rows": 7719,
+        "coverage_pct": 61.82,
+        "draws_per_row": 1.561
+      },
+      "tiki_title": {
+        "population_rows": 10356,
+        "draws": 9573,
+        "unique_rows": 6204,
+        "coverage_pct": 59.91,
+        "draws_per_row": 1.543
+      }
+    }
+  }
+]
