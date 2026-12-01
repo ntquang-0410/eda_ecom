@@ -126,3 +126,5 @@
 chưa có artefact canonical cho cả A và B
 [2026-12-01T04:33:53Z] synthesis FAIL
 [2026-12-01T04:33:53Z] === finalize done ===
+[2026-12-01T04:58:46Z] === finalize start; chờ wait_and_score.sh ===
+[2026-12-01T04:58:46Z] wait_and_score still running

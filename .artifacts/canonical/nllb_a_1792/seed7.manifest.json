@@ -1,0 +1,24 @@
+{
+  "model": "nllb-200-distilled-600M+lora",
+  "commit_hash": "71905cbd8652d1be9e90d79e556f0c09d30127c4",
+  "config_hash": "d62d57074c0a1c1b",
+  "token_budget": 4000000,
+  "adapter_path": "runs/nllb_a_s7/adapter_final",
+  "base_model": "facebook/nllb-200-distilled-600M",
+  "source": "score_canonical",
+  "note": "MI300X 10-run campaign, max_seq=1792 eval_max_seq=1792, train split only",
+  "cell": "nllb_a_1792",
+  "seed": 7,
+  "eval_index": "data/cleaned/eval_paired_858.parquet",
+  "eval_index_hash": "9bb7df86899a93156ed6aad56313f764b11ec48abc425c04e2a3e6edc3a62fd6",
+  "n_rows": 858,
+  "coverage": {
+    "1688": 1.0,
+    "tiki": 1.0
+  },
+  "missing_scores": {
+    "1688": 0,
+    "tiki": 0
+  },
+  "created_at": "2026-12-01T05:01:31Z"
+}
