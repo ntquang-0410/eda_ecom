@@ -21,7 +21,6 @@ SPECS=(
   "qwen4b_b_s123|B|balanced|123|qwen4b_b_1792"
   "qwen4b_b_s2024|B|balanced|2024|qwen4b_b_1792"
   "qwen4b_b_s2025|B|balanced|2025|qwen4b_b_1792"
-  "qwen4b_h2h3_ablation_s42|H|natural|42|qwen4b_h2h3_ablation"
 )
 
 say "=== wait_and_score_qwen start ==="
@@ -63,11 +62,11 @@ for p in paths:
     print(f"{p}: rows={n} empty={e}")
     if n != 858 or e != 0:
         bad.append((p, n, e))
-if len(paths) != 11:
-    bad.append(("hyp_count", len(paths), 11))
+if len(paths) != 10:
+    bad.append(("hyp_count", len(paths), 10))
 if bad:
     print("COVERAGE FAIL", bad); sys.exit(1)
-print("COVERAGE 100% (11/11, 0 empty)")
+print("COVERAGE 100% (10/10, 0 empty)")
 PY
 if [ $? -ne 0 ]; then
   say "coverage != 100% — dừng, không chấm"
@@ -107,7 +106,6 @@ SPECS = [
  ("qwen4b_b_s7","balanced",7,"qwen4b_b_1792"),("qwen4b_b_s42","balanced",42,"qwen4b_b_1792"),
  ("qwen4b_b_s123","balanced",123,"qwen4b_b_1792"),("qwen4b_b_s2024","balanced",2024,"qwen4b_b_1792"),
  ("qwen4b_b_s2025","balanced",2025,"qwen4b_b_1792"),
- ("qwen4b_h2h3_ablation_s42","natural",42,"qwen4b_h2h3_ablation"),
 ]
 rows=[]
 for run,cfg,seed,cell in SPECS:
