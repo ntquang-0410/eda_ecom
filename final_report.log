@@ -177,3 +177,158 @@ MISS reports/figures/nllb_delta_by_stratum.png
 [2026-12-01T04:58:47Z] finalize still running
 [2026-12-01T05:03:47Z] finalize still running
 [2026-12-01T05:08:47Z] finalize still running
+[2026-12-01T05:13:47Z] finalize đã xong; chờ 60s
+[2026-12-01T05:14:47Z] verify HF (campaign)
+repo: ntquang0410/nllb-tiki-campaign-1792
+OK  nllb_a_s7/final/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s7/final/manifest_step500.json (398 B)
+OK  nllb_a_s7/step100/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s7/step200/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s7/step300/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s7/step400/adapter_model.safetensors (34,656,568 B)
+OK  hyps/nllb_a_s7/manifest.json (413 B)
+OK  hyps/nllb_a_s7/hyp_seed7.parquet (313,673 B)
+OK  scores/nllb_a_1792/seed7.parquet (136,161 B)
+OK  scores/nllb_a_1792/seed7.manifest.json (739 B)
+OK  nllb_a_s42/final/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s42/final/manifest_step500.json (401 B)
+OK  nllb_a_s42/step100/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s42/step200/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s42/step300/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s42/step400/adapter_model.safetensors (34,656,568 B)
+OK  hyps/nllb_a_s42/manifest.json (416 B)
+OK  hyps/nllb_a_s42/hyp_seed42.parquet (311,283 B)
+OK  scores/nllb_a_1792/seed42.parquet (133,558 B)
+OK  scores/nllb_a_1792/seed42.manifest.json (741 B)
+OK  nllb_a_s123/final/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s123/final/manifest_step500.json (404 B)
+OK  nllb_a_s123/step100/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s123/step200/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s123/step300/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s123/step400/adapter_model.safetensors (34,656,568 B)
+OK  hyps/nllb_a_s123/manifest.json (419 B)
+OK  hyps/nllb_a_s123/hyp_seed123.parquet (312,314 B)
+OK  scores/nllb_a_1792/seed123.parquet (134,684 B)
+OK  scores/nllb_a_1792/seed123.manifest.json (743 B)
+OK  nllb_a_s2024/final/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s2024/final/manifest_step500.json (407 B)
+OK  nllb_a_s2024/step100/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s2024/step200/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s2024/step300/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s2024/step400/adapter_model.safetensors (34,656,568 B)
+OK  hyps/nllb_a_s2024/manifest.json (422 B)
+OK  hyps/nllb_a_s2024/hyp_seed2024.parquet (311,759 B)
+OK  scores/nllb_a_1792/seed2024.parquet (134,134 B)
+OK  scores/nllb_a_1792/seed2024.manifest.json (745 B)
+OK  nllb_a_s2025/final/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s2025/final/manifest_step500.json (407 B)
+OK  nllb_a_s2025/step100/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s2025/step200/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s2025/step300/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s2025/step400/adapter_model.safetensors (34,656,568 B)
+OK  hyps/nllb_a_s2025/manifest.json (422 B)
+OK  hyps/nllb_a_s2025/hyp_seed2025.parquet (312,145 B)
+OK  scores/nllb_a_1792/seed2025.parquet (134,517 B)
+OK  scores/nllb_a_1792/seed2025.manifest.json (745 B)
+OK  nllb_b_s7/final/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s7/final/manifest_step500.json (419 B)
+OK  nllb_b_s7/step100/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s7/step200/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s7/step300/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s7/step400/adapter_model.safetensors (34,656,568 B)
+OK  hyps/nllb_b_s7/manifest.json (441 B)
+OK  hyps/nllb_b_s7/hyp_seed7.parquet (323,574 B)
+OK  scores/nllb_b_sub427_1792/seed7.parquet (145,982 B)
+OK  scores/nllb_b_sub427_1792/seed7.manifest.json (746 B)
+OK  nllb_b_s42/final/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s42/final/manifest_step500.json (422 B)
+OK  nllb_b_s42/step100/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s42/step200/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s42/step300/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s42/step400/adapter_model.safetensors (34,656,568 B)
+OK  hyps/nllb_b_s42/manifest.json (444 B)
+OK  hyps/nllb_b_s42/hyp_seed42.parquet (324,484 B)
+OK  scores/nllb_b_sub427_1792/seed42.parquet (146,838 B)
+OK  scores/nllb_b_sub427_1792/seed42.manifest.json (748 B)
+OK  nllb_b_s123/final/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s123/final/manifest_step500.json (425 B)
+OK  nllb_b_s123/step100/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s123/step200/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s123/step300/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s123/step400/adapter_model.safetensors (34,656,568 B)
+OK  hyps/nllb_b_s123/manifest.json (447 B)
+OK  hyps/nllb_b_s123/hyp_seed123.parquet (324,471 B)
+OK  scores/nllb_b_sub427_1792/seed123.parquet (146,685 B)
+OK  scores/nllb_b_sub427_1792/seed123.manifest.json (750 B)
+OK  nllb_b_s2024/final/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s2024/final/manifest_step500.json (428 B)
+OK  nllb_b_s2024/step100/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s2024/step200/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s2024/step300/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s2024/step400/adapter_model.safetensors (34,656,568 B)
+OK  hyps/nllb_b_s2024/manifest.json (450 B)
+OK  hyps/nllb_b_s2024/hyp_seed2024.parquet (324,361 B)
+OK  scores/nllb_b_sub427_1792/seed2024.parquet (146,650 B)
+OK  scores/nllb_b_sub427_1792/seed2024.manifest.json (752 B)
+OK  nllb_b_s2025/final/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s2025/final/manifest_step500.json (428 B)
+OK  nllb_b_s2025/step100/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s2025/step200/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s2025/step300/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s2025/step400/adapter_model.safetensors (34,656,568 B)
+OK  hyps/nllb_b_s2025/manifest.json (450 B)
+OK  hyps/nllb_b_s2025/hyp_seed2025.parquet (325,550 B)
+OK  scores/nllb_b_sub427_1792/seed2025.parquet (147,845 B)
+OK  scores/nllb_b_sub427_1792/seed2025.manifest.json (752 B)
+OK  reports/NLLB_5SEED_RESULTS.md (4,565 B)
+OK  reports/CANONICAL_EVAL_V2.md (1,910 B)
+OK  reports/loss_curve.json (3,485 B)
+OK  reports/figures/nllb_comet_by_seed.png (60,766 B)
+OK  reports/figures/nllb_bootstrap_delta.png (45,098 B)
+OK  reports/figures/nllb_loss_curve.png (90,792 B)
+OK  reports/figures/nllb_loss_curve_by_seed.png (91,993 B)
+OK  reports/figures/nllb_delta_by_stratum.png (27,602 B)
+
+108/108 file OK; missing=0
+[2026-12-01T05:14:47Z] tính chi phí GPU
+# Chi phí GPU — campaign NLLB 10 run
+
+- Sinh lúc: 2026-12-01 05:14 UTC
+- Droplet boot: 2026-11-30 16:06 UTC
+- Campaign bắt đầu (log đầu): 2026-11-30 18:02 UTC
+- Ngân sách: **$95**
+
+## 1. Thời gian
+
+| Chỉ số | Giá trị |
+|---|---:|
+| Droplet uptime (billing) | **13.14 h** |
+| Campaign window (log → nay) | **11.20 h** |
+| Tổng compute-time 10 job (train+eval) | 77.11 h |
+| Run đã có `run_seed.json` | 10/10 |
+| Hệ số song song trung bình | 6.88× |
+
+## 2. Chi phí
+
+| Cách tính | On-demand $2.59/h | Reserved $1.91/h |
+|---|---:|---:|
+| Theo droplet uptime | **$34.05** (**35.8%** ngân sách) | $25.11 (26.4%) |
+| Theo campaign window | $29.01 (30.5%) | $21.39 (22.5%) |
+| Quy đổi compute-time 10 job | $199.71 (không phải bill) | — |
+
+## 3. Ghi chú
+
+- DigitalOcean bill theo **wall-clock droplet**, không theo GPU utilization; 10 job chạy song song nên compute-time lớn hơn wall-clock.
+- Giá lấy từ trang DigitalOcean `pricing/gpu-droplets` (truy cập 2026-11-30): MI300X on-demand **$2.59/GPU/h**, reserved 12 tháng **$1.91/GPU/h**.
+- `$95` tương đương **36,7 h** on-demand hoặc **49,7 h** reserved.
+- Còn lại on-demand: **$60.95** (~23.5 h).
+
+[2026-12-01T05:14:47Z] viết báo cáo khoa học cuối cùng + push
+Traceback (most recent call last):
+  File "/mnt/scratch/workspace/eda_ecom/tools/final_scientific_report.py", line 316, in <module>
+    main()
+  File "/mnt/scratch/workspace/eda_ecom/tools/final_scientific_report.py", line 196, in main
+    md.append(f"| {name} | {v['direction']} | {fmt(v['rows'])} | {fmt(v['unique_pairs'])} | "
+                            ~^^^^^^^^^^^^^
+KeyError: 'direction'
+[2026-12-01T05:14:48Z] FINAL REPORT FAILED — không tắt daemon

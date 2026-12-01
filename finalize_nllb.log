@@ -152,3 +152,97 @@ nllb_a_s7 step final: train 1.7947 | dev 2.1715
 Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4081.74it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4077.23it/s]
 nllb_a_s42 step 100: train 2.2165 | dev 2.6712
 Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4568.49it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4562.79it/s]
+nllb_a_s42 step 200: train 1.8930 | dev 2.3064
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4387.97it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4382.61it/s]
+nllb_a_s42 step 300: train 1.8200 | dev 2.2069
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4340.96it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4336.63it/s]
+nllb_a_s42 step 400: train 1.7978 | dev 2.1817
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4006.01it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4001.83it/s]
+nllb_a_s42 step final: train 1.7950 | dev 2.1760
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4401.05it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4395.88it/s]
+nllb_a_s123 step 100: train 2.2058 | dev 2.6666
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4333.34it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4328.16it/s]
+nllb_a_s123 step 200: train 1.8851 | dev 2.2901
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4104.54it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4100.34it/s]
+nllb_a_s123 step 300: train 1.8168 | dev 2.2008
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4551.49it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4546.00it/s]
+nllb_a_s123 step 400: train 1.7941 | dev 2.1755
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights:  99%|█████████▉| 506/512 [00:00<00:00, 4742.47it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4129.55it/s]
+nllb_a_s123 step final: train 1.7917 | dev 2.1729
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4616.80it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4610.84it/s]
+nllb_a_s2024 step 100: train 2.2080 | dev 2.6613
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4257.44it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4252.56it/s]
+nllb_a_s2024 step 200: train 1.8893 | dev 2.2875
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4281.95it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4277.28it/s]
+nllb_a_s2024 step 300: train 1.8171 | dev 2.1970
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4588.72it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4583.06it/s]
+nllb_a_s2024 step 400: train 1.7935 | dev 2.1667
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4422.51it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4416.65it/s]
+nllb_a_s2024 step final: train 1.7916 | dev 2.1637
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4572.19it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4566.32it/s]
+nllb_a_s2025 step 100: train 2.1965 | dev 2.6578
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4492.62it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4487.59it/s]
+nllb_a_s2025 step 200: train 1.8891 | dev 2.2961
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4422.33it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4417.45it/s]
+nllb_a_s2025 step 300: train 1.8150 | dev 2.2087
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4446.96it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4441.09it/s]
+nllb_a_s2025 step 400: train 1.7955 | dev 2.1803
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4026.28it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4021.86it/s]
+nllb_a_s2025 step final: train 1.7925 | dev 2.1768
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 5149.85it/s]
+nllb_b_s7 step 100: train 3.5757 | dev 3.3983
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4606.01it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4600.35it/s]
+nllb_b_s7 step 200: train 3.3479 | dev 3.1932
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4211.96it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4207.03it/s]
+nllb_b_s7 step 300: train 3.2502 | dev 3.0986
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4490.88it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4485.42it/s]
+nllb_b_s7 step 400: train 3.2134 | dev 3.0643
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4635.37it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4629.42it/s]
+nllb_b_s7 step final: train 3.2079 | dev 3.0589
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4176.35it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4171.72it/s]
+nllb_b_s42 step 100: train 3.5676 | dev 3.3958
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4419.41it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4413.98it/s]
+nllb_b_s42 step 200: train 3.3507 | dev 3.1943
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4416.56it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4410.80it/s]
+nllb_b_s42 step 300: train 3.2531 | dev 3.0995
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4468.65it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4463.48it/s]
+nllb_b_s42 step 400: train 3.2220 | dev 3.0689
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4590.25it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4584.73it/s]
+nllb_b_s42 step final: train 3.2156 | dev 3.0639
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4545.10it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4539.42it/s]
+nllb_b_s123 step 100: train 3.5733 | dev 3.3983
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4448.13it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4442.50it/s]
+nllb_b_s123 step 200: train 3.3472 | dev 3.1867
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4746.82it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4740.39it/s]
+nllb_b_s123 step 300: train 3.2464 | dev 3.0962
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4679.99it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4674.49it/s]
+nllb_b_s123 step 400: train 3.2107 | dev 3.0613
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4741.27it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4735.67it/s]
+nllb_b_s123 step final: train 3.2055 | dev 3.0568
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4239.73it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4234.67it/s]
+nllb_b_s2024 step 100: train 3.5819 | dev 3.4019
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4376.43it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4371.41it/s]
+nllb_b_s2024 step 200: train 3.3526 | dev 3.1956
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4486.52it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4481.14it/s]
+nllb_b_s2024 step 300: train 3.2502 | dev 3.1034
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4523.89it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4519.08it/s]
+nllb_b_s2024 step 400: train 3.2188 | dev 3.0697
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4894.09it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4888.01it/s]
+nllb_b_s2024 step final: train 3.2137 | dev 3.0648
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4497.99it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4492.94it/s]
+nllb_b_s2025 step 100: train 3.5772 | dev 3.4002
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4499.30it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4493.72it/s]
+nllb_b_s2025 step 200: train 3.3501 | dev 3.1861
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4867.91it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4861.33it/s]
+nllb_b_s2025 step 300: train 3.2542 | dev 3.0974
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4729.95it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4724.06it/s]
+nllb_b_s2025 step 400: train 3.2160 | dev 3.0638
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4497.42it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4492.16it/s]
+nllb_b_s2025 step final: train 3.2104 | dev 3.0590
+wrote reports/loss_curve.json
+[2026-12-01T05:12:17Z] tổng hợp 5 seed + push HF
+/mnt/scratch/workspace/eda_ecom/tools/synthesize_nllb_5seed.py:295: Pandas4Warning: Timestamp.utcnow is deprecated and will be removed in a future version. Use Timestamp.now('UTC') instead.
+  f"- Sinh ngày: {pd.Timestamp.utcnow().strftime('%Y-%m-%d %H:%M UTC')}",
+wrote reports/NLLB_5SEED_RESULTS.md, reports/CANONICAL_EVAL_V2.md, figures
+pushed reports + figures to HF
+[2026-12-01T05:12:26Z] === finalize done ===
