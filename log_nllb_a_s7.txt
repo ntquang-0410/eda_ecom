@@ -28,3 +28,4 @@
 [01:46:11] save adapter_ckpt step 400 md5=e87d4afef34924820710f253e1d17325
 [01:46:14] HF push ntquang0410/nllb-tiki-campaign-1792:nllb_a_s7/step400
 [01:46:56] step 400/499 min=463.9 lr=2.81e-06
+[02:05:22] step 425/499 min=482.4 lr=1.59e-06
