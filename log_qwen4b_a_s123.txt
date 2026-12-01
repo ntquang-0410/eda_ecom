@@ -5,3 +5,4 @@
   warnings.warn(
 /opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
 [07:13:48] natural step 0/500 min=2.4
+[07:56:30] natural step 25/500 min=45.1
