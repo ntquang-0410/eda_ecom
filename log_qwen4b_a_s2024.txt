@@ -6,3 +6,4 @@
 /opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
 [07:13:28] natural step 0/500 min=2.1
 [07:54:25] natural step 25/500 min=43.1
+[08:37:18] natural step 50/500 min=85.9
