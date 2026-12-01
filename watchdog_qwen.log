@@ -1,0 +1,2 @@
+[2026-12-01T06:03:33Z] watchdog_qwen start (pid=383461, interval=600s, send=1)
+[2026-12-01T06:03:34Z] trainers=10 vram=179061 alerts=0
