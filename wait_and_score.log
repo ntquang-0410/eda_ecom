@@ -1,1262 +1,0 @@
-[2026-11-30T18:44:22Z] === wait_and_score start (repo=ntquang0410/nllb-tiki-campaign-1792) ===
-[2026-11-30T18:44:22Z] training in progress: 10 job(s)
-[2026-11-30T18:49:22Z] training in progress: 10 job(s)
-[2026-11-30T18:54:22Z] training in progress: 10 job(s)
-[2026-11-30T18:59:22Z] training in progress: 10 job(s)
-[2026-11-30T19:04:22Z] training in progress: 10 job(s)
-[2026-11-30T19:09:23Z] training in progress: 10 job(s)
-[2026-11-30T19:14:23Z] training in progress: 10 job(s)
-[2026-11-30T19:19:23Z] training in progress: 10 job(s)
-[2026-11-30T19:24:23Z] training in progress: 10 job(s)
-[2026-11-30T19:29:23Z] training in progress: 10 job(s)
-[2026-11-30T19:34:23Z] training in progress: 10 job(s)
-[2026-11-30T19:39:23Z] training in progress: 10 job(s)
-[2026-11-30T19:44:23Z] training in progress: 10 job(s)
-[2026-11-30T19:49:23Z] training in progress: 10 job(s)
-[2026-11-30T19:54:23Z] training in progress: 10 job(s)
-[2026-11-30T19:59:23Z] training in progress: 10 job(s)
-[2026-11-30T20:04:23Z] training in progress: 9 job(s)
-[2026-11-30T20:09:23Z] training in progress: 9 job(s)
-[2026-11-30T20:14:23Z] training in progress: 9 job(s)
-[2026-11-30T20:19:23Z] training in progress: 9 job(s)
-[2026-11-30T20:24:23Z] training in progress: 9 job(s)
-[2026-11-30T20:29:23Z] training in progress: 9 job(s)
-[2026-11-30T20:34:23Z] training in progress: 9 job(s)
-[2026-11-30T20:39:23Z] training in progress: 9 job(s)
-[2026-11-30T20:44:23Z] training in progress: 9 job(s)
-[2026-11-30T20:49:23Z] training in progress: 9 job(s)
-[2026-11-30T20:54:23Z] training in progress: 9 job(s)
-[2026-11-30T20:59:23Z] training in progress: 9 job(s)
-[2026-11-30T21:04:23Z] training in progress: 9 job(s)
-[2026-11-30T21:09:23Z] training in progress: 9 job(s)
-[2026-11-30T21:14:24Z] training in progress: 9 job(s)
-[2026-11-30T21:19:24Z] training in progress: 9 job(s)
-[2026-11-30T21:24:24Z] training in progress: 9 job(s)
-[2026-11-30T21:29:24Z] training in progress: 9 job(s)
-[2026-11-30T21:34:24Z] training in progress: 9 job(s)
-[2026-11-30T21:39:24Z] training in progress: 9 job(s)
-[2026-11-30T21:44:24Z] training in progress: 9 job(s)
-[2026-11-30T21:49:24Z] training in progress: 9 job(s)
-[2026-11-30T21:54:24Z] training in progress: 9 job(s)
-[2026-11-30T21:59:24Z] training in progress: 9 job(s)
-[2026-11-30T22:04:24Z] training in progress: 9 job(s)
-[2026-11-30T22:09:24Z] training in progress: 9 job(s)
-[2026-11-30T22:14:24Z] training in progress: 9 job(s)
-[2026-11-30T22:19:24Z] training in progress: 9 job(s)
-[2026-11-30T22:24:24Z] training in progress: 9 job(s)
-[2026-11-30T22:29:24Z] training in progress: 9 job(s)
-[2026-11-30T22:34:24Z] training in progress: 9 job(s)
-[2026-11-30T22:39:24Z] training in progress: 9 job(s)
-[2026-11-30T22:44:24Z] training in progress: 9 job(s)
-[2026-11-30T22:49:24Z] training in progress: 9 job(s)
-[2026-11-30T22:54:24Z] training in progress: 9 job(s)
-[2026-11-30T22:59:24Z] training in progress: 9 job(s)
-[2026-11-30T23:04:24Z] training in progress: 9 job(s)
-[2026-11-30T23:09:24Z] training in progress: 9 job(s)
-[2026-11-30T23:14:24Z] training in progress: 9 job(s)
-[2026-11-30T23:19:24Z] training in progress: 9 job(s)
-[2026-11-30T23:24:24Z] training in progress: 9 job(s)
-[2026-11-30T23:29:25Z] training in progress: 9 job(s)
-[2026-11-30T23:34:25Z] training in progress: 9 job(s)
-[2026-11-30T23:39:25Z] training in progress: 9 job(s)
-[2026-11-30T23:44:25Z] training in progress: 9 job(s)
-[2026-11-30T23:49:25Z] training in progress: 9 job(s)
-[2026-11-30T23:54:25Z] training in progress: 9 job(s)
-[2026-11-30T23:59:25Z] training in progress: 9 job(s)
-[2026-12-01T00:04:25Z] training in progress: 9 job(s)
-[2026-12-01T00:09:25Z] training in progress: 9 job(s)
-[2026-12-01T00:14:25Z] training in progress: 9 job(s)
-[2026-12-01T00:19:25Z] training in progress: 8 job(s)
-[2026-12-01T00:24:25Z] training in progress: 8 job(s)
-[2026-12-01T00:29:25Z] training in progress: 8 job(s)
-[2026-12-01T00:34:25Z] training in progress: 8 job(s)
-[2026-12-01T00:39:25Z] training in progress: 8 job(s)
-[2026-12-01T00:44:25Z] training in progress: 8 job(s)
-[2026-12-01T00:49:25Z] training in progress: 8 job(s)
-[2026-12-01T00:54:25Z] training in progress: 8 job(s)
-[2026-12-01T00:59:25Z] training in progress: 8 job(s)
-[2026-12-01T01:04:25Z] training in progress: 8 job(s)
-[2026-12-01T01:09:25Z] training in progress: 8 job(s)
-[2026-12-01T01:14:25Z] training in progress: 8 job(s)
-[2026-12-01T01:19:25Z] training in progress: 8 job(s)
-[2026-12-01T01:24:25Z] training in progress: 8 job(s)
-[2026-12-01T01:29:25Z] training in progress: 8 job(s)
-[2026-12-01T01:34:25Z] training in progress: 8 job(s)
-[2026-12-01T01:39:26Z] training in progress: 8 job(s)
-[2026-12-01T01:44:26Z] training in progress: 7 job(s)
-[2026-12-01T01:49:26Z] training in progress: 5 job(s)
-[2026-12-01T01:54:26Z] training in progress: 5 job(s)
-[2026-12-01T01:59:26Z] training in progress: 5 job(s)
-[2026-12-01T02:04:26Z] training in progress: 5 job(s)
-[2026-12-01T02:09:26Z] training in progress: 5 job(s)
-[2026-12-01T02:14:26Z] training in progress: 5 job(s)
-[2026-12-01T02:19:26Z] training in progress: 5 job(s)
-[2026-12-01T02:24:26Z] training in progress: 5 job(s)
-[2026-12-01T02:29:26Z] training in progress: 5 job(s)
-[2026-12-01T02:34:26Z] training in progress: 5 job(s)
-[2026-12-01T02:39:26Z] training in progress: 5 job(s)
-[2026-12-01T02:44:26Z] training in progress: 5 job(s)
-[2026-12-01T02:49:26Z] training in progress: 5 job(s)
-[2026-12-01T02:54:26Z] training in progress: 5 job(s)
-[2026-12-01T02:59:26Z] training in progress: 5 job(s)
-[2026-12-01T03:04:26Z] training in progress: 3 job(s)
-[2026-12-01T03:09:26Z] training in progress: 2 job(s)
-[2026-12-01T03:14:26Z] training in progress: 2 job(s)
-[2026-12-01T03:17:47Z] === wait_and_score start (repo=ntquang0410/nllb-tiki-campaign-1792) ===
-[2026-12-01T03:17:47Z] training in progress: 2 job(s)
-[2026-12-01T03:22:47Z] training in progress: 2 job(s)
-[2026-12-01T03:27:47Z] all training processes finished; chờ 120s để GPU nhả VRAM
-[2026-12-01T03:29:47Z] fix empty hyp BEFORE scoring
-[03:29:51] nllb_a_s7: 3 hyp rỗng -> sinh lại
-Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights:  78%|███████▊  | 397/512 [00:00<00:00, 3943.85it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 3526.23it/s]
-/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[03:29:59]   tikiv1:00480: '没有'
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[03:29:59]   tikiv1:00558: '子子子'
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[03:29:59]   tikiv1:00568: '狮子座'
-[03:30:00] nllb_a_s42: 3 hyp rỗng -> sinh lại
-Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights:  97%|█████████▋| 497/512 [00:00<00:00, 4804.48it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 3919.73it/s]
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[03:30:01]   tikiv1:00480: '子子子'
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[03:30:01]   tikiv1:00558: '子子子'
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[03:30:01]   tikiv1:00568: '狮子座'
-[03:30:01] nllb_a_s123: 4 hyp rỗng -> sinh lại
-Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4106.44it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4102.34it/s]
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[03:30:02]   tikiv1:00480: '没有'
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[03:30:03]   ! tikiv1:00549 vẫn rỗng, fallback = source
-[03:30:03]   tikiv1:00549: 'ĐẦU BẰNG'
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[03:30:03]   tikiv1:00558: '子子子'
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[03:30:03]   tikiv1:00568: '狮子座'
-[03:30:03] nllb_a_s2024: 4 hyp rỗng -> sinh lại
-Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4285.00it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4279.91it/s]
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[03:30:04]   tikiv1:00480: '子子子'
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[03:30:04]   tikiv1:00549: '色'
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[03:30:05]   tikiv1:00558: '子子子'
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[03:30:05]   tikiv1:00568: '狮子座'
-[03:30:05] nllb_a_s2025: 4 hyp rỗng -> sinh lại
-Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4463.21it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4458.27it/s]
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[03:30:06]   tikiv1:00480: '子子子'
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[03:30:06]   ! tikiv1:00549 vẫn rỗng, fallback = source
-[03:30:06]   tikiv1:00549: 'ĐẦU BẰNG'
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[03:30:06]   tikiv1:00558: '子子子'
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[03:30:07]   tikiv1:00568: '狮子座'
-[03:30:07] nllb_b_s7: 2 hyp rỗng -> sinh lại
-Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4504.45it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4498.62it/s]
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[03:30:08]   tikiv1:00549: '子子'
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[03:30:08]   tikiv1:00568: '狮子座'
-[03:30:08] nllb_b_s42: 1 hyp rỗng -> sinh lại
-Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights:  99%|█████████▊| 505/512 [00:00<00:00, 4858.14it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4115.66it/s]
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[03:30:09]   tikiv1:00568: '狮子座'
-[03:30:09] nllb_b_s123: 1 hyp rỗng -> sinh lại
-Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4350.77it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4346.27it/s]
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[03:30:10]   tikiv1:00568: '狮子座'
-[03:30:11] nllb_b_s2024: 1 hyp rỗng -> sinh lại
-Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4433.15it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4427.96it/s]
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[03:30:12]   tikiv1:00568: '狮子座'
-[03:30:12] nllb_b_s2025: 1 hyp rỗng -> sinh lại
-Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4573.00it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 4568.02it/s]
-[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-[03:30:13]   tikiv1:00568: '狮子座'
-[03:30:13] fixed 10 run(s) -> reports/fixed_runs.txt
-[{"run": "nllb_a_s7", "cell": "nllb_a_1792", "seed": 7, "n_fixed": 3}, {"run": "nllb_a_s42", "cell": "nllb_a_1792", "seed": 42, "n_fixed": 3}, {"run": "nllb_a_s123", "cell": "nllb_a_1792", "seed": 123, "n_fixed": 4}, {"run": "nllb_a_s2024", "cell": "nllb_a_1792", "seed": 2024, "n_fixed": 4}, {"run": "nllb_a_s2025", "cell": "nllb_a_1792", "seed": 2025, "n_fixed": 4}, {"run": "nllb_b_s7", "cell": "nllb_b_sub427_1792", "seed": 7, "n_fixed": 2}, {"run": "nllb_b_s42", "cell": "nllb_b_sub427_1792", "seed": 42, "n_fixed": 1}, {"run": "nllb_b_s123", "cell": "nllb_b_sub427_1792", "seed": 123, "n_fixed": 1}, {"run": "nllb_b_s2024", "cell": "nllb_b_sub427_1792", "seed": 2024, "n_fixed": 1}, {"run": "nllb_b_s2025", "cell": "nllb_b_sub427_1792", "seed": 2025, "n_fixed": 1}]
-runs/nllb_a_s123/hyp_seed123.parquet: rows=858 empty=0
-runs/nllb_a_s2024/hyp_seed2024.parquet: rows=858 empty=0
-runs/nllb_a_s2025/hyp_seed2025.parquet: rows=858 empty=0
-runs/nllb_a_s42/hyp_seed42.parquet: rows=858 empty=0
-runs/nllb_a_s7/hyp_seed7.parquet: rows=858 empty=0
-runs/nllb_b_s123/hyp_seed123.parquet: rows=858 empty=0
-runs/nllb_b_s2024/hyp_seed2024.parquet: rows=858 empty=0
-runs/nllb_b_s2025/hyp_seed2025.parquet: rows=858 empty=0
-runs/nllb_b_s42/hyp_seed42.parquet: rows=858 empty=0
-runs/nllb_b_s7/hyp_seed7.parquet: rows=858 empty=0
-COVERAGE 100% (10/10 run, 0 empty)
-[2026-12-01T03:30:14Z] coverage 100% — bắt đầu chấm COMET
-[2026-12-01T03:30:14Z] SCORE nllb_a_1792 seed 7 (attempt 1)
-Traceback (most recent call last):
-  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
-    import canonical_eval as ce
-  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
-    import sacrebleu
-ModuleNotFoundError: No module named 'sacrebleu'
-[2026-12-01T03:30:15Z] SCORE FAIL nllb_a_1792 seed 7 (attempt 1); sleep 120
-[2026-12-01T03:32:15Z] SCORE nllb_a_1792 seed 7 (attempt 2)
-Traceback (most recent call last):
-  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
-    import canonical_eval as ce
-  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
-    import sacrebleu
-ModuleNotFoundError: No module named 'sacrebleu'
-[2026-12-01T03:32:15Z] SCORE FAIL nllb_a_1792 seed 7 (attempt 2); sleep 120
-[2026-12-01T03:34:15Z] SCORE nllb_a_1792 seed 7 (attempt 3)
-Traceback (most recent call last):
-  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
-    import canonical_eval as ce
-  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
-    import sacrebleu
-ModuleNotFoundError: No module named 'sacrebleu'
-[2026-12-01T03:34:15Z] SCORE FAIL nllb_a_1792 seed 7 (attempt 3); sleep 120
-[2026-12-01T03:36:16Z] SCORE nllb_b_sub427_1792 seed 7 (attempt 1)
-Traceback (most recent call last):
-  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
-    import canonical_eval as ce
-  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
-    import sacrebleu
-ModuleNotFoundError: No module named 'sacrebleu'
-[2026-12-01T03:36:16Z] SCORE FAIL nllb_b_sub427_1792 seed 7 (attempt 1); sleep 120
-[2026-12-01T03:38:16Z] SCORE nllb_b_sub427_1792 seed 7 (attempt 2)
-Traceback (most recent call last):
-  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
-    import canonical_eval as ce
-  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
-    import sacrebleu
-ModuleNotFoundError: No module named 'sacrebleu'
-[2026-12-01T03:38:16Z] SCORE FAIL nllb_b_sub427_1792 seed 7 (attempt 2); sleep 120
-[2026-12-01T03:40:16Z] SCORE nllb_b_sub427_1792 seed 7 (attempt 3)
-Traceback (most recent call last):
-  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
-    import canonical_eval as ce
-  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
-    import sacrebleu
-ModuleNotFoundError: No module named 'sacrebleu'
-[2026-12-01T03:40:17Z] SCORE FAIL nllb_b_sub427_1792 seed 7 (attempt 3); sleep 120
-[2026-12-01T03:42:17Z] SCORE nllb_a_1792 seed 42 (attempt 1)
-Traceback (most recent call last):
-  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
-    import canonical_eval as ce
-  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
-    import sacrebleu
-ModuleNotFoundError: No module named 'sacrebleu'
-[2026-12-01T03:42:17Z] SCORE FAIL nllb_a_1792 seed 42 (attempt 1); sleep 120
-[2026-12-01T03:44:17Z] SCORE nllb_a_1792 seed 42 (attempt 2)
-Traceback (most recent call last):
-  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
-    import canonical_eval as ce
-  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
-    import sacrebleu
-ModuleNotFoundError: No module named 'sacrebleu'
-[2026-12-01T03:44:18Z] SCORE FAIL nllb_a_1792 seed 42 (attempt 2); sleep 120
-[2026-12-01T03:46:18Z] SCORE nllb_a_1792 seed 42 (attempt 3)
-Traceback (most recent call last):
-  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
-    import canonical_eval as ce
-  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
-    import sacrebleu
-ModuleNotFoundError: No module named 'sacrebleu'
-[2026-12-01T03:46:18Z] SCORE FAIL nllb_a_1792 seed 42 (attempt 3); sleep 120
-[2026-12-01T03:48:18Z] SCORE nllb_b_sub427_1792 seed 42 (attempt 1)
-Traceback (most recent call last):
-  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
-    import canonical_eval as ce
-  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
-    import sacrebleu
-ModuleNotFoundError: No module named 'sacrebleu'
-[2026-12-01T03:48:19Z] SCORE FAIL nllb_b_sub427_1792 seed 42 (attempt 1); sleep 120
-[2026-12-01T03:50:19Z] SCORE nllb_b_sub427_1792 seed 42 (attempt 2)
-Traceback (most recent call last):
-  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
-    import canonical_eval as ce
-  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
-    import sacrebleu
-ModuleNotFoundError: No module named 'sacrebleu'
-[2026-12-01T03:50:19Z] SCORE FAIL nllb_b_sub427_1792 seed 42 (attempt 2); sleep 120
-[2026-12-01T03:52:19Z] SCORE nllb_b_sub427_1792 seed 42 (attempt 3)
-Traceback (most recent call last):
-  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
-    import canonical_eval as ce
-  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
-    import sacrebleu
-ModuleNotFoundError: No module named 'sacrebleu'
-[2026-12-01T03:52:19Z] SCORE FAIL nllb_b_sub427_1792 seed 42 (attempt 3); sleep 120
-[2026-12-01T03:54:20Z] SCORE nllb_a_1792 seed 123 (attempt 1)
-Traceback (most recent call last):
-  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
-    import canonical_eval as ce
-  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
-    import sacrebleu
-ModuleNotFoundError: No module named 'sacrebleu'
-[2026-12-01T03:54:20Z] SCORE FAIL nllb_a_1792 seed 123 (attempt 1); sleep 120
-[2026-12-01T03:56:20Z] SCORE nllb_a_1792 seed 123 (attempt 2)
-Traceback (most recent call last):
-  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
-    import canonical_eval as ce
-  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
-    import sacrebleu
-ModuleNotFoundError: No module named 'sacrebleu'
-[2026-12-01T03:56:20Z] SCORE FAIL nllb_a_1792 seed 123 (attempt 2); sleep 120
-[2026-12-01T03:58:20Z] SCORE nllb_a_1792 seed 123 (attempt 3)
-Traceback (most recent call last):
-  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
-    import canonical_eval as ce
-  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
-    import sacrebleu
-ModuleNotFoundError: No module named 'sacrebleu'
-[2026-12-01T03:58:21Z] SCORE FAIL nllb_a_1792 seed 123 (attempt 3); sleep 120
-[2026-12-01T04:00:21Z] SCORE nllb_b_sub427_1792 seed 123 (attempt 1)
-Traceback (most recent call last):
-  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
-    import canonical_eval as ce
-  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
-    import sacrebleu
-ModuleNotFoundError: No module named 'sacrebleu'
-[2026-12-01T04:00:21Z] SCORE FAIL nllb_b_sub427_1792 seed 123 (attempt 1); sleep 120
-[2026-12-01T04:02:21Z] SCORE nllb_b_sub427_1792 seed 123 (attempt 2)
-Traceback (most recent call last):
-  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
-    import canonical_eval as ce
-  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
-    import sacrebleu
-ModuleNotFoundError: No module named 'sacrebleu'
-[2026-12-01T04:02:22Z] SCORE FAIL nllb_b_sub427_1792 seed 123 (attempt 2); sleep 120
-[2026-12-01T04:04:22Z] SCORE nllb_b_sub427_1792 seed 123 (attempt 3)
-Traceback (most recent call last):
-  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
-    import canonical_eval as ce
-  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
-    import sacrebleu
-ModuleNotFoundError: No module named 'sacrebleu'
-[2026-12-01T04:04:22Z] SCORE FAIL nllb_b_sub427_1792 seed 123 (attempt 3); sleep 120
-[2026-12-01T04:06:22Z] SCORE nllb_a_1792 seed 2024 (attempt 1)
-Traceback (most recent call last):
-  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
-    import canonical_eval as ce
-  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
-    import sacrebleu
-ModuleNotFoundError: No module named 'sacrebleu'
-[2026-12-01T04:06:23Z] SCORE FAIL nllb_a_1792 seed 2024 (attempt 1); sleep 120
-[2026-12-01T04:08:23Z] SCORE nllb_a_1792 seed 2024 (attempt 2)
-Traceback (most recent call last):
-  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
-    import canonical_eval as ce
-  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
-    import sacrebleu
-ModuleNotFoundError: No module named 'sacrebleu'
-[2026-12-01T04:08:23Z] SCORE FAIL nllb_a_1792 seed 2024 (attempt 2); sleep 120
-[2026-12-01T04:10:23Z] SCORE nllb_a_1792 seed 2024 (attempt 3)
-Traceback (most recent call last):
-  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
-    import canonical_eval as ce
-  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
-    import sacrebleu
-ModuleNotFoundError: No module named 'sacrebleu'
-[2026-12-01T04:10:24Z] SCORE FAIL nllb_a_1792 seed 2024 (attempt 3); sleep 120
-[2026-12-01T04:12:24Z] SCORE nllb_b_sub427_1792 seed 2024 (attempt 1)
-Traceback (most recent call last):
-  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
-    import canonical_eval as ce
-  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
-    import sacrebleu
-ModuleNotFoundError: No module named 'sacrebleu'
-[2026-12-01T04:12:24Z] SCORE FAIL nllb_b_sub427_1792 seed 2024 (attempt 1); sleep 120
-[2026-12-01T04:14:24Z] SCORE nllb_b_sub427_1792 seed 2024 (attempt 2)
-Traceback (most recent call last):
-  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
-    import canonical_eval as ce
-  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
-    import sacrebleu
-ModuleNotFoundError: No module named 'sacrebleu'
-[2026-12-01T04:14:25Z] SCORE FAIL nllb_b_sub427_1792 seed 2024 (attempt 2); sleep 120
-[2026-12-01T04:16:25Z] SCORE nllb_b_sub427_1792 seed 2024 (attempt 3)
-Traceback (most recent call last):
-  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
-    import canonical_eval as ce
-  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
-    import sacrebleu
-ModuleNotFoundError: No module named 'sacrebleu'
-[2026-12-01T04:16:25Z] SCORE FAIL nllb_b_sub427_1792 seed 2024 (attempt 3); sleep 120
-[2026-12-01T04:18:25Z] SCORE nllb_a_1792 seed 2025 (attempt 1)
-Traceback (most recent call last):
-  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
-    import canonical_eval as ce
-  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
-    import sacrebleu
-ModuleNotFoundError: No module named 'sacrebleu'
-[2026-12-01T04:18:26Z] SCORE FAIL nllb_a_1792 seed 2025 (attempt 1); sleep 120
-[2026-12-01T04:20:26Z] SCORE nllb_a_1792 seed 2025 (attempt 2)
-Traceback (most recent call last):
-  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
-    import canonical_eval as ce
-  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
-    import sacrebleu
-ModuleNotFoundError: No module named 'sacrebleu'
-[2026-12-01T04:20:26Z] SCORE FAIL nllb_a_1792 seed 2025 (attempt 2); sleep 120
-[2026-12-01T04:22:26Z] SCORE nllb_a_1792 seed 2025 (attempt 3)
-Traceback (most recent call last):
-  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
-    import canonical_eval as ce
-  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
-    import sacrebleu
-ModuleNotFoundError: No module named 'sacrebleu'
-[2026-12-01T04:22:26Z] SCORE FAIL nllb_a_1792 seed 2025 (attempt 3); sleep 120
-[2026-12-01T04:24:27Z] SCORE nllb_b_sub427_1792 seed 2025 (attempt 1)
-Traceback (most recent call last):
-  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
-    import canonical_eval as ce
-  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
-    import sacrebleu
-ModuleNotFoundError: No module named 'sacrebleu'
-[2026-12-01T04:24:27Z] SCORE FAIL nllb_b_sub427_1792 seed 2025 (attempt 1); sleep 120
-[2026-12-01T04:26:27Z] SCORE nllb_b_sub427_1792 seed 2025 (attempt 2)
-Traceback (most recent call last):
-  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
-    import canonical_eval as ce
-  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
-    import sacrebleu
-ModuleNotFoundError: No module named 'sacrebleu'
-[2026-12-01T04:26:27Z] SCORE FAIL nllb_b_sub427_1792 seed 2025 (attempt 2); sleep 120
-[2026-12-01T04:28:27Z] SCORE nllb_b_sub427_1792 seed 2025 (attempt 3)
-Traceback (most recent call last):
-  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
-    import canonical_eval as ce
-  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
-    import sacrebleu
-ModuleNotFoundError: No module named 'sacrebleu'
-[2026-12-01T04:28:28Z] SCORE FAIL nllb_b_sub427_1792 seed 2025 (attempt 3); sleep 120
-[2026-12-01T04:30:28Z] scoring done; failures=10
-Traceback (most recent call last):
-  File "<stdin>", line 28, in <module>
-  File "/usr/local/lib/python3.12/dist-packages/pandas/core/generic.py", line 6434, in __getattr__
-    return object.__getattribute__(self, name)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AttributeError: 'DataFrame' object has no attribute 'cell'
-[2026-12-01T04:30:28Z] === wait_and_score finished (failures=10) ===
-[2026-12-01T04:58:45Z] === wait_and_score start (repo=ntquang0410/nllb-tiki-campaign-1792) ===
-[2026-12-01T04:58:45Z] all training processes finished; chờ 120s để GPU nhả VRAM
-[2026-12-01T05:00:45Z] fix empty hyp BEFORE scoring
-[05:00:49] fixed 0 run(s) -> reports/fixed_runs.txt
-[]
-runs/nllb_a_s123/hyp_seed123.parquet: rows=858 empty=0
-runs/nllb_a_s2024/hyp_seed2024.parquet: rows=858 empty=0
-runs/nllb_a_s2025/hyp_seed2025.parquet: rows=858 empty=0
-runs/nllb_a_s42/hyp_seed42.parquet: rows=858 empty=0
-runs/nllb_a_s7/hyp_seed7.parquet: rows=858 empty=0
-runs/nllb_b_s123/hyp_seed123.parquet: rows=858 empty=0
-runs/nllb_b_s2024/hyp_seed2024.parquet: rows=858 empty=0
-runs/nllb_b_s2025/hyp_seed2025.parquet: rows=858 empty=0
-runs/nllb_b_s42/hyp_seed42.parquet: rows=858 empty=0
-runs/nllb_b_s7/hyp_seed7.parquet: rows=858 empty=0
-COVERAGE 100% (10/10 run, 0 empty)
-[2026-12-01T05:00:50Z] coverage 100% — bắt đầu chấm COMET
-[2026-12-01T05:00:50Z] SCORE nllb_a_1792 seed 7 (attempt 1)
-HTTP Request: GET https://huggingface.co/api/models/Unbabel/wmt22-comet-da/revision/main "HTTP/1.1 200 OK"
-Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 2532.49it/s]
-Lightning automatically upgraded your loaded checkpoint from v1.8.3.post1 to v2.6.6. To apply the upgrade to your files permanently, run `python -m pytorch_lightning.utilities.upgrade_checkpoint ../../hf_cache/hub/models--Unbabel--wmt22-comet-da/snapshots/2760a223ac957f30acfb18c8aa649b01cf1d75f2/checkpoints/model.ckpt`
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-Encoder model frozen.
-/usr/local/lib/python3.12/dist-packages/pytorch_lightning/core/saving.py:216: Found keys that are not in the model state dict but in the checkpoint: ['encoder.model.embeddings.position_ids']
-HTTP Request: GET https://huggingface.co/api/models/Unbabel/wmt20-comet-qe-da/revision/main "HTTP/1.1 200 OK"
-Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 51.08it/s]
-Lightning automatically upgraded your loaded checkpoint from v1.3.5 to v2.6.6. To apply the upgrade to your files permanently, run `python -m pytorch_lightning.utilities.upgrade_checkpoint ../../hf_cache/hub/models--Unbabel--wmt20-comet-qe-da/snapshots/2e7ffc84fb67d99cf92506611766463bb9230cfb/checkpoints/model.ckpt`
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-Encoder model frozen.
-/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
-GPU available: True (cuda), used: True
-TPU available: False, using: 0 TPU cores
-💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
-💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.
-You are using a CUDA device ('AMD Radeon Graphics') that has Tensor Cores. To properly utilize them, you should set `torch.set_float32_matmul_precision('medium' | 'high')` which will trade-off precision for performance. For more details, read https://pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html#torch.set_float32_matmul_precision
-LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
-/usr/local/lib/python3.12/dist-packages/pytorch_lightning/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
-Predicting: 0it [00:00, ?it/s]Predicting: 0it [00:00, ?it/s]Predicting DataLoader 0:   0%|          | 0/15 [00:00<?, ?it/s]Predicting DataLoader 0:   7%|▋         | 1/15 [00:08<02:02,  8.77s/it]Predicting DataLoader 0:  13%|█▎        | 2/15 [00:08<00:57,  4.40s/it]Predicting DataLoader 0:  20%|██        | 3/15 [00:08<00:35,  2.95s/it]Predicting DataLoader 0:  27%|██▋       | 4/15 [00:08<00:24,  2.22s/it]Predicting DataLoader 0:  33%|███▎      | 5/15 [00:08<00:17,  1.78s/it]Predicting DataLoader 0:  40%|████      | 6/15 [00:08<00:13,  1.49s/it]Predicting DataLoader 0:  47%|████▋     | 7/15 [00:08<00:10,  1.28s/it]Predicting DataLoader 0:  53%|█████▎    | 8/15 [00:08<00:07,  1.12s/it]Predicting DataLoader 0:  60%|██████    | 9/15 [00:09<00:06,  1.00s/it]Predicting DataLoader 0:  67%|██████▋   | 10/15 [00:09<00:04,  1.10it/s]Predicting DataLoader 0:  73%|███████▎  | 11/15 [00:09<00:03,  1.21it/s]Predicting DataLoader 0:  80%|████████  | 12/15 [00:09<00:02,  1.31it/s]Predicting DataLoader 0:  87%|████████▋ | 13/15 [00:09<00:01,  1.40it/s]Predicting DataLoader 0:  93%|█████████▎| 14/15 [00:09<00:00,  1.48it/s]Predicting DataLoader 0: 100%|██████████| 15/15 [00:09<00:00,  1.58it/s]Predicting DataLoader 0: 100%|██████████| 15/15 [00:09<00:00,  1.58it/s]
-GPU available: True (cuda), used: True
-TPU available: False, using: 0 TPU cores
-💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
-💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.
-LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
-/usr/local/lib/python3.12/dist-packages/pytorch_lightning/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
-Predicting: 0it [00:00, ?it/s]Predicting: 0it [00:00, ?it/s]Predicting DataLoader 0:   0%|          | 0/40 [00:00<?, ?it/s]Predicting DataLoader 0:   2%|▎         | 1/40 [00:07<04:45,  7.31s/it]Predicting DataLoader 0:   5%|▌         | 2/40 [00:07<02:19,  3.67s/it]Predicting DataLoader 0:   8%|▊         | 3/40 [00:07<01:30,  2.46s/it]Predicting DataLoader 0:  10%|█         | 4/40 [00:07<01:06,  1.86s/it]Predicting DataLoader 0:  12%|█▎        | 5/40 [00:07<00:52,  1.49s/it]Predicting DataLoader 0:  15%|█▌        | 6/40 [00:07<00:42,  1.25s/it]Predicting DataLoader 0:  18%|█▊        | 7/40 [00:07<00:35,  1.07s/it]Predicting DataLoader 0:  20%|██        | 8/40 [00:07<00:30,  1.06it/s]Predicting DataLoader 0:  22%|██▎       | 9/40 [00:07<00:26,  1.18it/s]Predicting DataLoader 0:  25%|██▌       | 10/40 [00:07<00:22,  1.31it/s]Predicting DataLoader 0:  28%|██▊       | 11/40 [00:07<00:20,  1.44it/s]Predicting DataLoader 0:  30%|███       | 12/40 [00:07<00:17,  1.56it/s]Predicting DataLoader 0:  32%|███▎      | 13/40 [00:07<00:16,  1.67it/s]Predicting DataLoader 0:  35%|███▌      | 14/40 [00:07<00:14,  1.79it/s]Predicting DataLoader 0:  38%|███▊      | 15/40 [00:07<00:13,  1.90it/s]Predicting DataLoader 0:  40%|████      | 16/40 [00:07<00:11,  2.01it/s]Predicting DataLoader 0:  42%|████▎     | 17/40 [00:08<00:10,  2.11it/s]Predicting DataLoader 0:  45%|████▌     | 18/40 [00:08<00:09,  2.21it/s]Predicting DataLoader 0:  48%|████▊     | 19/40 [00:08<00:09,  2.31it/s]Predicting DataLoader 0:  50%|█████     | 20/40 [00:08<00:08,  2.41it/s]Predicting DataLoader 0:  52%|█████▎    | 21/40 [00:08<00:07,  2.52it/s]Predicting DataLoader 0:  55%|█████▌    | 22/40 [00:08<00:06,  2.61it/s]Predicting DataLoader 0:  57%|█████▊    | 23/40 [00:08<00:06,  2.70it/s]Predicting DataLoader 0:  60%|██████    | 24/40 [00:08<00:05,  2.79it/s]Predicting DataLoader 0:  62%|██████▎   | 25/40 [00:08<00:05,  2.88it/s]Predicting DataLoader 0:  65%|██████▌   | 26/40 [00:08<00:04,  2.97it/s]Predicting DataLoader 0:  68%|██████▊   | 27/40 [00:08<00:04,  3.05it/s]Predicting DataLoader 0:  70%|███████   | 28/40 [00:08<00:03,  3.14it/s]Predicting DataLoader 0:  72%|███████▎  | 29/40 [00:09<00:03,  3.22it/s]Predicting DataLoader 0:  75%|███████▌  | 30/40 [00:09<00:03,  3.30it/s]Predicting DataLoader 0:  78%|███████▊  | 31/40 [00:09<00:02,  3.38it/s]Predicting DataLoader 0:  80%|████████  | 32/40 [00:09<00:02,  3.46it/s]Predicting DataLoader 0:  82%|████████▎ | 33/40 [00:09<00:01,  3.54it/s]Predicting DataLoader 0:  85%|████████▌ | 34/40 [00:09<00:01,  3.60it/s]Predicting DataLoader 0:  88%|████████▊ | 35/40 [00:09<00:01,  3.66it/s]Predicting DataLoader 0:  90%|█████████ | 36/40 [00:09<00:01,  3.71it/s]Predicting DataLoader 0:  92%|█████████▎| 37/40 [00:09<00:00,  3.75it/s]Predicting DataLoader 0:  95%|█████████▌| 38/40 [00:10<00:00,  3.80it/s]Predicting DataLoader 0:  98%|█████████▊| 39/40 [00:10<00:00,  3.84it/s]Predicting DataLoader 0: 100%|██████████| 40/40 [00:10<00:00,  3.90it/s]Predicting DataLoader 0: 100%|██████████| 40/40 [00:10<00:00,  3.90it/s]
-nllb_a_1792 seed 7: COMET-da 0.6139 (cov 100.0%) | QE -1.0063 (cov 100.0%) | missing {'1688': 0, 'tiki': 0}
-[2026-12-01T05:01:33Z] SCORE nllb_b_sub427_1792 seed 7 (attempt 1)
-HTTP Request: GET https://huggingface.co/api/models/Unbabel/wmt22-comet-da/revision/main "HTTP/1.1 200 OK"
-Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 2767.79it/s]
-Lightning automatically upgraded your loaded checkpoint from v1.8.3.post1 to v2.6.6. To apply the upgrade to your files permanently, run `python -m pytorch_lightning.utilities.upgrade_checkpoint ../../hf_cache/hub/models--Unbabel--wmt22-comet-da/snapshots/2760a223ac957f30acfb18c8aa649b01cf1d75f2/checkpoints/model.ckpt`
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-Encoder model frozen.
-/usr/local/lib/python3.12/dist-packages/pytorch_lightning/core/saving.py:216: Found keys that are not in the model state dict but in the checkpoint: ['encoder.model.embeddings.position_ids']
-HTTP Request: GET https://huggingface.co/api/models/Unbabel/wmt20-comet-qe-da/revision/main "HTTP/1.1 200 OK"
-Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files:  20%|██        | 1/5 [00:00<00:00,  9.00it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 44.88it/s]
-Lightning automatically upgraded your loaded checkpoint from v1.3.5 to v2.6.6. To apply the upgrade to your files permanently, run `python -m pytorch_lightning.utilities.upgrade_checkpoint ../../hf_cache/hub/models--Unbabel--wmt20-comet-qe-da/snapshots/2e7ffc84fb67d99cf92506611766463bb9230cfb/checkpoints/model.ckpt`
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-Encoder model frozen.
-/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
-GPU available: True (cuda), used: True
-TPU available: False, using: 0 TPU cores
-💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
-💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.
-You are using a CUDA device ('AMD Radeon Graphics') that has Tensor Cores. To properly utilize them, you should set `torch.set_float32_matmul_precision('medium' | 'high')` which will trade-off precision for performance. For more details, read https://pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html#torch.set_float32_matmul_precision
-LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
-/usr/local/lib/python3.12/dist-packages/pytorch_lightning/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
-Predicting: 0it [00:00, ?it/s]Predicting: 0it [00:00, ?it/s]Predicting DataLoader 0:   0%|          | 0/15 [00:00<?, ?it/s]Predicting DataLoader 0:   7%|▋         | 1/15 [00:08<02:02,  8.73s/it]Predicting DataLoader 0:  13%|█▎        | 2/15 [00:08<00:57,  4.38s/it]Predicting DataLoader 0:  20%|██        | 3/15 [00:08<00:35,  2.93s/it]Predicting DataLoader 0:  27%|██▋       | 4/15 [00:08<00:24,  2.21s/it]Predicting DataLoader 0:  33%|███▎      | 5/15 [00:08<00:17,  1.77s/it]Predicting DataLoader 0:  40%|████      | 6/15 [00:08<00:13,  1.48s/it]Predicting DataLoader 0:  47%|████▋     | 7/15 [00:08<00:10,  1.28s/it]Predicting DataLoader 0:  53%|█████▎    | 8/15 [00:08<00:07,  1.12s/it]Predicting DataLoader 0:  60%|██████    | 9/15 [00:08<00:05,  1.00it/s]Predicting DataLoader 0:  67%|██████▋   | 10/15 [00:09<00:04,  1.11it/s]Predicting DataLoader 0:  73%|███████▎  | 11/15 [00:09<00:03,  1.21it/s]Predicting DataLoader 0:  80%|████████  | 12/15 [00:09<00:02,  1.31it/s]Predicting DataLoader 0:  87%|████████▋ | 13/15 [00:09<00:01,  1.40it/s]Predicting DataLoader 0:  93%|█████████▎| 14/15 [00:09<00:00,  1.49it/s]Predicting DataLoader 0: 100%|██████████| 15/15 [00:09<00:00,  1.58it/s]Predicting DataLoader 0: 100%|██████████| 15/15 [00:09<00:00,  1.58it/s]
-GPU available: True (cuda), used: True
-TPU available: False, using: 0 TPU cores
-💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
-💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.
-LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
-/usr/local/lib/python3.12/dist-packages/pytorch_lightning/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
-Predicting: 0it [00:00, ?it/s]Predicting: 0it [00:00, ?it/s]Predicting DataLoader 0:   0%|          | 0/40 [00:00<?, ?it/s]Predicting DataLoader 0:   2%|▎         | 1/40 [00:07<04:45,  7.32s/it]Predicting DataLoader 0:   5%|▌         | 2/40 [00:07<02:19,  3.67s/it]Predicting DataLoader 0:   8%|▊         | 3/40 [00:07<01:30,  2.46s/it]Predicting DataLoader 0:  10%|█         | 4/40 [00:07<01:06,  1.85s/it]Predicting DataLoader 0:  12%|█▎        | 5/40 [00:07<00:52,  1.49s/it]Predicting DataLoader 0:  15%|█▌        | 6/40 [00:07<00:42,  1.25s/it]Predicting DataLoader 0:  18%|█▊        | 7/40 [00:07<00:35,  1.07s/it]Predicting DataLoader 0:  20%|██        | 8/40 [00:07<00:30,  1.06it/s]Predicting DataLoader 0:  22%|██▎       | 9/40 [00:07<00:26,  1.18it/s]Predicting DataLoader 0:  25%|██▌       | 10/40 [00:07<00:22,  1.31it/s]Predicting DataLoader 0:  28%|██▊       | 11/40 [00:07<00:20,  1.43it/s]Predicting DataLoader 0:  30%|███       | 12/40 [00:07<00:17,  1.56it/s]Predicting DataLoader 0:  32%|███▎      | 13/40 [00:07<00:16,  1.67it/s]Predicting DataLoader 0:  35%|███▌      | 14/40 [00:07<00:14,  1.78it/s]Predicting DataLoader 0:  38%|███▊      | 15/40 [00:07<00:13,  1.89it/s]Predicting DataLoader 0:  40%|████      | 16/40 [00:08<00:12,  2.00it/s]Predicting DataLoader 0:  42%|████▎     | 17/40 [00:08<00:10,  2.10it/s]Predicting DataLoader 0:  45%|████▌     | 18/40 [00:08<00:10,  2.20it/s]Predicting DataLoader 0:  48%|████▊     | 19/40 [00:08<00:09,  2.30it/s]Predicting DataLoader 0:  50%|█████     | 20/40 [00:08<00:08,  2.40it/s]Predicting DataLoader 0:  52%|█████▎    | 21/40 [00:08<00:07,  2.49it/s]Predicting DataLoader 0:  55%|█████▌    | 22/40 [00:08<00:06,  2.59it/s]Predicting DataLoader 0:  57%|█████▊    | 23/40 [00:08<00:06,  2.68it/s]Predicting DataLoader 0:  60%|██████    | 24/40 [00:08<00:05,  2.78it/s]Predicting DataLoader 0:  62%|██████▎   | 25/40 [00:08<00:05,  2.86it/s]Predicting DataLoader 0:  65%|██████▌   | 26/40 [00:08<00:04,  2.95it/s]Predicting DataLoader 0:  68%|██████▊   | 27/40 [00:08<00:04,  3.04it/s]Predicting DataLoader 0:  70%|███████   | 28/40 [00:08<00:03,  3.12it/s]Predicting DataLoader 0:  72%|███████▎  | 29/40 [00:09<00:03,  3.20it/s]Predicting DataLoader 0:  75%|███████▌  | 30/40 [00:09<00:03,  3.28it/s]Predicting DataLoader 0:  78%|███████▊  | 31/40 [00:09<00:02,  3.36it/s]Predicting DataLoader 0:  80%|████████  | 32/40 [00:09<00:02,  3.43it/s]Predicting DataLoader 0:  82%|████████▎ | 33/40 [00:09<00:01,  3.52it/s]Predicting DataLoader 0:  85%|████████▌ | 34/40 [00:09<00:01,  3.59it/s]Predicting DataLoader 0:  88%|████████▊ | 35/40 [00:09<00:01,  3.64it/s]Predicting DataLoader 0:  90%|█████████ | 36/40 [00:09<00:01,  3.69it/s]Predicting DataLoader 0:  92%|█████████▎| 37/40 [00:09<00:00,  3.74it/s]Predicting DataLoader 0:  95%|█████████▌| 38/40 [00:10<00:00,  3.78it/s]Predicting DataLoader 0:  98%|█████████▊| 39/40 [00:10<00:00,  3.82it/s]Predicting DataLoader 0: 100%|██████████| 40/40 [00:10<00:00,  3.88it/s]Predicting DataLoader 0: 100%|██████████| 40/40 [00:10<00:00,  3.88it/s]
-nllb_b_sub427_1792 seed 7: COMET-da 0.5952 (cov 100.0%) | QE -0.9990 (cov 100.0%) | missing {'1688': 0, 'tiki': 0}
-[2026-12-01T05:02:16Z] SCORE nllb_a_1792 seed 42 (attempt 1)
-HTTP Request: GET https://huggingface.co/api/models/Unbabel/wmt22-comet-da/revision/main "HTTP/1.1 200 OK"
-Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 2698.34it/s]
-Lightning automatically upgraded your loaded checkpoint from v1.8.3.post1 to v2.6.6. To apply the upgrade to your files permanently, run `python -m pytorch_lightning.utilities.upgrade_checkpoint ../../hf_cache/hub/models--Unbabel--wmt22-comet-da/snapshots/2760a223ac957f30acfb18c8aa649b01cf1d75f2/checkpoints/model.ckpt`
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-Encoder model frozen.
-/usr/local/lib/python3.12/dist-packages/pytorch_lightning/core/saving.py:216: Found keys that are not in the model state dict but in the checkpoint: ['encoder.model.embeddings.position_ids']
-HTTP Request: GET https://huggingface.co/api/models/Unbabel/wmt20-comet-qe-da/revision/main "HTTP/1.1 200 OK"
-Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files:  20%|██        | 1/5 [00:00<00:00,  9.82it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 48.86it/s]
-Lightning automatically upgraded your loaded checkpoint from v1.3.5 to v2.6.6. To apply the upgrade to your files permanently, run `python -m pytorch_lightning.utilities.upgrade_checkpoint ../../hf_cache/hub/models--Unbabel--wmt20-comet-qe-da/snapshots/2e7ffc84fb67d99cf92506611766463bb9230cfb/checkpoints/model.ckpt`
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-Encoder model frozen.
-/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
-GPU available: True (cuda), used: True
-TPU available: False, using: 0 TPU cores
-💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
-💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.
-You are using a CUDA device ('AMD Radeon Graphics') that has Tensor Cores. To properly utilize them, you should set `torch.set_float32_matmul_precision('medium' | 'high')` which will trade-off precision for performance. For more details, read https://pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html#torch.set_float32_matmul_precision
-LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
-/usr/local/lib/python3.12/dist-packages/pytorch_lightning/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
-Predicting: 0it [00:00, ?it/s]Predicting: 0it [00:00, ?it/s]Predicting DataLoader 0:   0%|          | 0/15 [00:00<?, ?it/s]Predicting DataLoader 0:   7%|▋         | 1/15 [00:08<02:03,  8.86s/it]Predicting DataLoader 0:  13%|█▎        | 2/15 [00:08<00:57,  4.45s/it]Predicting DataLoader 0:  20%|██        | 3/15 [00:08<00:35,  2.98s/it]Predicting DataLoader 0:  27%|██▋       | 4/15 [00:08<00:24,  2.24s/it]Predicting DataLoader 0:  33%|███▎      | 5/15 [00:08<00:17,  1.80s/it]Predicting DataLoader 0:  40%|████      | 6/15 [00:09<00:13,  1.50s/it]Predicting DataLoader 0:  47%|████▋     | 7/15 [00:09<00:10,  1.29s/it]Predicting DataLoader 0:  53%|█████▎    | 8/15 [00:09<00:07,  1.14s/it]Predicting DataLoader 0:  60%|██████    | 9/15 [00:09<00:06,  1.01s/it]Predicting DataLoader 0:  67%|██████▋   | 10/15 [00:09<00:04,  1.09it/s]Predicting DataLoader 0:  73%|███████▎  | 11/15 [00:09<00:03,  1.20it/s]Predicting DataLoader 0:  80%|████████  | 12/15 [00:09<00:02,  1.29it/s]Predicting DataLoader 0:  87%|████████▋ | 13/15 [00:09<00:01,  1.38it/s]Predicting DataLoader 0:  93%|█████████▎| 14/15 [00:09<00:00,  1.47it/s]Predicting DataLoader 0: 100%|██████████| 15/15 [00:09<00:00,  1.56it/s]Predicting DataLoader 0: 100%|██████████| 15/15 [00:09<00:00,  1.56it/s]
-GPU available: True (cuda), used: True
-TPU available: False, using: 0 TPU cores
-💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
-💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.
-LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
-/usr/local/lib/python3.12/dist-packages/pytorch_lightning/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
-Predicting: 0it [00:00, ?it/s]Predicting: 0it [00:00, ?it/s]Predicting DataLoader 0:   0%|          | 0/40 [00:00<?, ?it/s]Predicting DataLoader 0:   2%|▎         | 1/40 [00:07<04:43,  7.26s/it]Predicting DataLoader 0:   5%|▌         | 2/40 [00:07<02:18,  3.65s/it]Predicting DataLoader 0:   8%|▊         | 3/40 [00:07<01:30,  2.44s/it]Predicting DataLoader 0:  10%|█         | 4/40 [00:07<01:06,  1.84s/it]Predicting DataLoader 0:  12%|█▎        | 5/40 [00:07<00:51,  1.48s/it]Predicting DataLoader 0:  15%|█▌        | 6/40 [00:07<00:42,  1.24s/it]Predicting DataLoader 0:  18%|█▊        | 7/40 [00:07<00:35,  1.07s/it]Predicting DataLoader 0:  20%|██        | 8/40 [00:07<00:29,  1.07it/s]Predicting DataLoader 0:  22%|██▎       | 9/40 [00:07<00:26,  1.19it/s]Predicting DataLoader 0:  25%|██▌       | 10/40 [00:07<00:22,  1.32it/s]Predicting DataLoader 0:  28%|██▊       | 11/40 [00:07<00:20,  1.45it/s]Predicting DataLoader 0:  30%|███       | 12/40 [00:07<00:17,  1.57it/s]Predicting DataLoader 0:  32%|███▎      | 13/40 [00:07<00:16,  1.69it/s]Predicting DataLoader 0:  35%|███▌      | 14/40 [00:07<00:14,  1.80it/s]Predicting DataLoader 0:  38%|███▊      | 15/40 [00:07<00:13,  1.91it/s]Predicting DataLoader 0:  40%|████      | 16/40 [00:07<00:11,  2.02it/s]Predicting DataLoader 0:  42%|████▎     | 17/40 [00:08<00:10,  2.12it/s]Predicting DataLoader 0:  45%|████▌     | 18/40 [00:08<00:09,  2.23it/s]Predicting DataLoader 0:  48%|████▊     | 19/40 [00:08<00:09,  2.33it/s]Predicting DataLoader 0:  50%|█████     | 20/40 [00:08<00:08,  2.42it/s]Predicting DataLoader 0:  52%|█████▎    | 21/40 [00:08<00:07,  2.52it/s]Predicting DataLoader 0:  55%|█████▌    | 22/40 [00:08<00:06,  2.61it/s]Predicting DataLoader 0:  57%|█████▊    | 23/40 [00:08<00:06,  2.71it/s]Predicting DataLoader 0:  60%|██████    | 24/40 [00:08<00:05,  2.80it/s]Predicting DataLoader 0:  62%|██████▎   | 25/40 [00:08<00:05,  2.89it/s]Predicting DataLoader 0:  65%|██████▌   | 26/40 [00:08<00:04,  2.97it/s]Predicting DataLoader 0:  68%|██████▊   | 27/40 [00:08<00:04,  3.06it/s]Predicting DataLoader 0:  70%|███████   | 28/40 [00:08<00:03,  3.14it/s]Predicting DataLoader 0:  72%|███████▎  | 29/40 [00:08<00:03,  3.22it/s]Predicting DataLoader 0:  75%|███████▌  | 30/40 [00:09<00:03,  3.30it/s]Predicting DataLoader 0:  78%|███████▊  | 31/40 [00:09<00:02,  3.38it/s]Predicting DataLoader 0:  80%|████████  | 32/40 [00:09<00:02,  3.46it/s]Predicting DataLoader 0:  82%|████████▎ | 33/40 [00:09<00:01,  3.54it/s]Predicting DataLoader 0:  85%|████████▌ | 34/40 [00:09<00:01,  3.60it/s]Predicting DataLoader 0:  88%|████████▊ | 35/40 [00:09<00:01,  3.66it/s]Predicting DataLoader 0:  90%|█████████ | 36/40 [00:09<00:01,  3.71it/s]Predicting DataLoader 0:  92%|█████████▎| 37/40 [00:09<00:00,  3.75it/s]Predicting DataLoader 0:  95%|█████████▌| 38/40 [00:10<00:00,  3.80it/s]Predicting DataLoader 0:  98%|█████████▊| 39/40 [00:10<00:00,  3.84it/s]Predicting DataLoader 0: 100%|██████████| 40/40 [00:10<00:00,  3.91it/s]Predicting DataLoader 0: 100%|██████████| 40/40 [00:10<00:00,  3.90it/s]
-nllb_a_1792 seed 42: COMET-da 0.6126 (cov 100.0%) | QE -1.0081 (cov 100.0%) | missing {'1688': 0, 'tiki': 0}
-[2026-12-01T05:02:58Z] SCORE nllb_b_sub427_1792 seed 42 (attempt 1)
-HTTP Request: GET https://huggingface.co/api/models/Unbabel/wmt22-comet-da/revision/main "HTTP/1.1 200 OK"
-Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 2496.91it/s]
-Lightning automatically upgraded your loaded checkpoint from v1.8.3.post1 to v2.6.6. To apply the upgrade to your files permanently, run `python -m pytorch_lightning.utilities.upgrade_checkpoint ../../hf_cache/hub/models--Unbabel--wmt22-comet-da/snapshots/2760a223ac957f30acfb18c8aa649b01cf1d75f2/checkpoints/model.ckpt`
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-Encoder model frozen.
-/usr/local/lib/python3.12/dist-packages/pytorch_lightning/core/saving.py:216: Found keys that are not in the model state dict but in the checkpoint: ['encoder.model.embeddings.position_ids']
-HTTP Request: GET https://huggingface.co/api/models/Unbabel/wmt20-comet-qe-da/revision/main "HTTP/1.1 200 OK"
-Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 49.94it/s]
-Lightning automatically upgraded your loaded checkpoint from v1.3.5 to v2.6.6. To apply the upgrade to your files permanently, run `python -m pytorch_lightning.utilities.upgrade_checkpoint ../../hf_cache/hub/models--Unbabel--wmt20-comet-qe-da/snapshots/2e7ffc84fb67d99cf92506611766463bb9230cfb/checkpoints/model.ckpt`
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-Encoder model frozen.
-/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
-GPU available: True (cuda), used: True
-TPU available: False, using: 0 TPU cores
-💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
-💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.
-You are using a CUDA device ('AMD Radeon Graphics') that has Tensor Cores. To properly utilize them, you should set `torch.set_float32_matmul_precision('medium' | 'high')` which will trade-off precision for performance. For more details, read https://pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html#torch.set_float32_matmul_precision
-LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
-/usr/local/lib/python3.12/dist-packages/pytorch_lightning/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
-Predicting: 0it [00:00, ?it/s]Predicting: 0it [00:00, ?it/s]Predicting DataLoader 0:   0%|          | 0/15 [00:00<?, ?it/s]Predicting DataLoader 0:   7%|▋         | 1/15 [00:08<02:02,  8.72s/it]Predicting DataLoader 0:  13%|█▎        | 2/15 [00:08<00:56,  4.38s/it]Predicting DataLoader 0:  20%|██        | 3/15 [00:08<00:35,  2.93s/it]Predicting DataLoader 0:  27%|██▋       | 4/15 [00:08<00:24,  2.21s/it]Predicting DataLoader 0:  33%|███▎      | 5/15 [00:08<00:17,  1.77s/it]Predicting DataLoader 0:  40%|████      | 6/15 [00:08<00:13,  1.48s/it]Predicting DataLoader 0:  47%|████▋     | 7/15 [00:08<00:10,  1.27s/it]Predicting DataLoader 0:  53%|█████▎    | 8/15 [00:08<00:07,  1.12s/it]Predicting DataLoader 0:  60%|██████    | 9/15 [00:08<00:05,  1.00it/s]Predicting DataLoader 0:  67%|██████▋   | 10/15 [00:09<00:04,  1.11it/s]Predicting DataLoader 0:  73%|███████▎  | 11/15 [00:09<00:03,  1.22it/s]Predicting DataLoader 0:  80%|████████  | 12/15 [00:09<00:02,  1.32it/s]Predicting DataLoader 0:  87%|████████▋ | 13/15 [00:09<00:01,  1.41it/s]Predicting DataLoader 0:  93%|█████████▎| 14/15 [00:09<00:00,  1.49it/s]Predicting DataLoader 0: 100%|██████████| 15/15 [00:09<00:00,  1.58it/s]Predicting DataLoader 0: 100%|██████████| 15/15 [00:09<00:00,  1.58it/s]
-GPU available: True (cuda), used: True
-TPU available: False, using: 0 TPU cores
-💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
-💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.
-LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
-/usr/local/lib/python3.12/dist-packages/pytorch_lightning/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
-Predicting: 0it [00:00, ?it/s]Predicting: 0it [00:00, ?it/s]Predicting DataLoader 0:   0%|          | 0/40 [00:00<?, ?it/s]Predicting DataLoader 0:   2%|▎         | 1/40 [00:07<04:46,  7.36s/it]Predicting DataLoader 0:   5%|▌         | 2/40 [00:07<02:20,  3.69s/it]Predicting DataLoader 0:   8%|▊         | 3/40 [00:07<01:31,  2.47s/it]Predicting DataLoader 0:  10%|█         | 4/40 [00:07<01:07,  1.86s/it]Predicting DataLoader 0:  12%|█▎        | 5/40 [00:07<00:52,  1.50s/it]Predicting DataLoader 0:  15%|█▌        | 6/40 [00:07<00:42,  1.25s/it]Predicting DataLoader 0:  18%|█▊        | 7/40 [00:07<00:35,  1.08s/it]Predicting DataLoader 0:  20%|██        | 8/40 [00:07<00:30,  1.06it/s]Predicting DataLoader 0:  22%|██▎       | 9/40 [00:07<00:26,  1.18it/s]Predicting DataLoader 0:  25%|██▌       | 10/40 [00:07<00:23,  1.30it/s]Predicting DataLoader 0:  28%|██▊       | 11/40 [00:07<00:20,  1.42it/s]Predicting DataLoader 0:  30%|███       | 12/40 [00:07<00:18,  1.55it/s]Predicting DataLoader 0:  32%|███▎      | 13/40 [00:07<00:16,  1.66it/s]Predicting DataLoader 0:  35%|███▌      | 14/40 [00:07<00:14,  1.77it/s]Predicting DataLoader 0:  38%|███▊      | 15/40 [00:07<00:13,  1.88it/s]Predicting DataLoader 0:  40%|████      | 16/40 [00:08<00:12,  1.98it/s]Predicting DataLoader 0:  42%|████▎     | 17/40 [00:08<00:11,  2.09it/s]Predicting DataLoader 0:  45%|████▌     | 18/40 [00:08<00:10,  2.19it/s]Predicting DataLoader 0:  48%|████▊     | 19/40 [00:08<00:09,  2.29it/s]Predicting DataLoader 0:  50%|█████     | 20/40 [00:08<00:08,  2.38it/s]Predicting DataLoader 0:  52%|█████▎    | 21/40 [00:08<00:07,  2.48it/s]Predicting DataLoader 0:  55%|█████▌    | 22/40 [00:08<00:07,  2.57it/s]Predicting DataLoader 0:  57%|█████▊    | 23/40 [00:08<00:06,  2.66it/s]Predicting DataLoader 0:  60%|██████    | 24/40 [00:08<00:05,  2.76it/s]Predicting DataLoader 0:  62%|██████▎   | 25/40 [00:08<00:05,  2.84it/s]Predicting DataLoader 0:  65%|██████▌   | 26/40 [00:08<00:04,  2.93it/s]Predicting DataLoader 0:  68%|██████▊   | 27/40 [00:08<00:04,  3.01it/s]Predicting DataLoader 0:  70%|███████   | 28/40 [00:09<00:03,  3.10it/s]Predicting DataLoader 0:  72%|███████▎  | 29/40 [00:09<00:03,  3.18it/s]Predicting DataLoader 0:  75%|███████▌  | 30/40 [00:09<00:03,  3.26it/s]Predicting DataLoader 0:  78%|███████▊  | 31/40 [00:09<00:02,  3.33it/s]Predicting DataLoader 0:  80%|████████  | 32/40 [00:09<00:02,  3.41it/s]Predicting DataLoader 0:  82%|████████▎ | 33/40 [00:09<00:02,  3.49it/s]Predicting DataLoader 0:  85%|████████▌ | 34/40 [00:09<00:01,  3.56it/s]Predicting DataLoader 0:  88%|████████▊ | 35/40 [00:09<00:01,  3.61it/s]Predicting DataLoader 0:  90%|█████████ | 36/40 [00:09<00:01,  3.66it/s]Predicting DataLoader 0:  92%|█████████▎| 37/40 [00:09<00:00,  3.70it/s]Predicting DataLoader 0:  95%|█████████▌| 38/40 [00:10<00:00,  3.75it/s]Predicting DataLoader 0:  98%|█████████▊| 39/40 [00:10<00:00,  3.79it/s]Predicting DataLoader 0: 100%|██████████| 40/40 [00:10<00:00,  3.86it/s]Predicting DataLoader 0: 100%|██████████| 40/40 [00:10<00:00,  3.85it/s]
-nllb_b_sub427_1792 seed 42: COMET-da 0.5995 (cov 100.0%) | QE -1.0028 (cov 100.0%) | missing {'1688': 0, 'tiki': 0}
-[2026-12-01T05:03:41Z] SCORE nllb_a_1792 seed 123 (attempt 1)
-HTTP Request: GET https://huggingface.co/api/models/Unbabel/wmt22-comet-da/revision/main "HTTP/1.1 200 OK"
-Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 2550.66it/s]
-Lightning automatically upgraded your loaded checkpoint from v1.8.3.post1 to v2.6.6. To apply the upgrade to your files permanently, run `python -m pytorch_lightning.utilities.upgrade_checkpoint ../../hf_cache/hub/models--Unbabel--wmt22-comet-da/snapshots/2760a223ac957f30acfb18c8aa649b01cf1d75f2/checkpoints/model.ckpt`
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-Encoder model frozen.
-/usr/local/lib/python3.12/dist-packages/pytorch_lightning/core/saving.py:216: Found keys that are not in the model state dict but in the checkpoint: ['encoder.model.embeddings.position_ids']
-HTTP Request: GET https://huggingface.co/api/models/Unbabel/wmt20-comet-qe-da/revision/main "HTTP/1.1 200 OK"
-Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files:  20%|██        | 1/5 [00:00<00:00,  8.78it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 43.72it/s]
-Lightning automatically upgraded your loaded checkpoint from v1.3.5 to v2.6.6. To apply the upgrade to your files permanently, run `python -m pytorch_lightning.utilities.upgrade_checkpoint ../../hf_cache/hub/models--Unbabel--wmt20-comet-qe-da/snapshots/2e7ffc84fb67d99cf92506611766463bb9230cfb/checkpoints/model.ckpt`
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-Encoder model frozen.
-/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
-GPU available: True (cuda), used: True
-TPU available: False, using: 0 TPU cores
-💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
-💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.
-You are using a CUDA device ('AMD Radeon Graphics') that has Tensor Cores. To properly utilize them, you should set `torch.set_float32_matmul_precision('medium' | 'high')` which will trade-off precision for performance. For more details, read https://pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html#torch.set_float32_matmul_precision
-LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
-/usr/local/lib/python3.12/dist-packages/pytorch_lightning/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
-Predicting: 0it [00:00, ?it/s]Predicting: 0it [00:00, ?it/s]Predicting DataLoader 0:   0%|          | 0/15 [00:00<?, ?it/s]Predicting DataLoader 0:   7%|▋         | 1/15 [00:08<02:04,  8.87s/it]Predicting DataLoader 0:  13%|█▎        | 2/15 [00:08<00:57,  4.45s/it]Predicting DataLoader 0:  20%|██        | 3/15 [00:08<00:35,  2.98s/it]Predicting DataLoader 0:  27%|██▋       | 4/15 [00:08<00:24,  2.24s/it]Predicting DataLoader 0:  33%|███▎      | 5/15 [00:08<00:17,  1.80s/it]Predicting DataLoader 0:  40%|████      | 6/15 [00:09<00:13,  1.50s/it]Predicting DataLoader 0:  47%|████▋     | 7/15 [00:09<00:10,  1.29s/it]Predicting DataLoader 0:  53%|█████▎    | 8/15 [00:09<00:07,  1.14s/it]Predicting DataLoader 0:  60%|██████    | 9/15 [00:09<00:06,  1.01s/it]Predicting DataLoader 0:  67%|██████▋   | 10/15 [00:09<00:04,  1.09it/s]Predicting DataLoader 0:  73%|███████▎  | 11/15 [00:09<00:03,  1.20it/s]Predicting DataLoader 0:  80%|████████  | 12/15 [00:09<00:02,  1.29it/s]Predicting DataLoader 0:  87%|████████▋ | 13/15 [00:09<00:01,  1.39it/s]Predicting DataLoader 0:  93%|█████████▎| 14/15 [00:09<00:00,  1.47it/s]Predicting DataLoader 0: 100%|██████████| 15/15 [00:09<00:00,  1.56it/s]Predicting DataLoader 0: 100%|██████████| 15/15 [00:09<00:00,  1.56it/s]
-GPU available: True (cuda), used: True
-TPU available: False, using: 0 TPU cores
-💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
-💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.
-LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
-/usr/local/lib/python3.12/dist-packages/pytorch_lightning/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
-Predicting: 0it [00:00, ?it/s]Predicting: 0it [00:00, ?it/s]Predicting DataLoader 0:   0%|          | 0/40 [00:00<?, ?it/s]Predicting DataLoader 0:   2%|▎         | 1/40 [00:07<04:46,  7.35s/it]Predicting DataLoader 0:   5%|▌         | 2/40 [00:07<02:20,  3.69s/it]Predicting DataLoader 0:   8%|▊         | 3/40 [00:07<01:31,  2.47s/it]Predicting DataLoader 0:  10%|█         | 4/40 [00:07<01:07,  1.86s/it]Predicting DataLoader 0:  12%|█▎        | 5/40 [00:07<00:52,  1.50s/it]Predicting DataLoader 0:  15%|█▌        | 6/40 [00:07<00:42,  1.26s/it]Predicting DataLoader 0:  18%|█▊        | 7/40 [00:07<00:35,  1.08s/it]Predicting DataLoader 0:  20%|██        | 8/40 [00:07<00:30,  1.05it/s]Predicting DataLoader 0:  22%|██▎       | 9/40 [00:07<00:26,  1.17it/s]Predicting DataLoader 0:  25%|██▌       | 10/40 [00:07<00:23,  1.30it/s]Predicting DataLoader 0:  28%|██▊       | 11/40 [00:07<00:20,  1.42it/s]Predicting DataLoader 0:  30%|███       | 12/40 [00:07<00:18,  1.54it/s]Predicting DataLoader 0:  32%|███▎      | 13/40 [00:07<00:16,  1.66it/s]Predicting DataLoader 0:  35%|███▌      | 14/40 [00:07<00:14,  1.77it/s]Predicting DataLoader 0:  38%|███▊      | 15/40 [00:07<00:13,  1.88it/s]Predicting DataLoader 0:  40%|████      | 16/40 [00:08<00:12,  1.99it/s]Predicting DataLoader 0:  42%|████▎     | 17/40 [00:08<00:11,  2.09it/s]Predicting DataLoader 0:  45%|████▌     | 18/40 [00:08<00:10,  2.19it/s]Predicting DataLoader 0:  48%|████▊     | 19/40 [00:08<00:09,  2.29it/s]Predicting DataLoader 0:  50%|█████     | 20/40 [00:08<00:08,  2.39it/s]Predicting DataLoader 0:  52%|█████▎    | 21/40 [00:08<00:07,  2.48it/s]Predicting DataLoader 0:  55%|█████▌    | 22/40 [00:08<00:06,  2.58it/s]Predicting DataLoader 0:  57%|█████▊    | 23/40 [00:08<00:06,  2.67it/s]Predicting DataLoader 0:  60%|██████    | 24/40 [00:08<00:05,  2.76it/s]Predicting DataLoader 0:  62%|██████▎   | 25/40 [00:08<00:05,  2.84it/s]Predicting DataLoader 0:  65%|██████▌   | 26/40 [00:08<00:04,  2.93it/s]Predicting DataLoader 0:  68%|██████▊   | 27/40 [00:08<00:04,  3.02it/s]Predicting DataLoader 0:  70%|███████   | 28/40 [00:09<00:03,  3.10it/s]Predicting DataLoader 0:  72%|███████▎  | 29/40 [00:09<00:03,  3.18it/s]Predicting DataLoader 0:  75%|███████▌  | 30/40 [00:09<00:03,  3.26it/s]Predicting DataLoader 0:  78%|███████▊  | 31/40 [00:09<00:02,  3.34it/s]Predicting DataLoader 0:  80%|████████  | 32/40 [00:09<00:02,  3.41it/s]Predicting DataLoader 0:  82%|████████▎ | 33/40 [00:09<00:02,  3.50it/s]Predicting DataLoader 0:  85%|████████▌ | 34/40 [00:09<00:01,  3.56it/s]Predicting DataLoader 0:  88%|████████▊ | 35/40 [00:09<00:01,  3.62it/s]Predicting DataLoader 0:  90%|█████████ | 36/40 [00:09<00:01,  3.66it/s]Predicting DataLoader 0:  92%|█████████▎| 37/40 [00:09<00:00,  3.71it/s]Predicting DataLoader 0:  95%|█████████▌| 38/40 [00:10<00:00,  3.75it/s]Predicting DataLoader 0:  98%|█████████▊| 39/40 [00:10<00:00,  3.80it/s]Predicting DataLoader 0: 100%|██████████| 40/40 [00:10<00:00,  3.86it/s]Predicting DataLoader 0: 100%|██████████| 40/40 [00:10<00:00,  3.86it/s]
-nllb_a_1792 seed 123: COMET-da 0.6115 (cov 100.0%) | QE -0.9976 (cov 100.0%) | missing {'1688': 0, 'tiki': 0}
-[2026-12-01T05:04:24Z] SCORE nllb_b_sub427_1792 seed 123 (attempt 1)
-HTTP Request: GET https://huggingface.co/api/models/Unbabel/wmt22-comet-da/revision/main "HTTP/1.1 200 OK"
-Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 2710.20it/s]
-Lightning automatically upgraded your loaded checkpoint from v1.8.3.post1 to v2.6.6. To apply the upgrade to your files permanently, run `python -m pytorch_lightning.utilities.upgrade_checkpoint ../../hf_cache/hub/models--Unbabel--wmt22-comet-da/snapshots/2760a223ac957f30acfb18c8aa649b01cf1d75f2/checkpoints/model.ckpt`
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-Encoder model frozen.
-/usr/local/lib/python3.12/dist-packages/pytorch_lightning/core/saving.py:216: Found keys that are not in the model state dict but in the checkpoint: ['encoder.model.embeddings.position_ids']
-HTTP Request: GET https://huggingface.co/api/models/Unbabel/wmt20-comet-qe-da/revision/main "HTTP/1.1 200 OK"
-Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files:  20%|██        | 1/5 [00:00<00:00,  9.66it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 48.04it/s]
-Lightning automatically upgraded your loaded checkpoint from v1.3.5 to v2.6.6. To apply the upgrade to your files permanently, run `python -m pytorch_lightning.utilities.upgrade_checkpoint ../../hf_cache/hub/models--Unbabel--wmt20-comet-qe-da/snapshots/2e7ffc84fb67d99cf92506611766463bb9230cfb/checkpoints/model.ckpt`
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-Encoder model frozen.
-/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
-GPU available: True (cuda), used: True
-TPU available: False, using: 0 TPU cores
-💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
-💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.
-You are using a CUDA device ('AMD Radeon Graphics') that has Tensor Cores. To properly utilize them, you should set `torch.set_float32_matmul_precision('medium' | 'high')` which will trade-off precision for performance. For more details, read https://pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html#torch.set_float32_matmul_precision
-LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
-/usr/local/lib/python3.12/dist-packages/pytorch_lightning/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
-Predicting: 0it [00:00, ?it/s]Predicting: 0it [00:00, ?it/s]Predicting DataLoader 0:   0%|          | 0/15 [00:00<?, ?it/s]Predicting DataLoader 0:   7%|▋         | 1/15 [00:08<02:04,  8.88s/it]Predicting DataLoader 0:  13%|█▎        | 2/15 [00:08<00:57,  4.46s/it]Predicting DataLoader 0:  20%|██        | 3/15 [00:08<00:35,  2.98s/it]Predicting DataLoader 0:  27%|██▋       | 4/15 [00:08<00:24,  2.25s/it]Predicting DataLoader 0:  33%|███▎      | 5/15 [00:09<00:18,  1.80s/it]Predicting DataLoader 0:  40%|████      | 6/15 [00:09<00:13,  1.51s/it]Predicting DataLoader 0:  47%|████▋     | 7/15 [00:09<00:10,  1.30s/it]Predicting DataLoader 0:  53%|█████▎    | 8/15 [00:09<00:07,  1.14s/it]Predicting DataLoader 0:  60%|██████    | 9/15 [00:09<00:06,  1.02s/it]Predicting DataLoader 0:  67%|██████▋   | 10/15 [00:09<00:04,  1.09it/s]Predicting DataLoader 0:  73%|███████▎  | 11/15 [00:09<00:03,  1.20it/s]Predicting DataLoader 0:  80%|████████  | 12/15 [00:09<00:02,  1.29it/s]Predicting DataLoader 0:  87%|████████▋ | 13/15 [00:09<00:01,  1.38it/s]Predicting DataLoader 0:  93%|█████████▎| 14/15 [00:09<00:00,  1.47it/s]Predicting DataLoader 0: 100%|██████████| 15/15 [00:09<00:00,  1.56it/s]Predicting DataLoader 0: 100%|██████████| 15/15 [00:09<00:00,  1.56it/s]
-GPU available: True (cuda), used: True
-TPU available: False, using: 0 TPU cores
-💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
-💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.
-LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
-/usr/local/lib/python3.12/dist-packages/pytorch_lightning/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
-Predicting: 0it [00:00, ?it/s]Predicting: 0it [00:00, ?it/s]Predicting DataLoader 0:   0%|          | 0/40 [00:00<?, ?it/s]Predicting DataLoader 0:   2%|▎         | 1/40 [00:07<04:43,  7.26s/it]Predicting DataLoader 0:   5%|▌         | 2/40 [00:07<02:18,  3.65s/it]Predicting DataLoader 0:   8%|▊         | 3/40 [00:07<01:30,  2.44s/it]Predicting DataLoader 0:  10%|█         | 4/40 [00:07<01:06,  1.84s/it]Predicting DataLoader 0:  12%|█▎        | 5/40 [00:07<00:51,  1.48s/it]Predicting DataLoader 0:  15%|█▌        | 6/40 [00:07<00:42,  1.24s/it]Predicting DataLoader 0:  18%|█▊        | 7/40 [00:07<00:35,  1.07s/it]Predicting DataLoader 0:  20%|██        | 8/40 [00:07<00:29,  1.07it/s]Predicting DataLoader 0:  22%|██▎       | 9/40 [00:07<00:26,  1.19it/s]Predicting DataLoader 0:  25%|██▌       | 10/40 [00:07<00:22,  1.31it/s]Predicting DataLoader 0:  28%|██▊       | 11/40 [00:07<00:20,  1.44it/s]Predicting DataLoader 0:  30%|███       | 12/40 [00:07<00:17,  1.57it/s]Predicting DataLoader 0:  32%|███▎      | 13/40 [00:07<00:16,  1.68it/s]Predicting DataLoader 0:  35%|███▌      | 14/40 [00:07<00:14,  1.79it/s]Predicting DataLoader 0:  38%|███▊      | 15/40 [00:07<00:13,  1.90it/s]Predicting DataLoader 0:  40%|████      | 16/40 [00:07<00:11,  2.01it/s]Predicting DataLoader 0:  42%|████▎     | 17/40 [00:08<00:10,  2.11it/s]Predicting DataLoader 0:  45%|████▌     | 18/40 [00:08<00:09,  2.21it/s]Predicting DataLoader 0:  48%|████▊     | 19/40 [00:08<00:09,  2.31it/s]Predicting DataLoader 0:  50%|█████     | 20/40 [00:08<00:08,  2.41it/s]Predicting DataLoader 0:  52%|█████▎    | 21/40 [00:08<00:07,  2.50it/s]Predicting DataLoader 0:  55%|█████▌    | 22/40 [00:08<00:06,  2.60it/s]Predicting DataLoader 0:  57%|█████▊    | 23/40 [00:08<00:06,  2.69it/s]Predicting DataLoader 0:  60%|██████    | 24/40 [00:08<00:05,  2.79it/s]Predicting DataLoader 0:  62%|██████▎   | 25/40 [00:08<00:05,  2.88it/s]Predicting DataLoader 0:  65%|██████▌   | 26/40 [00:08<00:04,  2.96it/s]Predicting DataLoader 0:  68%|██████▊   | 27/40 [00:08<00:04,  3.05it/s]Predicting DataLoader 0:  70%|███████   | 28/40 [00:08<00:03,  3.13it/s]Predicting DataLoader 0:  72%|███████▎  | 29/40 [00:09<00:03,  3.21it/s]Predicting DataLoader 0:  75%|███████▌  | 30/40 [00:09<00:03,  3.29it/s]Predicting DataLoader 0:  78%|███████▊  | 31/40 [00:09<00:02,  3.37it/s]Predicting DataLoader 0:  80%|████████  | 32/40 [00:09<00:02,  3.45it/s]Predicting DataLoader 0:  82%|████████▎ | 33/40 [00:09<00:01,  3.53it/s]Predicting DataLoader 0:  85%|████████▌ | 34/40 [00:09<00:01,  3.59it/s]Predicting DataLoader 0:  88%|████████▊ | 35/40 [00:09<00:01,  3.65it/s]Predicting DataLoader 0:  90%|█████████ | 36/40 [00:09<00:01,  3.70it/s]Predicting DataLoader 0:  92%|█████████▎| 37/40 [00:09<00:00,  3.74it/s]Predicting DataLoader 0:  95%|█████████▌| 38/40 [00:10<00:00,  3.79it/s]Predicting DataLoader 0:  98%|█████████▊| 39/40 [00:10<00:00,  3.83it/s]Predicting DataLoader 0: 100%|██████████| 40/40 [00:10<00:00,  3.89it/s]Predicting DataLoader 0: 100%|██████████| 40/40 [00:10<00:00,  3.89it/s]
-nllb_b_sub427_1792 seed 123: COMET-da 0.6022 (cov 100.0%) | QE -1.0077 (cov 100.0%) | missing {'1688': 0, 'tiki': 0}
-[2026-12-01T05:05:07Z] SCORE nllb_a_1792 seed 2024 (attempt 1)
-HTTP Request: GET https://huggingface.co/api/models/Unbabel/wmt22-comet-da/revision/main "HTTP/1.1 200 OK"
-Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 2497.50it/s]
-Lightning automatically upgraded your loaded checkpoint from v1.8.3.post1 to v2.6.6. To apply the upgrade to your files permanently, run `python -m pytorch_lightning.utilities.upgrade_checkpoint ../../hf_cache/hub/models--Unbabel--wmt22-comet-da/snapshots/2760a223ac957f30acfb18c8aa649b01cf1d75f2/checkpoints/model.ckpt`
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-Encoder model frozen.
-/usr/local/lib/python3.12/dist-packages/pytorch_lightning/core/saving.py:216: Found keys that are not in the model state dict but in the checkpoint: ['encoder.model.embeddings.position_ids']
-HTTP Request: GET https://huggingface.co/api/models/Unbabel/wmt20-comet-qe-da/revision/main "HTTP/1.1 200 OK"
-Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files:  20%|██        | 1/5 [00:00<00:00,  9.78it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 48.80it/s]
-Lightning automatically upgraded your loaded checkpoint from v1.3.5 to v2.6.6. To apply the upgrade to your files permanently, run `python -m pytorch_lightning.utilities.upgrade_checkpoint ../../hf_cache/hub/models--Unbabel--wmt20-comet-qe-da/snapshots/2e7ffc84fb67d99cf92506611766463bb9230cfb/checkpoints/model.ckpt`
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-Encoder model frozen.
-/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
-GPU available: True (cuda), used: True
-TPU available: False, using: 0 TPU cores
-💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
-💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.
-You are using a CUDA device ('AMD Radeon Graphics') that has Tensor Cores. To properly utilize them, you should set `torch.set_float32_matmul_precision('medium' | 'high')` which will trade-off precision for performance. For more details, read https://pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html#torch.set_float32_matmul_precision
-LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
-/usr/local/lib/python3.12/dist-packages/pytorch_lightning/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
-Predicting: 0it [00:00, ?it/s]Predicting: 0it [00:00, ?it/s]Predicting DataLoader 0:   0%|          | 0/15 [00:00<?, ?it/s]Predicting DataLoader 0:   7%|▋         | 1/15 [00:08<02:01,  8.70s/it]Predicting DataLoader 0:  13%|█▎        | 2/15 [00:08<00:56,  4.37s/it]Predicting DataLoader 0:  20%|██        | 3/15 [00:08<00:35,  2.92s/it]Predicting DataLoader 0:  27%|██▋       | 4/15 [00:08<00:24,  2.20s/it]Predicting DataLoader 0:  33%|███▎      | 5/15 [00:08<00:17,  1.77s/it]Predicting DataLoader 0:  40%|████      | 6/15 [00:08<00:13,  1.48s/it]Predicting DataLoader 0:  47%|████▋     | 7/15 [00:08<00:10,  1.27s/it]Predicting DataLoader 0:  53%|█████▎    | 8/15 [00:08<00:07,  1.12s/it]Predicting DataLoader 0:  60%|██████    | 9/15 [00:08<00:05,  1.00it/s]Predicting DataLoader 0:  67%|██████▋   | 10/15 [00:08<00:04,  1.11it/s]Predicting DataLoader 0:  73%|███████▎  | 11/15 [00:09<00:03,  1.22it/s]Predicting DataLoader 0:  80%|████████  | 12/15 [00:09<00:02,  1.32it/s]Predicting DataLoader 0:  87%|████████▋ | 13/15 [00:09<00:01,  1.41it/s]Predicting DataLoader 0:  93%|█████████▎| 14/15 [00:09<00:00,  1.49it/s]Predicting DataLoader 0: 100%|██████████| 15/15 [00:09<00:00,  1.59it/s]Predicting DataLoader 0: 100%|██████████| 15/15 [00:09<00:00,  1.59it/s]
-GPU available: True (cuda), used: True
-TPU available: False, using: 0 TPU cores
-💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
-💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.
-LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
-/usr/local/lib/python3.12/dist-packages/pytorch_lightning/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
-Predicting: 0it [00:00, ?it/s]Predicting: 0it [00:00, ?it/s]Predicting DataLoader 0:   0%|          | 0/40 [00:00<?, ?it/s]Predicting DataLoader 0:   2%|▎         | 1/40 [00:07<04:43,  7.27s/it]Predicting DataLoader 0:   5%|▌         | 2/40 [00:07<02:18,  3.65s/it]Predicting DataLoader 0:   8%|▊         | 3/40 [00:07<01:30,  2.44s/it]Predicting DataLoader 0:  10%|█         | 4/40 [00:07<01:06,  1.84s/it]Predicting DataLoader 0:  12%|█▎        | 5/40 [00:07<00:51,  1.48s/it]Predicting DataLoader 0:  15%|█▌        | 6/40 [00:07<00:42,  1.24s/it]Predicting DataLoader 0:  18%|█▊        | 7/40 [00:07<00:35,  1.07s/it]Predicting DataLoader 0:  20%|██        | 8/40 [00:07<00:30,  1.07it/s]Predicting DataLoader 0:  22%|██▎       | 9/40 [00:07<00:26,  1.19it/s]Predicting DataLoader 0:  25%|██▌       | 10/40 [00:07<00:22,  1.32it/s]Predicting DataLoader 0:  28%|██▊       | 11/40 [00:07<00:20,  1.44it/s]Predicting DataLoader 0:  30%|███       | 12/40 [00:07<00:17,  1.57it/s]Predicting DataLoader 0:  32%|███▎      | 13/40 [00:07<00:16,  1.68it/s]Predicting DataLoader 0:  35%|███▌      | 14/40 [00:07<00:14,  1.80it/s]Predicting DataLoader 0:  38%|███▊      | 15/40 [00:07<00:13,  1.91it/s]Predicting DataLoader 0:  40%|████      | 16/40 [00:07<00:11,  2.02it/s]Predicting DataLoader 0:  42%|████▎     | 17/40 [00:08<00:10,  2.12it/s]Predicting DataLoader 0:  45%|████▌     | 18/40 [00:08<00:09,  2.22it/s]Predicting DataLoader 0:  48%|████▊     | 19/40 [00:08<00:09,  2.32it/s]Predicting DataLoader 0:  50%|█████     | 20/40 [00:08<00:08,  2.43it/s]Predicting DataLoader 0:  52%|█████▎    | 21/40 [00:08<00:07,  2.52it/s]Predicting DataLoader 0:  55%|█████▌    | 22/40 [00:08<00:06,  2.61it/s]Predicting DataLoader 0:  57%|█████▊    | 23/40 [00:08<00:06,  2.70it/s]Predicting DataLoader 0:  60%|██████    | 24/40 [00:08<00:05,  2.79it/s]Predicting DataLoader 0:  62%|██████▎   | 25/40 [00:08<00:05,  2.88it/s]Predicting DataLoader 0:  65%|██████▌   | 26/40 [00:08<00:04,  2.97it/s]Predicting DataLoader 0:  68%|██████▊   | 27/40 [00:08<00:04,  3.05it/s]Predicting DataLoader 0:  70%|███████   | 28/40 [00:08<00:03,  3.14it/s]Predicting DataLoader 0:  72%|███████▎  | 29/40 [00:09<00:03,  3.22it/s]Predicting DataLoader 0:  75%|███████▌  | 30/40 [00:09<00:03,  3.30it/s]Predicting DataLoader 0:  78%|███████▊  | 31/40 [00:09<00:02,  3.38it/s]Predicting DataLoader 0:  80%|████████  | 32/40 [00:09<00:02,  3.46it/s]Predicting DataLoader 0:  82%|████████▎ | 33/40 [00:09<00:01,  3.54it/s]Predicting DataLoader 0:  85%|████████▌ | 34/40 [00:09<00:01,  3.60it/s]Predicting DataLoader 0:  88%|████████▊ | 35/40 [00:09<00:01,  3.66it/s]Predicting DataLoader 0:  90%|█████████ | 36/40 [00:09<00:01,  3.71it/s]Predicting DataLoader 0:  92%|█████████▎| 37/40 [00:09<00:00,  3.75it/s]Predicting DataLoader 0:  95%|█████████▌| 38/40 [00:10<00:00,  3.80it/s]Predicting DataLoader 0:  98%|█████████▊| 39/40 [00:10<00:00,  3.84it/s]Predicting DataLoader 0: 100%|██████████| 40/40 [00:10<00:00,  3.91it/s]Predicting DataLoader 0: 100%|██████████| 40/40 [00:10<00:00,  3.90it/s]
-nllb_a_1792 seed 2024: COMET-da 0.6115 (cov 100.0%) | QE -1.0034 (cov 100.0%) | missing {'1688': 0, 'tiki': 0}
-[2026-12-01T05:05:50Z] SCORE nllb_b_sub427_1792 seed 2024 (attempt 1)
-HTTP Request: GET https://huggingface.co/api/models/Unbabel/wmt22-comet-da/revision/main "HTTP/1.1 200 OK"
-Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 2315.50it/s]
-Lightning automatically upgraded your loaded checkpoint from v1.8.3.post1 to v2.6.6. To apply the upgrade to your files permanently, run `python -m pytorch_lightning.utilities.upgrade_checkpoint ../../hf_cache/hub/models--Unbabel--wmt22-comet-da/snapshots/2760a223ac957f30acfb18c8aa649b01cf1d75f2/checkpoints/model.ckpt`
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-Encoder model frozen.
-/usr/local/lib/python3.12/dist-packages/pytorch_lightning/core/saving.py:216: Found keys that are not in the model state dict but in the checkpoint: ['encoder.model.embeddings.position_ids']
-HTTP Request: GET https://huggingface.co/api/models/Unbabel/wmt20-comet-qe-da/revision/main "HTTP/1.1 200 OK"
-Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files:  20%|██        | 1/5 [00:00<00:00,  9.94it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 49.46it/s]
-Lightning automatically upgraded your loaded checkpoint from v1.3.5 to v2.6.6. To apply the upgrade to your files permanently, run `python -m pytorch_lightning.utilities.upgrade_checkpoint ../../hf_cache/hub/models--Unbabel--wmt20-comet-qe-da/snapshots/2e7ffc84fb67d99cf92506611766463bb9230cfb/checkpoints/model.ckpt`
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-Encoder model frozen.
-/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
-GPU available: True (cuda), used: True
-TPU available: False, using: 0 TPU cores
-💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
-💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.
-You are using a CUDA device ('AMD Radeon Graphics') that has Tensor Cores. To properly utilize them, you should set `torch.set_float32_matmul_precision('medium' | 'high')` which will trade-off precision for performance. For more details, read https://pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html#torch.set_float32_matmul_precision
-LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
-/usr/local/lib/python3.12/dist-packages/pytorch_lightning/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
-Predicting: 0it [00:00, ?it/s]Predicting: 0it [00:00, ?it/s]Predicting DataLoader 0:   0%|          | 0/15 [00:00<?, ?it/s]Predicting DataLoader 0:   7%|▋         | 1/15 [00:08<02:03,  8.82s/it]Predicting DataLoader 0:  13%|█▎        | 2/15 [00:08<00:57,  4.43s/it]Predicting DataLoader 0:  20%|██        | 3/15 [00:08<00:35,  2.96s/it]Predicting DataLoader 0:  27%|██▋       | 4/15 [00:08<00:24,  2.23s/it]Predicting DataLoader 0:  33%|███▎      | 5/15 [00:08<00:17,  1.79s/it]Predicting DataLoader 0:  40%|████      | 6/15 [00:08<00:13,  1.50s/it]Predicting DataLoader 0:  47%|████▋     | 7/15 [00:09<00:10,  1.29s/it]Predicting DataLoader 0:  53%|█████▎    | 8/15 [00:09<00:07,  1.13s/it]Predicting DataLoader 0:  60%|██████    | 9/15 [00:09<00:06,  1.01s/it]Predicting DataLoader 0:  67%|██████▋   | 10/15 [00:09<00:04,  1.10it/s]Predicting DataLoader 0:  73%|███████▎  | 11/15 [00:09<00:03,  1.20it/s]Predicting DataLoader 0:  80%|████████  | 12/15 [00:09<00:02,  1.30it/s]Predicting DataLoader 0:  87%|████████▋ | 13/15 [00:09<00:01,  1.39it/s]Predicting DataLoader 0:  93%|█████████▎| 14/15 [00:09<00:00,  1.48it/s]Predicting DataLoader 0: 100%|██████████| 15/15 [00:09<00:00,  1.57it/s]Predicting DataLoader 0: 100%|██████████| 15/15 [00:09<00:00,  1.57it/s]
-GPU available: True (cuda), used: True
-TPU available: False, using: 0 TPU cores
-💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
-💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.
-LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
-/usr/local/lib/python3.12/dist-packages/pytorch_lightning/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
-Predicting: 0it [00:00, ?it/s]Predicting: 0it [00:00, ?it/s]Predicting DataLoader 0:   0%|          | 0/40 [00:00<?, ?it/s]Predicting DataLoader 0:   2%|▎         | 1/40 [00:07<04:43,  7.27s/it]Predicting DataLoader 0:   5%|▌         | 2/40 [00:07<02:18,  3.65s/it]Predicting DataLoader 0:   8%|▊         | 3/40 [00:07<01:30,  2.44s/it]Predicting DataLoader 0:  10%|█         | 4/40 [00:07<01:06,  1.84s/it]Predicting DataLoader 0:  12%|█▎        | 5/40 [00:07<00:51,  1.48s/it]Predicting DataLoader 0:  15%|█▌        | 6/40 [00:07<00:42,  1.24s/it]Predicting DataLoader 0:  18%|█▊        | 7/40 [00:07<00:35,  1.06s/it]Predicting DataLoader 0:  20%|██        | 8/40 [00:07<00:29,  1.07it/s]Predicting DataLoader 0:  22%|██▎       | 9/40 [00:07<00:25,  1.19it/s]Predicting DataLoader 0:  25%|██▌       | 10/40 [00:07<00:22,  1.32it/s]Predicting DataLoader 0:  28%|██▊       | 11/40 [00:07<00:20,  1.44it/s]Predicting DataLoader 0:  30%|███       | 12/40 [00:07<00:17,  1.57it/s]Predicting DataLoader 0:  32%|███▎      | 13/40 [00:07<00:16,  1.68it/s]Predicting DataLoader 0:  35%|███▌      | 14/40 [00:07<00:14,  1.79it/s]Predicting DataLoader 0:  38%|███▊      | 15/40 [00:07<00:13,  1.90it/s]Predicting DataLoader 0:  40%|████      | 16/40 [00:07<00:11,  2.01it/s]Predicting DataLoader 0:  42%|████▎     | 17/40 [00:08<00:10,  2.11it/s]Predicting DataLoader 0:  45%|████▌     | 18/40 [00:08<00:09,  2.21it/s]Predicting DataLoader 0:  48%|████▊     | 19/40 [00:08<00:09,  2.31it/s]Predicting DataLoader 0:  50%|█████     | 20/40 [00:08<00:08,  2.41it/s]Predicting DataLoader 0:  52%|█████▎    | 21/40 [00:08<00:07,  2.50it/s]Predicting DataLoader 0:  55%|█████▌    | 22/40 [00:08<00:06,  2.60it/s]Predicting DataLoader 0:  57%|█████▊    | 23/40 [00:08<00:06,  2.69it/s]Predicting DataLoader 0:  60%|██████    | 24/40 [00:08<00:05,  2.78it/s]Predicting DataLoader 0:  62%|██████▎   | 25/40 [00:08<00:05,  2.87it/s]Predicting DataLoader 0:  65%|██████▌   | 26/40 [00:08<00:04,  2.96it/s]Predicting DataLoader 0:  68%|██████▊   | 27/40 [00:08<00:04,  3.04it/s]Predicting DataLoader 0:  70%|███████   | 28/40 [00:08<00:03,  3.13it/s]Predicting DataLoader 0:  72%|███████▎  | 29/40 [00:09<00:03,  3.21it/s]Predicting DataLoader 0:  75%|███████▌  | 30/40 [00:09<00:03,  3.29it/s]Predicting DataLoader 0:  78%|███████▊  | 31/40 [00:09<00:02,  3.37it/s]Predicting DataLoader 0:  80%|████████  | 32/40 [00:09<00:02,  3.44it/s]Predicting DataLoader 0:  82%|████████▎ | 33/40 [00:09<00:01,  3.53it/s]Predicting DataLoader 0:  85%|████████▌ | 34/40 [00:09<00:01,  3.59it/s]Predicting DataLoader 0:  88%|████████▊ | 35/40 [00:09<00:01,  3.65it/s]Predicting DataLoader 0:  90%|█████████ | 36/40 [00:09<00:01,  3.69it/s]Predicting DataLoader 0:  92%|█████████▎| 37/40 [00:09<00:00,  3.74it/s]Predicting DataLoader 0:  95%|█████████▌| 38/40 [00:10<00:00,  3.78it/s]Predicting DataLoader 0:  98%|█████████▊| 39/40 [00:10<00:00,  3.83it/s]Predicting DataLoader 0: 100%|██████████| 40/40 [00:10<00:00,  3.89it/s]Predicting DataLoader 0: 100%|██████████| 40/40 [00:10<00:00,  3.88it/s]
-nllb_b_sub427_1792 seed 2024: COMET-da 0.6005 (cov 100.0%) | QE -1.0030 (cov 100.0%) | missing {'1688': 0, 'tiki': 0}
-[2026-12-01T05:06:32Z] SCORE nllb_a_1792 seed 2025 (attempt 1)
-HTTP Request: GET https://huggingface.co/api/models/Unbabel/wmt22-comet-da/revision/main "HTTP/1.1 200 OK"
-Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 2502.87it/s]
-Lightning automatically upgraded your loaded checkpoint from v1.8.3.post1 to v2.6.6. To apply the upgrade to your files permanently, run `python -m pytorch_lightning.utilities.upgrade_checkpoint ../../hf_cache/hub/models--Unbabel--wmt22-comet-da/snapshots/2760a223ac957f30acfb18c8aa649b01cf1d75f2/checkpoints/model.ckpt`
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-Encoder model frozen.
-/usr/local/lib/python3.12/dist-packages/pytorch_lightning/core/saving.py:216: Found keys that are not in the model state dict but in the checkpoint: ['encoder.model.embeddings.position_ids']
-HTTP Request: GET https://huggingface.co/api/models/Unbabel/wmt20-comet-qe-da/revision/main "HTTP/1.1 200 OK"
-Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files:  20%|██        | 1/5 [00:00<00:00,  8.97it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 44.77it/s]
-Lightning automatically upgraded your loaded checkpoint from v1.3.5 to v2.6.6. To apply the upgrade to your files permanently, run `python -m pytorch_lightning.utilities.upgrade_checkpoint ../../hf_cache/hub/models--Unbabel--wmt20-comet-qe-da/snapshots/2e7ffc84fb67d99cf92506611766463bb9230cfb/checkpoints/model.ckpt`
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-Encoder model frozen.
-/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
-GPU available: True (cuda), used: True
-TPU available: False, using: 0 TPU cores
-💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
-💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.
-You are using a CUDA device ('AMD Radeon Graphics') that has Tensor Cores. To properly utilize them, you should set `torch.set_float32_matmul_precision('medium' | 'high')` which will trade-off precision for performance. For more details, read https://pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html#torch.set_float32_matmul_precision
-LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
-/usr/local/lib/python3.12/dist-packages/pytorch_lightning/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
-Predicting: 0it [00:00, ?it/s]Predicting: 0it [00:00, ?it/s]Predicting DataLoader 0:   0%|          | 0/15 [00:00<?, ?it/s]Predicting DataLoader 0:   7%|▋         | 1/15 [00:08<02:03,  8.79s/it]Predicting DataLoader 0:  13%|█▎        | 2/15 [00:08<00:57,  4.41s/it]Predicting DataLoader 0:  20%|██        | 3/15 [00:08<00:35,  2.95s/it]Predicting DataLoader 0:  27%|██▋       | 4/15 [00:08<00:24,  2.22s/it]Predicting DataLoader 0:  33%|███▎      | 5/15 [00:08<00:17,  1.78s/it]Predicting DataLoader 0:  40%|████      | 6/15 [00:08<00:13,  1.49s/it]Predicting DataLoader 0:  47%|████▋     | 7/15 [00:08<00:10,  1.28s/it]Predicting DataLoader 0:  53%|█████▎    | 8/15 [00:09<00:07,  1.13s/it]Predicting DataLoader 0:  60%|██████    | 9/15 [00:09<00:06,  1.01s/it]Predicting DataLoader 0:  67%|██████▋   | 10/15 [00:09<00:04,  1.10it/s]Predicting DataLoader 0:  73%|███████▎  | 11/15 [00:09<00:03,  1.21it/s]Predicting DataLoader 0:  80%|████████  | 12/15 [00:09<00:02,  1.30it/s]Predicting DataLoader 0:  87%|████████▋ | 13/15 [00:09<00:01,  1.40it/s]Predicting DataLoader 0:  93%|█████████▎| 14/15 [00:09<00:00,  1.48it/s]Predicting DataLoader 0: 100%|██████████| 15/15 [00:09<00:00,  1.57it/s]Predicting DataLoader 0: 100%|██████████| 15/15 [00:09<00:00,  1.57it/s]
-GPU available: True (cuda), used: True
-TPU available: False, using: 0 TPU cores
-💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
-💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.
-LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
-/usr/local/lib/python3.12/dist-packages/pytorch_lightning/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
-Predicting: 0it [00:00, ?it/s]Predicting: 0it [00:00, ?it/s]Predicting DataLoader 0:   0%|          | 0/40 [00:00<?, ?it/s]Predicting DataLoader 0:   2%|▎         | 1/40 [00:07<04:44,  7.29s/it]Predicting DataLoader 0:   5%|▌         | 2/40 [00:07<02:19,  3.66s/it]Predicting DataLoader 0:   8%|▊         | 3/40 [00:07<01:30,  2.45s/it]Predicting DataLoader 0:  10%|█         | 4/40 [00:07<01:06,  1.85s/it]Predicting DataLoader 0:  12%|█▎        | 5/40 [00:07<00:52,  1.49s/it]Predicting DataLoader 0:  15%|█▌        | 6/40 [00:07<00:42,  1.25s/it]Predicting DataLoader 0:  18%|█▊        | 7/40 [00:07<00:35,  1.07s/it]Predicting DataLoader 0:  20%|██        | 8/40 [00:07<00:30,  1.06it/s]Predicting DataLoader 0:  22%|██▎       | 9/40 [00:07<00:26,  1.19it/s]Predicting DataLoader 0:  25%|██▌       | 10/40 [00:07<00:22,  1.32it/s]Predicting DataLoader 0:  28%|██▊       | 11/40 [00:07<00:20,  1.44it/s]Predicting DataLoader 0:  30%|███       | 12/40 [00:07<00:17,  1.57it/s]Predicting DataLoader 0:  32%|███▎      | 13/40 [00:07<00:16,  1.68it/s]Predicting DataLoader 0:  35%|███▌      | 14/40 [00:07<00:14,  1.80it/s]Predicting DataLoader 0:  38%|███▊      | 15/40 [00:07<00:13,  1.91it/s]Predicting DataLoader 0:  40%|████      | 16/40 [00:07<00:11,  2.02it/s]Predicting DataLoader 0:  42%|████▎     | 17/40 [00:08<00:10,  2.12it/s]Predicting DataLoader 0:  45%|████▌     | 18/40 [00:08<00:09,  2.22it/s]Predicting DataLoader 0:  48%|████▊     | 19/40 [00:08<00:09,  2.32it/s]Predicting DataLoader 0:  50%|█████     | 20/40 [00:08<00:08,  2.43it/s]Predicting DataLoader 0:  52%|█████▎    | 21/40 [00:08<00:07,  2.52it/s]Predicting DataLoader 0:  55%|█████▌    | 22/40 [00:08<00:06,  2.62it/s]Predicting DataLoader 0:  57%|█████▊    | 23/40 [00:08<00:06,  2.71it/s]Predicting DataLoader 0:  60%|██████    | 24/40 [00:08<00:05,  2.80it/s]Predicting DataLoader 0:  62%|██████▎   | 25/40 [00:08<00:05,  2.89it/s]Predicting DataLoader 0:  65%|██████▌   | 26/40 [00:08<00:04,  2.98it/s]Predicting DataLoader 0:  68%|██████▊   | 27/40 [00:08<00:04,  3.06it/s]Predicting DataLoader 0:  70%|███████   | 28/40 [00:08<00:03,  3.15it/s]Predicting DataLoader 0:  72%|███████▎  | 29/40 [00:08<00:03,  3.23it/s]Predicting DataLoader 0:  75%|███████▌  | 30/40 [00:09<00:03,  3.31it/s]Predicting DataLoader 0:  78%|███████▊  | 31/40 [00:09<00:02,  3.39it/s]Predicting DataLoader 0:  80%|████████  | 32/40 [00:09<00:02,  3.46it/s]Predicting DataLoader 0:  82%|████████▎ | 33/40 [00:09<00:01,  3.55it/s]Predicting DataLoader 0:  85%|████████▌ | 34/40 [00:09<00:01,  3.61it/s]Predicting DataLoader 0:  88%|████████▊ | 35/40 [00:09<00:01,  3.67it/s]Predicting DataLoader 0:  90%|█████████ | 36/40 [00:09<00:01,  3.71it/s]Predicting DataLoader 0:  92%|█████████▎| 37/40 [00:09<00:00,  3.76it/s]Predicting DataLoader 0:  95%|█████████▌| 38/40 [00:09<00:00,  3.81it/s]Predicting DataLoader 0:  98%|█████████▊| 39/40 [00:10<00:00,  3.85it/s]Predicting DataLoader 0: 100%|██████████| 40/40 [00:10<00:00,  3.91it/s]Predicting DataLoader 0: 100%|██████████| 40/40 [00:10<00:00,  3.91it/s]
-nllb_a_1792 seed 2025: COMET-da 0.6117 (cov 100.0%) | QE -1.0065 (cov 100.0%) | missing {'1688': 0, 'tiki': 0}
-[2026-12-01T05:07:15Z] SCORE nllb_b_sub427_1792 seed 2025 (attempt 1)
-HTTP Request: GET https://huggingface.co/api/models/Unbabel/wmt22-comet-da/revision/main "HTTP/1.1 200 OK"
-Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 2634.28it/s]
-Lightning automatically upgraded your loaded checkpoint from v1.8.3.post1 to v2.6.6. To apply the upgrade to your files permanently, run `python -m pytorch_lightning.utilities.upgrade_checkpoint ../../hf_cache/hub/models--Unbabel--wmt22-comet-da/snapshots/2760a223ac957f30acfb18c8aa649b01cf1d75f2/checkpoints/model.ckpt`
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-Encoder model frozen.
-/usr/local/lib/python3.12/dist-packages/pytorch_lightning/core/saving.py:216: Found keys that are not in the model state dict but in the checkpoint: ['encoder.model.embeddings.position_ids']
-HTTP Request: GET https://huggingface.co/api/models/Unbabel/wmt20-comet-qe-da/revision/main "HTTP/1.1 200 OK"
-Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files:  20%|██        | 1/5 [00:00<00:00,  9.37it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 46.67it/s]
-Lightning automatically upgraded your loaded checkpoint from v1.3.5 to v2.6.6. To apply the upgrade to your files permanently, run `python -m pytorch_lightning.utilities.upgrade_checkpoint ../../hf_cache/hub/models--Unbabel--wmt20-comet-qe-da/snapshots/2e7ffc84fb67d99cf92506611766463bb9230cfb/checkpoints/model.ckpt`
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large "HTTP/1.1 200 OK"
-HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-large/revision/main "HTTP/1.1 307 Temporary Redirect"
-HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-large/revision/main "HTTP/1.1 200 OK"
-Encoder model frozen.
-/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
-GPU available: True (cuda), used: True
-TPU available: False, using: 0 TPU cores
-💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
-💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.
-You are using a CUDA device ('AMD Radeon Graphics') that has Tensor Cores. To properly utilize them, you should set `torch.set_float32_matmul_precision('medium' | 'high')` which will trade-off precision for performance. For more details, read https://pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html#torch.set_float32_matmul_precision
-LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
-/usr/local/lib/python3.12/dist-packages/pytorch_lightning/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
-Predicting: 0it [00:00, ?it/s]Predicting: 0it [00:00, ?it/s]Predicting DataLoader 0:   0%|          | 0/15 [00:00<?, ?it/s]Predicting DataLoader 0:   7%|▋         | 1/15 [00:08<02:02,  8.77s/it]Predicting DataLoader 0:  13%|█▎        | 2/15 [00:08<00:57,  4.40s/it]Predicting DataLoader 0:  20%|██        | 3/15 [00:08<00:35,  2.95s/it]Predicting DataLoader 0:  27%|██▋       | 4/15 [00:08<00:24,  2.22s/it]Predicting DataLoader 0:  33%|███▎      | 5/15 [00:08<00:17,  1.78s/it]Predicting DataLoader 0:  40%|████      | 6/15 [00:08<00:13,  1.49s/it]Predicting DataLoader 0:  47%|████▋     | 7/15 [00:08<00:10,  1.28s/it]Predicting DataLoader 0:  53%|█████▎    | 8/15 [00:08<00:07,  1.12s/it]Predicting DataLoader 0:  60%|██████    | 9/15 [00:09<00:06,  1.00s/it]Predicting DataLoader 0:  67%|██████▋   | 10/15 [00:09<00:04,  1.10it/s]Predicting DataLoader 0:  73%|███████▎  | 11/15 [00:09<00:03,  1.21it/s]Predicting DataLoader 0:  80%|████████  | 12/15 [00:09<00:02,  1.31it/s]Predicting DataLoader 0:  87%|████████▋ | 13/15 [00:09<00:01,  1.40it/s]Predicting DataLoader 0:  93%|█████████▎| 14/15 [00:09<00:00,  1.48it/s]Predicting DataLoader 0: 100%|██████████| 15/15 [00:09<00:00,  1.58it/s]Predicting DataLoader 0: 100%|██████████| 15/15 [00:09<00:00,  1.58it/s]
-GPU available: True (cuda), used: True
-TPU available: False, using: 0 TPU cores
-💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
-💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.
-LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
-/usr/local/lib/python3.12/dist-packages/pytorch_lightning/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
-Predicting: 0it [00:00, ?it/s]Predicting: 0it [00:00, ?it/s]Predicting DataLoader 0:   0%|          | 0/40 [00:00<?, ?it/s]Predicting DataLoader 0:   2%|▎         | 1/40 [00:07<04:45,  7.33s/it]Predicting DataLoader 0:   5%|▌         | 2/40 [00:07<02:19,  3.68s/it]Predicting DataLoader 0:   8%|▊         | 3/40 [00:07<01:31,  2.46s/it]Predicting DataLoader 0:  10%|█         | 4/40 [00:07<01:06,  1.86s/it]Predicting DataLoader 0:  12%|█▎        | 5/40 [00:07<00:52,  1.49s/it]Predicting DataLoader 0:  15%|█▌        | 6/40 [00:07<00:42,  1.25s/it]Predicting DataLoader 0:  18%|█▊        | 7/40 [00:07<00:35,  1.07s/it]Predicting DataLoader 0:  20%|██        | 8/40 [00:07<00:30,  1.06it/s]Predicting DataLoader 0:  22%|██▎       | 9/40 [00:07<00:26,  1.18it/s]Predicting DataLoader 0:  25%|██▌       | 10/40 [00:07<00:23,  1.30it/s]Predicting DataLoader 0:  28%|██▊       | 11/40 [00:07<00:20,  1.43it/s]Predicting DataLoader 0:  30%|███       | 12/40 [00:07<00:18,  1.55it/s]Predicting DataLoader 0:  32%|███▎      | 13/40 [00:07<00:16,  1.66it/s]Predicting DataLoader 0:  35%|███▌      | 14/40 [00:07<00:14,  1.77it/s]Predicting DataLoader 0:  38%|███▊      | 15/40 [00:07<00:13,  1.88it/s]Predicting DataLoader 0:  40%|████      | 16/40 [00:08<00:12,  1.99it/s]Predicting DataLoader 0:  42%|████▎     | 17/40 [00:08<00:11,  2.09it/s]Predicting DataLoader 0:  45%|████▌     | 18/40 [00:08<00:10,  2.19it/s]Predicting DataLoader 0:  48%|████▊     | 19/40 [00:08<00:09,  2.29it/s]Predicting DataLoader 0:  50%|█████     | 20/40 [00:08<00:08,  2.39it/s]Predicting DataLoader 0:  52%|█████▎    | 21/40 [00:08<00:07,  2.48it/s]Predicting DataLoader 0:  55%|█████▌    | 22/40 [00:08<00:06,  2.57it/s]Predicting DataLoader 0:  57%|█████▊    | 23/40 [00:08<00:06,  2.66it/s]Predicting DataLoader 0:  60%|██████    | 24/40 [00:08<00:05,  2.75it/s]Predicting DataLoader 0:  62%|██████▎   | 25/40 [00:08<00:05,  2.84it/s]Predicting DataLoader 0:  65%|██████▌   | 26/40 [00:08<00:04,  2.93it/s]Predicting DataLoader 0:  68%|██████▊   | 27/40 [00:08<00:04,  3.01it/s]Predicting DataLoader 0:  70%|███████   | 28/40 [00:09<00:03,  3.10it/s]Predicting DataLoader 0:  72%|███████▎  | 29/40 [00:09<00:03,  3.18it/s]Predicting DataLoader 0:  75%|███████▌  | 30/40 [00:09<00:03,  3.26it/s]Predicting DataLoader 0:  78%|███████▊  | 31/40 [00:09<00:02,  3.33it/s]Predicting DataLoader 0:  80%|████████  | 32/40 [00:09<00:02,  3.41it/s]Predicting DataLoader 0:  82%|████████▎ | 33/40 [00:09<00:02,  3.49it/s]Predicting DataLoader 0:  85%|████████▌ | 34/40 [00:09<00:01,  3.56it/s]Predicting DataLoader 0:  88%|████████▊ | 35/40 [00:09<00:01,  3.61it/s]Predicting DataLoader 0:  90%|█████████ | 36/40 [00:09<00:01,  3.66it/s]Predicting DataLoader 0:  92%|█████████▎| 37/40 [00:09<00:00,  3.71it/s]Predicting DataLoader 0:  95%|█████████▌| 38/40 [00:10<00:00,  3.75it/s]Predicting DataLoader 0:  98%|█████████▊| 39/40 [00:10<00:00,  3.80it/s]Predicting DataLoader 0: 100%|██████████| 40/40 [00:10<00:00,  3.86it/s]Predicting DataLoader 0: 100%|██████████| 40/40 [00:10<00:00,  3.85it/s]
-nllb_b_sub427_1792 seed 2025: COMET-da 0.5990 (cov 100.0%) | QE -1.0052 (cov 100.0%) | missing {'1688': 0, 'tiki': 0}
-[2026-12-01T05:07:58Z] scoring done; failures=0
-/usr/local/lib/python3.12/dist-packages/huggingface_hub/hf_api.py:5190: UserWarning: It seems that you are about to commit a data file (hyps/nllb_a_s123/hyp_seed123.parquet) to a model repository. You are sure this is intended? If you are trying to upload a dataset, please set `repo_type='dataset'` or `--repo-type=dataset` in a CLI.
-  warnings.warn(
-# NLLB-600M — 10-run campaign (max_seq=1792)
-
-Train split only (đã loại sản phẩm eval), budget 4M token (~0.936 epoch).
-
-| Cell | Seeds | COMET-da 1688 (mean ± sd) | COMET-QE Tiki (mean ± sd) |
-|---|---:|---:|---:|
-| nllb_a_1792 | 123, 2024, 2025, 42, 7 | 0.6123 ± 0.0010 | -1.0044 ± 0.0041 |
-| nllb_b_sub427_1792 | 123, 2024, 2025, 42, 7 | 0.5993 ± 0.0026 | -1.0035 ± 0.0032 |
-
-Per-seed:
-
-| cell               | description                      |   seed |   n |   coverage |   comet_da_1688 |   comet_qe_tiki |   bleu_1688 |   chrf_1688 |
-|:-------------------|:---------------------------------|-------:|----:|-----------:|----------------:|----------------:|------------:|------------:|
-| nllb_a_1792        | A_train natural (4.27M)          |    123 | 858 |          1 |        0.611545 |       -0.997607 |     19.0392 |     25.2984 |
-| nllb_a_1792        | A_train natural (4.27M)          |   2024 | 858 |          1 |        0.611512 |       -1.00341  |     19.3393 |     25.4843 |
-| nllb_a_1792        | A_train natural (4.27M)          |   2025 | 858 |          1 |        0.611741 |       -1.00647  |     19.2247 |     25.5422 |
-| nllb_a_1792        | A_train natural (4.27M)          |     42 | 858 |          1 |        0.612626 |       -1.00808  |     19.12   |     25.4675 |
-| nllb_a_1792        | A_train natural (4.27M)          |      7 | 858 |          1 |        0.613876 |       -1.0063   |     19.1315 |     25.4708 |
-| nllb_b_sub427_1792 | B_train subsample 4.27M balanced |    123 | 858 |          1 |        0.602157 |       -1.00767  |     17.1167 |     23.8721 |
-| nllb_b_sub427_1792 | B_train subsample 4.27M balanced |   2024 | 858 |          1 |        0.600537 |       -1.003    |     17.174  |     23.9889 |
-| nllb_b_sub427_1792 | B_train subsample 4.27M balanced |   2025 | 858 |          1 |        0.59898  |       -1.00521  |     17.2895 |     24.0785 |
-| nllb_b_sub427_1792 | B_train subsample 4.27M balanced |     42 | 858 |          1 |        0.599495 |       -1.00276  |     17.1668 |     23.9071 |
-| nllb_b_sub427_1792 | B_train subsample 4.27M balanced |      7 | 858 |          1 |        0.595173 |       -0.998968 |     17.1647 |     23.7041 |
-
-pushed nllb_a_1792
-pushed nllb_b_sub427_1792
-Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
-New Data Upload               : |          |  0.00B /  0.00B            [A
-
-  ..._s123/hyp_seed123.parquet:   6%|▌         | 19.0kB /  312kB            [A[A
-
-  ..._s123/hyp_seed123.parquet:   6%|▌         | 19.0kB /  312kB            [A[AProcessing Files (0 / 1)      :   6%|▌         | 19.0kB /  312kB,   ???B/s  
-
-  ..._s123/hyp_seed123.parquet: 100%|██████████|  312kB /  312kB            [A[AProcessing Files (1 / 1)      : 100%|██████████|  312kB /  312kB,   ???B/s  
-New Data Upload               : 100%|██████████|  293kB /  293kB,   ???B/s  [A
-
-  ..._s123/hyp_seed123.parquet: 100%|██████████|  312kB /  312kB            [A[A
-
-  ..._s123/hyp_seed123.parquet: 100%|██████████|  312kB /  312kB            [A[A
-
-  ..._s123/hyp_seed123.parquet: 100%|██████████|  312kB /  312kB            [A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-  ..._s123/hyp_seed123.parquet: 100%|██████████|  312kB /  312kB            [A[A
-
-
-Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████|  312kB /  312kB, 30.1kB/s  
-New Data Upload               : 100%|██████████|  293kB /  293kB, 28.3kB/s  
-Validating                    : ██████████| 100%            
-  ..._s123/hyp_seed123.parquet: 100%|██████████|  312kB /  312kB            
-/usr/local/lib/python3.12/dist-packages/huggingface_hub/hf_api.py:5190: UserWarning: It seems that you are about to commit a data file (hyps/nllb_a_s2024/hyp_seed2024.parquet) to a model repository. You are sure this is intended? If you are trying to upload a dataset, please set `repo_type='dataset'` or `--repo-type=dataset` in a CLI.
-  warnings.warn(
-Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
-New Data Upload               : |          |  0.00B /  0.00B            [A
-
-  ...2024/hyp_seed2024.parquet:  66%|██████▌   |  205kB /  312kB            [A[A
-
-  ...2024/hyp_seed2024.parquet:  66%|██████▌   |  205kB /  312kB            [A[AProcessing Files (0 / 1)      :  66%|██████▌   |  205kB /  312kB,   ???B/s  
-
-  ...2024/hyp_seed2024.parquet: 100%|██████████|  312kB /  312kB            [A[AProcessing Files (1 / 1)      : 100%|██████████|  312kB /  312kB,   ???B/s  
-New Data Upload               : 100%|██████████|  106kB /  106kB,   ???B/s  [A
-
-  ...2024/hyp_seed2024.parquet: 100%|██████████|  312kB /  312kB            [A[A
-
-  ...2024/hyp_seed2024.parquet: 100%|██████████|  312kB /  312kB            [A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-  ...2024/hyp_seed2024.parquet: 100%|██████████|  312kB /  312kB            [A[A
-
-
-Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████|  312kB /  312kB, 30.1kB/s  
-New Data Upload               : 100%|██████████|  106kB /  106kB, 10.3kB/s  
-Validating                    : ██████████| 100%            
-  ...2024/hyp_seed2024.parquet: 100%|██████████|  312kB /  312kB            
-/usr/local/lib/python3.12/dist-packages/huggingface_hub/hf_api.py:5190: UserWarning: It seems that you are about to commit a data file (hyps/nllb_a_s2025/hyp_seed2025.parquet) to a model repository. You are sure this is intended? If you are trying to upload a dataset, please set `repo_type='dataset'` or `--repo-type=dataset` in a CLI.
-  warnings.warn(
-Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
-New Data Upload               : |          |  0.00B /  0.00B            [A
-
-  ...2025/hyp_seed2025.parquet:  72%|███████▏  |  224kB /  312kB            [A[A
-
-  ...2025/hyp_seed2025.parquet:  72%|███████▏  |  224kB /  312kB            [A[AProcessing Files (0 / 1)      :  72%|███████▏  |  224kB /  312kB,   ???B/s  
-
-  ...2025/hyp_seed2025.parquet: 100%|██████████|  312kB /  312kB            [A[AProcessing Files (1 / 1)      : 100%|██████████|  312kB /  312kB,   ???B/s  
-New Data Upload               : 100%|██████████| 88.6kB / 88.6kB,   ???B/s  [A
-
-  ...2025/hyp_seed2025.parquet: 100%|██████████|  312kB /  312kB            [A[A
-
-  ...2025/hyp_seed2025.parquet: 100%|██████████|  312kB /  312kB            [A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-  ...2025/hyp_seed2025.parquet: 100%|██████████|  312kB /  312kB            [A[A
-
-
-Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████|  312kB /  312kB, 30.1kB/s  
-New Data Upload               : 100%|██████████| 88.6kB / 88.6kB, 8.58kB/s  
-Validating                    : ██████████| 100%            
-  ...2025/hyp_seed2025.parquet: 100%|██████████|  312kB /  312kB            
-/usr/local/lib/python3.12/dist-packages/huggingface_hub/hf_api.py:5190: UserWarning: It seems that you are about to commit a data file (hyps/nllb_a_s42/hyp_seed42.parquet) to a model repository. You are sure this is intended? If you are trying to upload a dataset, please set `repo_type='dataset'` or `--repo-type=dataset` in a CLI.
-  warnings.warn(
-Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
-New Data Upload               : |          |  0.00B /  0.00B            [A
-
-  ..._a_s42/hyp_seed42.parquet:  66%|██████▌   |  205kB /  311kB            [A[A
-
-  ..._a_s42/hyp_seed42.parquet:  66%|██████▌   |  205kB /  311kB            [A[AProcessing Files (0 / 1)      :  66%|██████▌   |  205kB /  311kB,   ???B/s  
-
-  ..._a_s42/hyp_seed42.parquet: 100%|██████████|  311kB /  311kB            [A[AProcessing Files (1 / 1)      : 100%|██████████|  311kB /  311kB,   ???B/s  
-New Data Upload               : 100%|██████████|  106kB /  106kB,   ???B/s  [A
-
-  ..._a_s42/hyp_seed42.parquet: 100%|██████████|  311kB /  311kB            [A[A
-
-  ..._a_s42/hyp_seed42.parquet: 100%|██████████|  311kB /  311kB            [A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-  ..._a_s42/hyp_seed42.parquet: 100%|██████████|  311kB /  311kB            [A[A
-
-
-Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████|  311kB /  311kB, 30.0kB/s  
-New Data Upload               : 100%|██████████|  106kB /  106kB, 10.3kB/s  
-Validating                    : ██████████| 100%            
-  ..._a_s42/hyp_seed42.parquet: 100%|██████████|  311kB /  311kB            
-/usr/local/lib/python3.12/dist-packages/huggingface_hub/hf_api.py:5190: UserWarning: It seems that you are about to commit a data file (hyps/nllb_a_s7/hyp_seed7.parquet) to a model repository. You are sure this is intended? If you are trying to upload a dataset, please set `repo_type='dataset'` or `--repo-type=dataset` in a CLI.
-  warnings.warn(
-Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
-New Data Upload               : |          |  0.00B /  0.00B            [A
-
-  ...lb_a_s7/hyp_seed7.parquet:  74%|███████▍  |  231kB /  314kB            [A[A
-
-  ...lb_a_s7/hyp_seed7.parquet:  74%|███████▍  |  231kB /  314kB            [A[AProcessing Files (0 / 1)      :  74%|███████▍  |  231kB /  314kB,   ???B/s  
-
-  ...lb_a_s7/hyp_seed7.parquet: 100%|██████████|  314kB /  314kB            [A[AProcessing Files (1 / 1)      : 100%|██████████|  314kB /  314kB,   ???B/s  
-New Data Upload               : 100%|██████████| 82.3kB / 82.3kB,   ???B/s  [A
-
-  ...lb_a_s7/hyp_seed7.parquet: 100%|██████████|  314kB /  314kB            [A[A
-
-  ...lb_a_s7/hyp_seed7.parquet: 100%|██████████|  314kB /  314kB            [A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-  ...lb_a_s7/hyp_seed7.parquet: 100%|██████████|  314kB /  314kB            [A[A
-
-
-Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████|  314kB /  314kB, 30.4kB/s  
-New Data Upload               : 100%|██████████| 82.3kB / 82.3kB, 8.01kB/s  
-Validating                    : ██████████| 100%            
-  ...lb_a_s7/hyp_seed7.parquet: 100%|██████████|  314kB /  314kB            
-/usr/local/lib/python3.12/dist-packages/huggingface_hub/hf_api.py:5190: UserWarning: It seems that you are about to commit a data file (hyps/nllb_b_s123/hyp_seed123.parquet) to a model repository. You are sure this is intended? If you are trying to upload a dataset, please set `repo_type='dataset'` or `--repo-type=dataset` in a CLI.
-  warnings.warn(
-Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
-New Data Upload               : |          |  0.00B /  0.00B            [A
-
-  ..._s123/hyp_seed123.parquet:  63%|██████▎   |  205kB /  324kB            [A[A
-
-  ..._s123/hyp_seed123.parquet:  63%|██████▎   |  205kB /  324kB            [A[AProcessing Files (0 / 1)      :  63%|██████▎   |  205kB /  324kB,   ???B/s  
-
-  ..._s123/hyp_seed123.parquet: 100%|██████████|  324kB /  324kB            [A[AProcessing Files (1 / 1)      : 100%|██████████|  324kB /  324kB,   ???B/s  
-New Data Upload               : 100%|██████████|  119kB /  119kB,   ???B/s  [A
-
-  ..._s123/hyp_seed123.parquet: 100%|██████████|  324kB /  324kB            [A[A
-
-  ..._s123/hyp_seed123.parquet: 100%|██████████|  324kB /  324kB            [A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-  ..._s123/hyp_seed123.parquet: 100%|██████████|  324kB /  324kB            [A[A
-
-
-Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████|  324kB /  324kB, 31.3kB/s  
-New Data Upload               : 100%|██████████|  119kB /  119kB, 11.6kB/s  
-Validating                    : ██████████| 100%            
-  ..._s123/hyp_seed123.parquet: 100%|██████████|  324kB /  324kB            
-/usr/local/lib/python3.12/dist-packages/huggingface_hub/hf_api.py:5190: UserWarning: It seems that you are about to commit a data file (hyps/nllb_b_s2024/hyp_seed2024.parquet) to a model repository. You are sure this is intended? If you are trying to upload a dataset, please set `repo_type='dataset'` or `--repo-type=dataset` in a CLI.
-  warnings.warn(
-Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
-New Data Upload               : |          |  0.00B /  0.00B            [A
-
-  ...2024/hyp_seed2024.parquet:  63%|██████▎   |  205kB /  324kB            [A[A
-
-  ...2024/hyp_seed2024.parquet:  63%|██████▎   |  205kB /  324kB            [A[AProcessing Files (0 / 1)      :  63%|██████▎   |  205kB /  324kB,   ???B/s  
-
-  ...2024/hyp_seed2024.parquet: 100%|██████████|  324kB /  324kB            [A[AProcessing Files (1 / 1)      : 100%|██████████|  324kB /  324kB,   ???B/s  
-New Data Upload               : 100%|██████████|  119kB /  119kB,   ???B/s  [A
-
-  ...2024/hyp_seed2024.parquet: 100%|██████████|  324kB /  324kB            [A[A
-
-  ...2024/hyp_seed2024.parquet: 100%|██████████|  324kB /  324kB            [A[A
-
-  ...2024/hyp_seed2024.parquet: 100%|██████████|  324kB /  324kB            [A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-  ...2024/hyp_seed2024.parquet: 100%|██████████|  324kB /  324kB            [A[A
-
-
-Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████|  324kB /  324kB, 31.0kB/s  
-New Data Upload               : 100%|██████████|  119kB /  119kB, 11.4kB/s  
-Validating                    : ██████████| 100%            
-  ...2024/hyp_seed2024.parquet: 100%|██████████|  324kB /  324kB            
-/usr/local/lib/python3.12/dist-packages/huggingface_hub/hf_api.py:5190: UserWarning: It seems that you are about to commit a data file (hyps/nllb_b_s2025/hyp_seed2025.parquet) to a model repository. You are sure this is intended? If you are trying to upload a dataset, please set `repo_type='dataset'` or `--repo-type=dataset` in a CLI.
-  warnings.warn(
-Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
-New Data Upload               : |          |  0.00B /  0.00B            [A
-
-  ...2025/hyp_seed2025.parquet:  63%|██████▎   |  205kB /  326kB            [A[A
-
-  ...2025/hyp_seed2025.parquet:  63%|██████▎   |  205kB /  326kB            [A[AProcessing Files (0 / 1)      :  63%|██████▎   |  205kB /  326kB,   ???B/s  
-
-  ...2025/hyp_seed2025.parquet: 100%|██████████|  326kB /  326kB            [A[AProcessing Files (1 / 1)      : 100%|██████████|  326kB /  326kB,   ???B/s  
-New Data Upload               : 100%|██████████|  120kB /  120kB,   ???B/s  [A
-
-  ...2025/hyp_seed2025.parquet: 100%|██████████|  326kB /  326kB            [A[A
-
-  ...2025/hyp_seed2025.parquet: 100%|██████████|  326kB /  326kB            [A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-  ...2025/hyp_seed2025.parquet: 100%|██████████|  326kB /  326kB            [A[A
-
-
-Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████|  326kB /  326kB, 31.4kB/s  
-New Data Upload               : 100%|██████████|  120kB /  120kB, 11.6kB/s  
-Validating                    : ██████████| 100%            
-  ...2025/hyp_seed2025.parquet: 100%|██████████|  326kB /  326kB            
-/usr/local/lib/python3.12/dist-packages/huggingface_hub/hf_api.py:5190: UserWarning: It seems that you are about to commit a data file (hyps/nllb_b_s42/hyp_seed42.parquet) to a model repository. You are sure this is intended? If you are trying to upload a dataset, please set `repo_type='dataset'` or `--repo-type=dataset` in a CLI.
-  warnings.warn(
-Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
-New Data Upload               : |          |  0.00B /  0.00B            [A
-
-  ..._b_s42/hyp_seed42.parquet:  63%|██████▎   |  205kB /  324kB            [A[A
-
-  ..._b_s42/hyp_seed42.parquet:  63%|██████▎   |  205kB /  324kB            [A[AProcessing Files (0 / 1)      :  63%|██████▎   |  205kB /  324kB,   ???B/s  
-
-  ..._b_s42/hyp_seed42.parquet: 100%|██████████|  324kB /  324kB            [A[AProcessing Files (1 / 1)      : 100%|██████████|  324kB /  324kB,   ???B/s  
-New Data Upload               : 100%|██████████|  119kB /  119kB,   ???B/s  [A
-
-  ..._b_s42/hyp_seed42.parquet: 100%|██████████|  324kB /  324kB            [A[A
-
-  ..._b_s42/hyp_seed42.parquet: 100%|██████████|  324kB /  324kB            [A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-  ..._b_s42/hyp_seed42.parquet: 100%|██████████|  324kB /  324kB            [A[A
-
-
-Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████|  324kB /  324kB, 31.4kB/s  
-New Data Upload               : 100%|██████████|  119kB /  119kB, 11.6kB/s  
-Validating                    : ██████████| 100%            
-  ..._b_s42/hyp_seed42.parquet: 100%|██████████|  324kB /  324kB            
-/usr/local/lib/python3.12/dist-packages/huggingface_hub/hf_api.py:5190: UserWarning: It seems that you are about to commit a data file (hyps/nllb_b_s7/hyp_seed7.parquet) to a model repository. You are sure this is intended? If you are trying to upload a dataset, please set `repo_type='dataset'` or `--repo-type=dataset` in a CLI.
-  warnings.warn(
-Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
-New Data Upload               : |          |  0.00B /  0.00B            [A
-
-  ...lb_b_s7/hyp_seed7.parquet:  63%|██████▎   |  205kB /  324kB            [A[A
-
-  ...lb_b_s7/hyp_seed7.parquet:  63%|██████▎   |  205kB /  324kB            [A[AProcessing Files (0 / 1)      :  63%|██████▎   |  205kB /  324kB,   ???B/s  
-
-  ...lb_b_s7/hyp_seed7.parquet: 100%|██████████|  324kB /  324kB            [A[AProcessing Files (1 / 1)      : 100%|██████████|  324kB /  324kB,   ???B/s  
-New Data Upload               : 100%|██████████|  118kB /  118kB,   ???B/s  [A
-
-  ...lb_b_s7/hyp_seed7.parquet: 100%|██████████|  324kB /  324kB            [A[A
-
-  ...lb_b_s7/hyp_seed7.parquet: 100%|██████████|  324kB /  324kB            [A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-
-Validating                    :           |   0%            [A[A[A
-
-  ...lb_b_s7/hyp_seed7.parquet: 100%|██████████|  324kB /  324kB            [A[A
-
-
-Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████|  324kB /  324kB, 31.2kB/s  
-New Data Upload               : 100%|██████████|  118kB /  118kB, 11.5kB/s  
-Validating                    : ██████████| 100%            
-  ...lb_b_s7/hyp_seed7.parquet: 100%|██████████|  324kB /  324kB            
-HF push done
-[2026-12-01T05:08:19Z] === wait_and_score finished (failures=0) ===

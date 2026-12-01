@@ -484,3 +484,159 @@ No files have been modified since last commit. Skipping to prevent empty commit.
 No files have been modified since last commit. Skipping to prevent empty commit.
 No files have been modified since last commit. Skipping to prevent empty commit.
 No files have been modified since last commit. Skipping to prevent empty commit.
+No files have been modified since last commit. Skipping to prevent empty commit.
+No files have been modified since last commit. Skipping to prevent empty commit.
+No files have been modified since last commit. Skipping to prevent empty commit.
+No files have been modified since last commit. Skipping to prevent empty commit.
+No files have been modified since last commit. Skipping to prevent empty commit.
+No files have been modified since last commit. Skipping to prevent empty commit.
+No files have been modified since last commit. Skipping to prevent empty commit.
+No files have been modified since last commit. Skipping to prevent empty commit.
+wrote /mnt/scratch/workspace/eda_ecom/reports/FINAL_SCIENTIFIC_REPORT.md
+pushed final report + figures to HF
+[2026-12-01T05:22:57Z] archive log
+Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
+New Data Upload               : |          |  0.00B /  0.00B            [A
+
+  ...ports/logs_archive.tar.gz: 100%|██████████| 29.7kB / 29.7kB            [A[A
+
+  ...ports/logs_archive.tar.gz: 100%|██████████| 29.7kB / 29.7kB            [A[AProcessing Files (1 / 1)      : 100%|██████████| 29.7kB / 29.7kB,   ???B/s  
+New Data Upload               : 100%|██████████| 29.7kB / 29.7kB,   ???B/s  [A
+
+  ...ports/logs_archive.tar.gz: 100%|██████████| 29.7kB / 29.7kB            [A[A
+
+  ...ports/logs_archive.tar.gz: 100%|██████████| 29.7kB / 29.7kB            [A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+
+Validating                    :           |   0%            [A[A[A
+
+  ...ports/logs_archive.tar.gz: 100%|██████████| 29.7kB / 29.7kB            [A[A
+
+
+Validating                    : ██████████| 100%            [A[A[AProcessing Files (1 / 1)      : 100%|██████████| 29.7kB / 29.7kB, 2.89kB/s  
+New Data Upload               : 100%|██████████| 29.7kB / 29.7kB, 2.89kB/s  
+Validating                    : ██████████| 100%            
+  ...ports/logs_archive.tar.gz: 100%|██████████| 29.7kB / 29.7kB            
+pushed logs_archive.tar.gz 29735
+[2026-12-01T05:22:58Z] verify final (report + cost + archive)
+repo: ntquang0410/nllb-tiki-campaign-1792
+OK  nllb_a_s7/final/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s7/final/manifest_step500.json (398 B)
+OK  nllb_a_s7/step100/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s7/step200/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s7/step300/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s7/step400/adapter_model.safetensors (34,656,568 B)
+OK  hyps/nllb_a_s7/manifest.json (413 B)
+OK  hyps/nllb_a_s7/hyp_seed7.parquet (313,673 B)
+OK  scores/nllb_a_1792/seed7.parquet (136,161 B)
+OK  scores/nllb_a_1792/seed7.manifest.json (739 B)
+OK  nllb_a_s42/final/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s42/final/manifest_step500.json (401 B)
+OK  nllb_a_s42/step100/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s42/step200/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s42/step300/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s42/step400/adapter_model.safetensors (34,656,568 B)
+OK  hyps/nllb_a_s42/manifest.json (416 B)
+OK  hyps/nllb_a_s42/hyp_seed42.parquet (311,283 B)
+OK  scores/nllb_a_1792/seed42.parquet (133,558 B)
+OK  scores/nllb_a_1792/seed42.manifest.json (741 B)
+OK  nllb_a_s123/final/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s123/final/manifest_step500.json (404 B)
+OK  nllb_a_s123/step100/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s123/step200/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s123/step300/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s123/step400/adapter_model.safetensors (34,656,568 B)
+OK  hyps/nllb_a_s123/manifest.json (419 B)
+OK  hyps/nllb_a_s123/hyp_seed123.parquet (312,314 B)
+OK  scores/nllb_a_1792/seed123.parquet (134,684 B)
+OK  scores/nllb_a_1792/seed123.manifest.json (743 B)
+OK  nllb_a_s2024/final/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s2024/final/manifest_step500.json (407 B)
+OK  nllb_a_s2024/step100/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s2024/step200/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s2024/step300/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s2024/step400/adapter_model.safetensors (34,656,568 B)
+OK  hyps/nllb_a_s2024/manifest.json (422 B)
+OK  hyps/nllb_a_s2024/hyp_seed2024.parquet (311,759 B)
+OK  scores/nllb_a_1792/seed2024.parquet (134,134 B)
+OK  scores/nllb_a_1792/seed2024.manifest.json (745 B)
+OK  nllb_a_s2025/final/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s2025/final/manifest_step500.json (407 B)
+OK  nllb_a_s2025/step100/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s2025/step200/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s2025/step300/adapter_model.safetensors (34,656,568 B)
+OK  nllb_a_s2025/step400/adapter_model.safetensors (34,656,568 B)
+OK  hyps/nllb_a_s2025/manifest.json (422 B)
+OK  hyps/nllb_a_s2025/hyp_seed2025.parquet (312,145 B)
+OK  scores/nllb_a_1792/seed2025.parquet (134,517 B)
+OK  scores/nllb_a_1792/seed2025.manifest.json (745 B)
+OK  nllb_b_s7/final/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s7/final/manifest_step500.json (419 B)
+OK  nllb_b_s7/step100/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s7/step200/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s7/step300/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s7/step400/adapter_model.safetensors (34,656,568 B)
+OK  hyps/nllb_b_s7/manifest.json (441 B)
+OK  hyps/nllb_b_s7/hyp_seed7.parquet (323,574 B)
+OK  scores/nllb_b_sub427_1792/seed7.parquet (145,982 B)
+OK  scores/nllb_b_sub427_1792/seed7.manifest.json (746 B)
+OK  nllb_b_s42/final/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s42/final/manifest_step500.json (422 B)
+OK  nllb_b_s42/step100/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s42/step200/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s42/step300/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s42/step400/adapter_model.safetensors (34,656,568 B)
+OK  hyps/nllb_b_s42/manifest.json (444 B)
+OK  hyps/nllb_b_s42/hyp_seed42.parquet (324,484 B)
+OK  scores/nllb_b_sub427_1792/seed42.parquet (146,838 B)
+OK  scores/nllb_b_sub427_1792/seed42.manifest.json (748 B)
+OK  nllb_b_s123/final/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s123/final/manifest_step500.json (425 B)
+OK  nllb_b_s123/step100/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s123/step200/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s123/step300/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s123/step400/adapter_model.safetensors (34,656,568 B)
+OK  hyps/nllb_b_s123/manifest.json (447 B)
+OK  hyps/nllb_b_s123/hyp_seed123.parquet (324,471 B)
+OK  scores/nllb_b_sub427_1792/seed123.parquet (146,685 B)
+OK  scores/nllb_b_sub427_1792/seed123.manifest.json (750 B)
+OK  nllb_b_s2024/final/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s2024/final/manifest_step500.json (428 B)
+OK  nllb_b_s2024/step100/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s2024/step200/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s2024/step300/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s2024/step400/adapter_model.safetensors (34,656,568 B)
+OK  hyps/nllb_b_s2024/manifest.json (450 B)
+OK  hyps/nllb_b_s2024/hyp_seed2024.parquet (324,361 B)
+OK  scores/nllb_b_sub427_1792/seed2024.parquet (146,650 B)
+OK  scores/nllb_b_sub427_1792/seed2024.manifest.json (752 B)
+OK  nllb_b_s2025/final/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s2025/final/manifest_step500.json (428 B)
+OK  nllb_b_s2025/step100/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s2025/step200/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s2025/step300/adapter_model.safetensors (34,656,568 B)
+OK  nllb_b_s2025/step400/adapter_model.safetensors (34,656,568 B)
+OK  hyps/nllb_b_s2025/manifest.json (450 B)
+OK  hyps/nllb_b_s2025/hyp_seed2025.parquet (325,550 B)
+OK  scores/nllb_b_sub427_1792/seed2025.parquet (147,845 B)
+OK  scores/nllb_b_sub427_1792/seed2025.manifest.json (752 B)
+OK  reports/NLLB_5SEED_RESULTS.md (4,565 B)
+OK  reports/CANONICAL_EVAL_V2.md (1,910 B)
+OK  reports/loss_curve.json (3,485 B)
+OK  reports/figures/nllb_comet_by_seed.png (60,766 B)
+OK  reports/figures/nllb_bootstrap_delta.png (45,098 B)
+OK  reports/figures/nllb_loss_curve.png (90,792 B)
+OK  reports/figures/nllb_loss_curve_by_seed.png (91,993 B)
+OK  reports/figures/nllb_delta_by_stratum.png (27,602 B)
+OK  reports/FINAL_SCIENTIFIC_REPORT.md (7,576 B)
+OK  reports/GPU_COST.md (1,215 B)
+OK  reports/gpu_cost.json (1,106 B)
+OK  reports/logs_archive.tar.gz (29,735 B)
+
+112/112 file OK; missing=0
+[2026-12-01T05:22:58Z] VERIFY FINAL PASS — tắt keep-alive/watchdog
+[2026-12-01T05:23:00Z] dọn log rác + cache checkpoint HF
+[2026-12-01T05:23:01Z] === DONE: campaign complete, HF verified 100%, daemon stopped ===
