@@ -1,0 +1,74 @@
+{
+  "cell_config": {
+    "dataset": "A",
+    "config": "natural",
+    "seed": 2024,
+    "tokens": 4000000,
+    "steps": 500,
+    "lr": 0.0001,
+    "micro_batch": 2,
+    "max_seq": 1792,
+    "dtype": "bf16",
+    "init_adapter": null,
+    "start_step": 0,
+    "base_model": "/mnt/scratch/models/Qwen3-4B"
+  },
+  "config_hash": "72b9aa94b39792c0",
+  "commit_hash": "0c8d60bb509eda9697d23045dab5272fc3f73ab5",
+  "seed": 2024,
+  "token_budget": 4000000,
+  "adapter_path": null,
+  "base_model": "/mnt/scratch/models/Qwen3-4B",
+  "finished_at": "2026-12-01T20:13:15Z",
+  "adapter_provenance": {
+    "source": "trained_in_run",
+    "init_adapter": null,
+    "final_adapter": "runs/qwen4b_a_s2024/adapter_natural_seed2024",
+    "step": 500,
+    "md5": "e956922863c8df10958891c9fae8e89c",
+    "base_model": "/mnt/scratch/models/Qwen3-4B"
+  },
+  "result": {
+    "config": "natural",
+    "seed": 2024,
+    "steps": 500,
+    "tokens": 4000052,
+    "minutes": 616.9,
+    "actual_share": {
+      "1688_attribute": 0.67516062925885,
+      "1688_title": 0.1587083611927333,
+      "tiki_attribute": 0.07563299948373303,
+      "tiki_title": 0.09049801006468358
+    },
+    "exposure": {
+      "1688_attribute": {
+        "population_rows": 66501,
+        "draws": 62756,
+        "unique_rows": 40529,
+        "coverage_pct": 60.94,
+        "draws_per_row": 1.548
+      },
+      "1688_title": {
+        "population_rows": 14540,
+        "draws": 13615,
+        "unique_rows": 8804,
+        "coverage_pct": 60.55,
+        "draws_per_row": 1.546
+      },
+      "tiki_attribute": {
+        "population_rows": 12486,
+        "draws": 11495,
+        "unique_rows": 7518,
+        "coverage_pct": 60.21,
+        "draws_per_row": 1.529
+      },
+      "tiki_title": {
+        "population_rows": 10356,
+        "draws": 9682,
+        "unique_rows": 6278,
+        "coverage_pct": 60.62,
+        "draws_per_row": 1.542
+      }
+    }
+  }
+}
