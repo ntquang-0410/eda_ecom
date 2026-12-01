@@ -35,3 +35,10 @@
 [18:45:47] generate max_new=64 bucket=128 rows=373
 [18:48:05] generate max_new=64 bucket=256 rows=7
 [18:48:11] generate max_new=256 bucket=64 rows=161
+[18:48:24] generate max_new=256 bucket=128 rows=140
+[18:49:02] generate max_new=256 bucket=256 rows=10
+[18:49:19] generate max_new=256 bucket=512 rows=5
+[18:49:43] generate max_new=256 bucket=1024 rows=4
+[18:49:56] generate max_new=768 bucket=256 rows=12
+[18:50:14] generate max_new=768 bucket=512 rows=73
+[18:54:24] generate max_new=768 bucket=1024 rows=64
