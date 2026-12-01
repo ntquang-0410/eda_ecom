@@ -31,3 +31,11 @@
 [02:08:30] step 425/499 min=485.5 lr=1.59e-06
 [02:26:46] step 450/499 min=503.8 lr=7.05e-07
 [02:45:23] step 475/499 min=522.4 lr=1.70e-07
+[02:57:28] save adapter_final step 500 md5=b36cbac98093bbec0653e5de8a85e267
+[02:57:30] HF push ntquang0410/nllb-tiki-campaign-1792:nllb_a_s2025/final
+[02:57:30] eval max_seq=1792
+[02:57:30] infer max_new=64 rows=381 bs=8
+[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=64) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
