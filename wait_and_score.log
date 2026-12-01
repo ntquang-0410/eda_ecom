@@ -426,3 +426,27 @@ Traceback (most recent call last):
     import sacrebleu
 ModuleNotFoundError: No module named 'sacrebleu'
 [2026-12-01T04:24:27Z] SCORE FAIL nllb_b_sub427_1792 seed 2025 (attempt 1); sleep 120
+[2026-12-01T04:26:27Z] SCORE nllb_b_sub427_1792 seed 2025 (attempt 2)
+Traceback (most recent call last):
+  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
+    import canonical_eval as ce
+  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
+    import sacrebleu
+ModuleNotFoundError: No module named 'sacrebleu'
+[2026-12-01T04:26:27Z] SCORE FAIL nllb_b_sub427_1792 seed 2025 (attempt 2); sleep 120
+[2026-12-01T04:28:27Z] SCORE nllb_b_sub427_1792 seed 2025 (attempt 3)
+Traceback (most recent call last):
+  File "/mnt/scratch/workspace/eda_ecom/tools/score_canonical.py", line 27, in <module>
+    import canonical_eval as ce
+  File "/mnt/scratch/workspace/eda_ecom/tools/canonical_eval.py", line 21, in <module>
+    import sacrebleu
+ModuleNotFoundError: No module named 'sacrebleu'
+[2026-12-01T04:28:28Z] SCORE FAIL nllb_b_sub427_1792 seed 2025 (attempt 3); sleep 120
+[2026-12-01T04:30:28Z] scoring done; failures=10
+Traceback (most recent call last):
+  File "<stdin>", line 28, in <module>
+  File "/usr/local/lib/python3.12/dist-packages/pandas/core/generic.py", line 6434, in __getattr__
+    return object.__getattribute__(self, name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'DataFrame' object has no attribute 'cell'
+[2026-12-01T04:30:28Z] === wait_and_score finished (failures=10) ===
