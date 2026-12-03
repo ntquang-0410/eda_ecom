@@ -1,0 +1,91 @@
+[07:10:44] leak-check product_id: 0 sản phẩm trùng train/eval
+[07:10:45] balanced: 500 steps, actual share {'1688_description': 0.25, '1688_title': 0.25, 'tiki_description': 0.25, 'tiki_title': 0.25}
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 10693.52it/s]
+/usr/local/lib/python3.12/dist-packages/transformers/modeling_utils.py:3204: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
+[07:12:17] balanced step 0/500 min=0.9
+[07:35:15] balanced step 25/500 min=23.9
+[08:01:00] balanced step 50/500 min=49.7
+[08:24:18] balanced step 75/500 min=73.0
+[08:47:02] checkpoint adapter_balanced_seed2024_ckpt step 100
+[08:48:00] balanced step 100/500 min=96.7
+[09:10:00] balanced step 125/500 min=118.7
+[09:33:30] balanced step 150/500 min=142.2
+[09:56:35] balanced step 175/500 min=165.2
+[10:18:29] checkpoint adapter_balanced_seed2024_ckpt step 200
+[10:19:21] balanced step 200/500 min=188.0
+[10:42:12] balanced step 225/500 min=210.9
+[11:05:57] balanced step 250/500 min=234.6
+[11:29:30] balanced step 275/500 min=258.2
+[11:52:01] checkpoint adapter_balanced_seed2024_ckpt step 300
+[11:53:07] balanced step 300/500 min=281.8
+[12:17:28] balanced step 325/500 min=306.1
+[12:40:36] balanced step 350/500 min=329.3
+[13:04:40] balanced step 375/500 min=353.3
+[13:25:47] checkpoint adapter_balanced_seed2024_ckpt step 400
+[13:26:53] balanced step 400/500 min=375.5
+[13:50:01] balanced step 425/500 min=398.7
+[14:14:42] balanced step 450/500 min=423.3
+[14:37:14] balanced step 475/500 min=445.9
+[14:48:51] checkpoint adapter_balanced_seed2024_ckpt step 500
+/usr/local/lib/python3.12/dist-packages/transformers/modeling_utils.py:3289: FutureWarning: `gradient_checkpointing_disable` is deprecated and will be removed in v6. Use `activation_checkpointing_disable` instead.
+  warnings.warn(
+[14:48:54] generate max_new=64 bucket=64 rows=1
+[14:48:58] generate max_new=64 bucket=128 rows=373
+[15:00:03] generate max_new=64 bucket=256 rows=7
+[15:00:32] generate max_new=256 bucket=64 rows=161
+[15:01:40] generate max_new=256 bucket=128 rows=140
+[15:05:39] generate max_new=256 bucket=256 rows=10
+[15:06:59] generate max_new=256 bucket=512 rows=5
+[15:08:55] generate max_new=256 bucket=1024 rows=4
+[15:09:55] generate max_new=768 bucket=256 rows=12
+[15:11:32] generate max_new=768 bucket=512 rows=73
+[15:41:38] generate max_new=768 bucket=1024 rows=64
+[16:20:00] generate max_new=768 bucket=1280 rows=8
+[16:24:22] done {'config': 'balanced', 'seed': 2024, 'steps': 500, 'tokens': 4000858, 'minutes': 553.0, 'actual_share': {'1688_description': 0.24997229399669, '1688_title': 0.2499566889303418, 'tiki_description': 0.25011264841109293, 'tiki_title': 0.24995836866187524}, 'exposure': {'1688_description': {'population_rows': 15157, 'draws': 2032, 'unique_rows': 1906, 'coverage_pct': 12.58, 'draws_per_row': 1.066}, '1688_title': {'population_rows': 14540, 'draws': 21422, 'unique_rows': 11205, 'coverage_pct': 77.06, 'draws_per_row': 1.912}, 'tiki_description': {'population_rows': 9113, 'draws': 1789, 'unique_rows': 1599, 'coverage_pct': 17.55, 'draws_per_row': 1.119}, 'tiki_title': {'population_rows': 10356, 'draws': 26764, 'unique_rows': 9553, 'coverage_pct': 92.25, 'draws_per_row': 2.802}}}
+[16:24:22] [
+  {
+    "config": "balanced",
+    "seed": 2024,
+    "steps": 500,
+    "tokens": 4000858,
+    "minutes": 553.0,
+    "actual_share": {
+      "1688_description": 0.24997229399669,
+      "1688_title": 0.2499566889303418,
+      "tiki_description": 0.25011264841109293,
+      "tiki_title": 0.24995836866187524
+    },
+    "exposure": {
+      "1688_description": {
+        "population_rows": 15157,
+        "draws": 2032,
+        "unique_rows": 1906,
+        "coverage_pct": 12.58,
+        "draws_per_row": 1.066
+      },
+      "1688_title": {
+        "population_rows": 14540,
+        "draws": 21422,
+        "unique_rows": 11205,
+        "coverage_pct": 77.06,
+        "draws_per_row": 1.912
+      },
+      "tiki_description": {
+        "population_rows": 9113,
+        "draws": 1789,
+        "unique_rows": 1599,
+        "coverage_pct": 17.55,
+        "draws_per_row": 1.119
+      },
+      "tiki_title": {
+        "population_rows": 10356,
+        "draws": 26764,
+        "unique_rows": 9553,
+        "coverage_pct": 92.25,
+        "draws_per_row": 2.802
+      }
+    }
+  }
+]

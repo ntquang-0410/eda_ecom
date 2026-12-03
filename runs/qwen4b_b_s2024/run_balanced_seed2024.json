@@ -1,0 +1,43 @@
+{
+  "config": "balanced",
+  "seed": 2024,
+  "steps": 500,
+  "tokens": 4000858,
+  "minutes": 553.0,
+  "actual_share": {
+    "1688_description": 0.24997229399669,
+    "1688_title": 0.2499566889303418,
+    "tiki_description": 0.25011264841109293,
+    "tiki_title": 0.24995836866187524
+  },
+  "exposure": {
+    "1688_description": {
+      "population_rows": 15157,
+      "draws": 2032,
+      "unique_rows": 1906,
+      "coverage_pct": 12.58,
+      "draws_per_row": 1.066
+    },
+    "1688_title": {
+      "population_rows": 14540,
+      "draws": 21422,
+      "unique_rows": 11205,
+      "coverage_pct": 77.06,
+      "draws_per_row": 1.912
+    },
+    "tiki_description": {
+      "population_rows": 9113,
+      "draws": 1789,
+      "unique_rows": 1599,
+      "coverage_pct": 17.55,
+      "draws_per_row": 1.119
+    },
+    "tiki_title": {
+      "population_rows": 10356,
+      "draws": 26764,
+      "unique_rows": 9553,
+      "coverage_pct": 92.25,
+      "draws_per_row": 2.802
+    }
+  }
+}

@@ -1,0 +1,1 @@
+[2026-12-01T20:26:37Z] ✅ Qwen A/B scoring hoàn tất. Qwen A: 0.7464 ± 0.0007 | Qwen B: 0.7301 ± 0.0008. NLLB A: 0.6123 ± 0.0010 | NLLB B: 0.5993 ± 0.0026. Δ(Qwen−NLLB) A: +0.1342, B: +0.1309. Đã push scores/hyps/adapters lên HF. Đọc QWEN_CAMPAIGN_SCORES.md để báo cáo.

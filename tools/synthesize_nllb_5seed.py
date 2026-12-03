@@ -231,6 +231,23 @@ def main() -> None:
         fig.suptitle("Learning curve — train vs dev (batch cố định, 64 dòng)")
         fig.tight_layout(); fig.savefig(FIG / "nllb_loss_curve.png", dpi=160); plt.close(fig)
 
+        # 3b) dev loss từng seed (5 đường A + 5 đường B)
+        fig, axes = plt.subplots(1, 2, figsize=(10, 4), sharey=True)
+        for ax, label, prefix in zip(axes, ("A", "B"), ("nllb_a_s", "nllb_b_s")):
+            for run in sorted(lc):
+                if not run.startswith(prefix):
+                    continue
+                ys = [lc[run].get(st, {}).get("dev") for st in steps]
+                if all(y is None for y in ys):
+                    continue
+                ax.plot(xs, [np.nan if y is None else y for y in ys],
+                        marker="o", lw=1, alpha=.45, label=run)
+            ax.set_title(f"NLLB {label} — dev loss từng seed")
+            ax.set_xlabel("step"); ax.grid(alpha=.25)
+            ax.legend(fontsize=6, ncol=2)
+        axes[0].set_ylabel("dev loss")
+        fig.tight_layout(); fig.savefig(FIG / "nllb_loss_curve_by_seed.png", dpi=160); plt.close(fig)
+
     # 4) delta theo stratum
     fig, ax = plt.subplots(figsize=(6.5, 3.8))
     names = list(stratum_delta)
@@ -324,7 +341,8 @@ def main() -> None:
                 mu, sd, n = lrows[label][i]
                 return "—" if np.isnan(mu) else (f"{mu:.4f}" if n == 1 else f"{mu:.4f} ± {sd:.4f}")
             md.append(f"| {st} | {cell('A_train')} | {cell('A_dev')} | {cell('B_train')} | {cell('B_dev')} |")
-        md += ["", "![loss](figures/nllb_loss_curve.png)", "",
+        md += ["", "![loss](figures/nllb_loss_curve.png)",
+               "![loss_by_seed](figures/nllb_loss_curve_by_seed.png)", "",
                "- Train loss giảm đều từ step 100 → 500; dev loss giảm theo và không có dấu hiệu "
                "tăng ngược (U-shape) → **không thấy overfit rõ rệt**.",
                "- Dev loss vẫn giảm/plateau ở cuối → model **chưa underfit nặng**; việc tăng thêm step "
@@ -341,6 +359,8 @@ def main() -> None:
            "## 7. Hình", "",
            "- ![comet](figures/nllb_comet_by_seed.png)",
            "- ![bootstrap](figures/nllb_bootstrap_delta.png)",
+           "- ![loss](figures/nllb_loss_curve.png)",
+           "- ![loss_by_seed](figures/nllb_loss_curve_by_seed.png)",
            "- ![stratum](figures/nllb_delta_by_stratum.png)", "",
            "## 8. Provenance", "",
            "- Repo: `ntquang0410/nllb-tiki-campaign-1792` (private)",

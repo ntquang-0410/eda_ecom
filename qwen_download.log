@@ -1,0 +1,2 @@
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files:  10%|█         | 1/10 [00:00<00:01,  6.45it/s]Fetching 10 files:  50%|█████     | 5/10 [00:00<00:00, 19.23it/s]Fetching 10 files:  70%|███████   | 7/10 [00:00<00:00, 14.66it/s]Fetching 10 files:  90%|█████████ | 9/10 [00:04<00:00,  1.34it/s]Fetching 10 files: 100%|██████████| 10/10 [00:05<00:00,  1.26it/s]Fetching 10 files: 100%|██████████| 10/10 [00:05<00:00,  1.83it/s]
+DONE /mnt/scratch/models/Qwen3-4B

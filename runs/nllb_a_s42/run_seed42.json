@@ -1,0 +1,11 @@
+{
+  "rows": 858,
+  "empty": 3,
+  "minutes": 536.4,
+  "steps": 500,
+  "start_step": 0,
+  "lr": 3e-05,
+  "max_seq": 1792,
+  "sample": "data/cleaned/nllb_samples/sample_A_train_natural_seed42.parquet",
+  "units": "data/cleaned/nllb_a_train.parquet"
+}

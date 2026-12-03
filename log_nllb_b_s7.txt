@@ -1,13 +1,0 @@
-[18:02:48] units 15494 | sample draws 52084 steps 500 | eval 858
-Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights:  39%|███▊      | 198/512 [00:00<00:00, 1725.58it/s]Loading weights:  72%|███████▏  | 371/512 [00:00<00:00, 816.61it/s] Loading weights:  99%|█████████▉| 506/512 [00:00<00:00, 944.92it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 767.44it/s]
-/usr/local/lib/python3.12/dist-packages/transformers/modeling_utils.py:3204: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
-  warnings.warn(
-/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
-[18:03:47] step 0/499 min=0.8 lr=3.00e-06
-[18:17:42] step 25/499 min=14.7 lr=2.98e-05
-[18:30:54] step 50/499 min=27.9 lr=2.92e-05
-[18:44:06] step 75/499 min=41.1 lr=2.83e-05
-[18:56:24] save adapter_ckpt step 100 md5=e0e57e2c36c4cc40e5683846a3ab26ee
-[18:56:26] HF push ntquang0410/nllb-tiki-campaign-1792:nllb_b_s7/step100
-[18:56:57] step 100/499 min=54.0 lr=2.71e-05
-[19:10:18] step 125/499 min=67.3 lr=2.55e-05

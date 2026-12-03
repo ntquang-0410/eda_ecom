@@ -1,0 +1,13 @@
+{
+  "source": "trained_in_run",
+  "final_adapter": "runs/nllb_b_s2024/adapter_final",
+  "step": 500,
+  "adapter_md5": "c1afd1bc38138cae946efc3b59943e9a",
+  "base_model": "facebook/nllb-200-distilled-600M",
+  "units": "data/cleaned/nllb_b_subsample_train_4.27M.parquet",
+  "sample": "data/cleaned/nllb_samples/sample_B_train_sub_balanced_seed2024.parquet",
+  "max_seq": 1792,
+  "eval_max_seq": 1792,
+  "config_label": "nllb_b_sub427",
+  "seed": 2024
+}
