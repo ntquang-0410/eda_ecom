@@ -51,6 +51,18 @@ while true; do
     alerts+=("auto-resume A100 không chạy")
   fi
 
+  # Quota / session-limit alerts từ auto-resume (chỉ dòng mới)
+  if [ -f auto_resume_a100.log ]; then
+    cur=$(wc -l < auto_resume_a100.log)
+    last=$(cat watchdog_quota_cursor 2>/dev/null || echo 0)
+    if [ "$cur" -gt "$last" ]; then
+      hit=$(tail -n "+$((last + 1))" auto_resume_a100.log 2>/dev/null \
+        | grep -iE 'QUOTA_ALERT|session limit|compute units|balance thấp|limit reached|exhaust' | tail -1)
+      [ -n "$hit" ] && alerts+=("QUOTA/SESSION LIMIT: $hit")
+      echo "$cur" > watchdog_quota_cursor
+    fi
+  fi
+
   # Milestones
   snum=$(echo "${step:-}" | grep -oE 'step [0-9]+' | grep -oE '[0-9]+' | head -1)
   if [ "${snum:-0}" -ge 500 ] && ! grep -q '^step500$' watchdog_milestones 2>/dev/null; then

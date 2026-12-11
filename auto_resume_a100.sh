@@ -85,11 +85,15 @@ launch_train() {
 }
 
 download_ckpt() {
-  local step="$1"
+  local step="$1" path="/content/zhvi/hf/$RUN/step$step"
   say "download HF checkpoint step$step"
   rsh "HF_TOKEN=\$(sed -n 's/^HF_TOKEN[[:space:]]*=[[:space:]]*//p' /content/zhvi/.env | tr -d '\r' | xargs) \
-    python3 -c \"import os;from huggingface_hub import snapshot_download;snapshot_download('$HF_REPO',repo_type='model',local_dir='/content/zhvi/hf',allow_patterns=['$RUN/step$step/*'],token=os.environ['HF_TOKEN'])\"" || return 1
-  echo "/content/zhvi/hf/$RUN/step$step"
+    python3 -c \"import os;from huggingface_hub import snapshot_download;snapshot_download('$HF_REPO',repo_type='model',local_dir='/content/zhvi/hf',allow_patterns=['$RUN/step$step/*'],token=os.environ['HF_TOKEN'])\"" || { say "download step$step FAILED"; return 1; }
+  if rsh "test -s '$path/adapter_model.safetensors'"; then
+    echo "$path"; return 0
+  fi
+  say "checkpoint step$step thiếu adapter_model.safetensors -> không resume"
+  return 1
 }
 
 recover_session() {
@@ -112,10 +116,25 @@ recover_session() {
   say "RECOVERY: recreate A100 session (trainer=$st)"
   ssh -O exit -o ControlPath="$CTRL" colab_a100 >/dev/null 2>&1 || true
   rm -f "$CTRL"
+  local bal
+  bal=$(timeout 40 colab usage 2>/dev/null | sed -n 's/.*Current balance:[[:space:]]*\([0-9.]*\).*/\1/p' | head -1)
+  say "Colab balance=${bal:-unknown} CU"
+  if [ -n "${bal:-}" ] && awk "BEGIN{exit !($bal < 20)}"; then
+    say "QUOTA_ALERT: balance thấp (${bal} CU) — tạm dừng tạo session 30 phút"
+    sleep 1800
+    return 1
+  fi
   timeout 120 colab stop -s colab_a100 >/dev/null 2>&1 || true
   sleep 5
-  if ! timeout 420 colab new -s colab_a100 --gpu A100 >>"$LOG" 2>&1; then
-    say "colab new FAILED"; return 1
+  timeout 420 colab new -s colab_a100 --gpu A100 > /tmp/colab_new.out 2>&1
+  local newrc=$?
+  cat /tmp/colab_new.out >>"$LOG"
+  if [ "$newrc" -ne 0 ]; then
+    if grep -qiE 'quota|session limit|compute unit|balance|assignment|limit reached|resource|exhaust' /tmp/colab_new.out; then
+      say "QUOTA_ALERT: colab new bị giới hạn/quota — xem /tmp/colab_new.out; nghỉ 30 phút"
+      sleep 1800
+    fi
+    say "colab new FAILED (rc=$newrc)"; return 1
   fi
   start_master
   wait_ssh || { say "SSH không lên sau recreate"; return 1; }
@@ -137,6 +156,20 @@ recover_session() {
 }
 
 say "auto-resume start pid=$$"
+
+eval_done() { rsh 'test -f /content/zhvi/runs/zhvi_eval/score_report.json' >/dev/null 2>&1; }
+eval_running() { rsh 'pgrep -f eval_zh_vi_campaign.sh >/dev/null 2>&1' >/dev/null 2>&1; }
+pull_eval() {
+  mkdir -p reports/zhvi_eval
+  scp -F /root/colab-bundle/config -o BatchMode=yes -o ClearAllForwardings=yes \
+      -o ControlPath="$CTRL" -o ProxyCommand=none -r \
+      colab_a100:/content/zhvi/runs/zhvi_eval/. reports/zhvi_eval/ 2>/dev/null || true
+}
+run_eval() {
+  say "launch eval zh->vi (A100)"
+  rsh 'cd /content/zhvi && nohup bash eval_zh_vi_campaign.sh > eval_launch.log 2>&1 & echo EVAL=$!'
+}
+
 fails=0
 while true; do
   if ! ssh -O check -o ControlPath="$CTRL" colab_a100 >/dev/null 2>&1; then
@@ -148,18 +181,28 @@ while true; do
     fails=$((fails + 1))
     say "SSH fail #$fails"
     if [ "$fails" -ge 3 ]; then
-      recover_session || say "recover failed, thử lại sau"
-      fails=0
+      if recover_session; then
+        fails=0; sleep 30
+      else
+        say "recover failed -> nghỉ 10 phút"; fails=0; sleep 600
+      fi
+      continue
     fi
     sleep 60
     continue
   fi
   fails=0
-  echo "$out" | grep -q DONE && { say "adapter final đã có -> stop auto-resume"; break; }
+  if echo "$out" | grep -q DONE; then
+    if eval_done; then pull_eval; say "eval xong -> stop auto-resume"; break; fi
+    if eval_running; then say "train DONE, eval đang chạy"; sleep 120; continue; fi
+    run_eval; sleep 120; continue
+  fi
   if echo "$out" | grep -q RUNNING; then
     step=$(echo "$out" | sed -n '2p')
-    say "RUNNING $step"
-    # nếu checkpoint đã đạt đích nhưng trainer vẫn chạy nốt eval thì cứ để chạy
+    if [ "$step" != "${last_step_log:-}" ]; then
+      say "RUNNING $step"
+      last_step_log="$step"
+    fi
     sleep 120
     continue
   fi
@@ -167,7 +210,9 @@ while true; do
   n=$(latest_step)
   say "trainer STOPPED; latest HF step=$n"
   if [ "${n:-0}" -ge "$TARGET_STEPS" ]; then
-    say "đạt $TARGET_STEPS step -> stop"; break
+    if eval_done; then pull_eval; say "đạt $TARGET_STEPS step + eval xong -> stop"; break; fi
+    if eval_running; then say "đạt $TARGET_STEPS step, eval đang chạy"; sleep 120; continue; fi
+    run_eval; sleep 120; continue
   fi
   adapter=""
   if [ "${n:-0}" -gt 0 ]; then
