@@ -17,7 +17,7 @@
 - **Mô hình:** Qwen3-4B + LoRA, train zh→vi trên `Master_train_zh_vi` (142.845 dòng, ~8,15M token).
 - **Kết quả tập gốc (231 dòng, reference người):** COMET-da = **TBD**.
 - **Kết quả Siêu Eval (231 dòng, reference Qwen3.8-27B):** COMET-da = **TBD**.
-- **Data Enrichment:** H1 5.000 dòng → **TBD** dòng `score ≥ 4` → back-translate Việt→Trung → `Master_train_vi_zh_v2` (**TBD** dòng).
+- **Data Enrichment:** H1 5.000 dòng → **1.857** dòng `score ≥ 4` (37,14%) → back-translate Việt→Trung **1.857/1.857** thành công → `Master_train_vi_zh_v2` (**105.738** dòng, ~**4,370M** token).
 - **Kết luận chính:** `TBD` (điền sau khi có đủ 3 khối số liệu).
 
 ---
@@ -113,8 +113,9 @@ Câu hỏi nghiên cứu:
 | Model chấm | Qwen3.8-27B, `enable_thinking=False` |
 | Rate | ~2,1 s/request/account |
 | Checkpoint | mỗi 500 dòng |
-| **Tỷ lệ `score ≥ 4`** | **TBD** |
-| Phân bố điểm 1–5 | TBD |
+| **Tỷ lệ `score ≥ 4`** | **37,14%** → **1.857 câu** |
+| Phân bố điểm 1–5 | 1: 2.239 · 2: 729 · 3: 175 · 4: 1.084 · 5: 773 |
+| Thời gian chấm | 105 phút, 0 lỗi, latency 1,37 s |
 
 ### 5.2 Back-translate
 
@@ -123,7 +124,7 @@ Câu hỏi nghiên cứu:
 | Đầu vào | các dòng H1 `score ≥ 4` (tối đa 2.000) |
 | Model | DeepSeek-V4-Flash |
 | Prompt | Việt→Trung, giữ văn phong mô tả sản phẩm TMĐT |
-| Thành công | **TBD / TBD** |
+| Thành công | **1.857 / 1.857** (100%) |
 | File | `data/cleaned/H1_vi_zh_augmented.parquet` |
 
 ### 5.3 Gộp Master vi→zh v2
@@ -131,10 +132,15 @@ Câu hỏi nghiên cứu:
 | Thành phần | Giá trị |
 |---|---|
 | A_train gốc | 103.883 dòng (đảo cột zh→vi thành vi→zh) |
-| H1 augmented | **TBD** dòng |
-| Tổng sau dedup | **TBD** dòng |
-| Token xấp xỉ | **TBD M** |
+| H1 augmented | **1.857** dòng → **1.855** sau dedup với A |
+| Tổng sau dedup | **105.738** dòng |
+| Token xấp xỉ | **4,370M** |
 | File | `data/cleaned/Master_train_vi_zh_v2.parquet` |
+
+Kiểm tra chất lượng nhanh:
+- `H1_aug`: tỷ lệ ký tự CJK ở `source` = 0,0001 (thuần Việt), ở `target` = 0,648 (Trung) → đúng chiều vi→zh.
+- `A`: CJK `source` = 0,013, `target` = 0,580 → đúng chiều, còn vài ký tự Trung trong số liệu/thuật ngữ.
+- Không có cặp `(source, target)` trùng lặp sau dedup.
 
 ### 5.4 Vì sao đây là "chất lượng cao"?
 

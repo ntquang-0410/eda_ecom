@@ -14,3 +14,5 @@
 [2026-12-11T22:29:34Z] alerts=0 
 [2026-12-11T22:39:34Z] alerts=0 
 [2026-12-11T22:49:34Z] alerts=0 
+[2026-12-11T22:59:34Z] alerts=1 MILESTONE: back-translate H1 xong -> H1_vi_zh_augmented.parquet
+⚠️ Watchdog A100/API 2026-12-11T22:59:34Z: MILESTONE: back-translate H1 xong -> H1_vi_zh_augmented.parquet; 
