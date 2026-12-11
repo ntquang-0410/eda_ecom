@@ -28,3 +28,13 @@
 [22:35:34] TNA: 500/928
 [22:39:05] NTQ: 600/929
 [22:39:06] TNA: 600/928
+[22:42:34] NTQ: 700/929
+[22:42:39] TNA: 700/928
+[22:46:12] NTQ: 800/929
+[22:46:16] TNA: 800/928
+[22:49:42] NTQ: 900/929
+[22:49:47] TNA: 900/928
+[22:50:44] NTQ: done 929
+[22:50:45] TNA: done 928
+[22:50:46] back-translate: 1857/1857 thành công -> /content/eda_ecom/data/cleaned/H1_vi_zh_augmented.parquet
+[22:50:49] stats {'h1_scored': 5000, 'h1_score_ge4': 1857, 'backtranslated': 1857, 'success': 1857, 'master_rows': 105738, 'master_by_source': {'A': 103883, 'H1_aug': 1855}, 'master_tokens_million': 4.37}
