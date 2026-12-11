@@ -6,3 +6,10 @@
 [20:36:33] NTQ: 200/2500
 [20:37:38] TNA: 200/2500
 [20:41:08] NTQ: 300/2500
+[20:42:02] TNA: 300/2500
+[20:44:43] NTQ: 400/2500
+[20:45:41] TNA: 400/2500
+[20:48:29] NTQ: checkpoint 500/2500 -> H1_score_checkpoint_ntq.parquet
+[20:48:29] NTQ: 500/2500
+[20:49:36] TNA: checkpoint 500/2500 -> H1_score_checkpoint_tna.parquet
+[20:49:36] TNA: 500/2500
