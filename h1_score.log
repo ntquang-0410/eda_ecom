@@ -44,3 +44,10 @@
 [21:43:13] NTQ: 1800/2500
 [21:44:48] TNA: 1800/2500
 [21:46:59] NTQ: 1900/2500
+[21:48:18] TNA: 1900/2500
+[21:51:03] NTQ: checkpoint 2000/2500 -> H1_score_checkpoint_ntq.parquet
+[21:51:03] NTQ: 2000/2500
+[21:52:25] TNA: checkpoint 2000/2500 -> H1_score_checkpoint_tna.parquet
+[21:52:25] TNA: 2000/2500
+[21:54:39] NTQ: 2100/2500
+[21:56:16] TNA: 2100/2500
