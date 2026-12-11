@@ -40,12 +40,26 @@ while true; do
       [ "$age" -gt 2400 ] && alerts+=("A100 log không cập nhật ${age}s ($step)")
     fi
   fi
-  # API backtranslate (nếu đã start)
-  if pgrep -f 'api_backtranslate_h1\.py' >/dev/null 2>&1; then
-    : # đang chạy
-  elif [ -f data/cleaned/H1_scored_5000.parquet ] && [ ! -f data/cleaned/H1_backtranslated_zh.parquet ]; then
-    # không báo nếu chưa từng start; tránh false alarm
-    :
+  # API backtranslate
+  if ! pgrep -f 'api_backtranslate_h1\.py' >/dev/null 2>&1; then
+    if [ -f data/cleaned/H1_scored_5000.parquet ] && [ ! -f data/cleaned/H1_vi_zh_augmented.parquet ]; then
+      alerts+=("back-translate không chạy dù H1 đã chấm xong")
+    fi
+  fi
+  # Auto-resume A100
+  if ! pgrep -f 'auto_resume_a100\.sh' >/dev/null 2>&1 && ! pgrep -f 'auto_resume_a100' >/dev/null 2>&1; then
+    alerts+=("auto-resume A100 không chạy")
+  fi
+
+  # Milestones
+  snum=$(echo "${step:-}" | grep -oE 'step [0-9]+' | grep -oE '[0-9]+' | head -1)
+  if [ "${snum:-0}" -ge 500 ] && ! grep -q '^step500$' watchdog_milestones 2>/dev/null; then
+    alerts+=("MILESTONE: A100 đã đạt step ${snum} (${step})")
+    echo step500 >> watchdog_milestones
+  fi
+  if [ -f data/cleaned/H1_vi_zh_augmented.parquet ] && ! grep -q '^backtrans$' watchdog_milestones 2>/dev/null; then
+    alerts+=("MILESTONE: back-translate H1 xong -> H1_vi_zh_augmented.parquet")
+    echo backtrans >> watchdog_milestones
   fi
 
   say "alerts=${#alerts[@]} ${alerts[*]:-}"
