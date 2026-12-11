@@ -51,6 +51,7 @@ def translate_one(client: OpenAI, model: str, source: str, max_tokens: int) -> d
                 messages=[{"role": "user", "content": prompt}],
                 temperature=0.2,
                 max_tokens=max_tokens,
+                extra_body={"chat_template_kwargs": {"enable_thinking": False}},
             )
             text = (r.choices[0].message.content or "").strip()
             if not text:
@@ -97,7 +98,7 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--eval", default=str(ROOT / "data/cleaned/eval_1688_zh_vi.parquet"))
     ap.add_argument("--out", default=str(ROOT / "data/cleaned/eval_1688_super_vi.parquet"))
-    ap.add_argument("--model", default=env_value("AMD_MODEL", "DeepSeek-V4.1-Flash"))
+    ap.add_argument("--model", default=env_value("AMD_MODEL", "Qwen3.8-27B"))
     ap.add_argument("--min-interval", type=float, default=2.1)
     ap.add_argument("--max-tokens", type=int, default=2048)
     args = ap.parse_args()
