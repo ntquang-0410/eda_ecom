@@ -56,3 +56,11 @@
 [22:03:06] NTQ: 2300/2500
 [22:05:23] TNA: 2300/2500
 [22:07:41] NTQ: 2400/2500
+[22:09:29] TNA: 2400/2500
+[22:11:38] NTQ: checkpoint 2500/2500 -> H1_score_checkpoint_ntq.parquet
+[22:11:38] NTQ: 2500/2500
+[22:11:38] NTQ: done 2500/2500
+[22:13:35] TNA: checkpoint 2500/2500 -> H1_score_checkpoint_tna.parquet
+[22:13:35] TNA: 2500/2500
+[22:13:35] TNA: done 2500/2500
+[22:13:35] DONE {'rows': 5000, 'scored': 5000, 'fail': 0, 'pct_score_ge4': 37.14, 'score_distribution': {1: 2239, 2: 729, 3: 175, 4: 1084, 5: 773}, 'by_account': {'NTQ': 2500, 'TNA': 2500}, 'latency_mean_s': 1.37, 'elapsed_min': 105.08}
