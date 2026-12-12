@@ -1,0 +1,28 @@
+{
+  "standard": {
+    "rows": 231,
+    "comet_da": 0.8238,
+    "empty_hyp": 0,
+    "by_pair_type": {
+      "attribute": 0.8241,
+      "description": 0.8744,
+      "title": 0.7982
+    },
+    "pct_ge_0_8": 69.7,
+    "ref_len": 293.5,
+    "hyp_len": 284.0
+  },
+  "super": {
+    "rows": 231,
+    "comet_da": 0.812,
+    "empty_hyp": 0,
+    "by_pair_type": {
+      "attribute": 0.8241,
+      "description": 0.8825,
+      "title": 0.7639
+    },
+    "pct_ge_0_8": 60.61,
+    "ref_len": 318.7,
+    "hyp_len": 284.0
+  }
+}
