@@ -1,0 +1,41 @@
+{
+  "saved_at": "2026-12-12T18:10:00Z",
+  "public_url": "https://sensitivity-result-uniprotkb-mind.trycloudflare.com",
+  "ports": {
+    "proxy": 8000,
+    "vllm": 8001
+  },
+  "pids": {
+    "vllm": 18064,
+    "proxy": 22940,
+    "cloudflared": 3424
+  },
+  "model": {
+    "base_model": "Qwen/Qwen3-4B",
+    "base_path": "/content/vllm/models/Qwen3-4B",
+    "lora_name": "zh-vi",
+    "adapter_path": "/content/vllm/adapters/adapter_natural_seed42",
+    "adapter_hf": "ntquang0410/qwen4b-zh-vi-campaign/qwen4b_zhvi_s42/adapter_final"
+  },
+  "vllm_args": {
+    "enable_lora": true,
+    "max_lora_rank": 16,
+    "max_model_len": 2048,
+    "gpu_memory_utilization": 0.85,
+    "default_chat_template_kwargs": {
+      "enable_thinking": false
+    },
+    "port": 8001
+  },
+  "proxy": {
+    "tag_protection": true,
+    "chunk_size": 3,
+    "retry_single_on_parse_fail": true,
+    "repetition_penalty": 1.05
+  },
+  "eval": {
+    "standard_comet_da": 0.8238,
+    "super_comet_da": 0.812,
+    "empty_hyp": 0
+  }
+}
