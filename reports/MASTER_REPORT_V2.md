@@ -15,10 +15,10 @@
 ## 0. TL;DR
 
 - **Mô hình:** Qwen3-4B + LoRA, train zh→vi trên `Master_train_zh_vi` (142.845 dòng, ~8,15M token).
-- **Kết quả tập gốc (231 dòng, reference người):** COMET-da = **TBD**.
-- **Kết quả Siêu Eval (231 dòng, reference Qwen3.8-27B):** COMET-da = **TBD**.
+- **Kết quả tập gốc (231 dòng, reference người):** COMET-da = **0.6751**.
+- **Kết quả Siêu Eval (231 dòng, reference Qwen3.8-27B):** COMET-da = **0.6583**.
 - **Data Enrichment:** H1 5.000 dòng → **1.857** dòng `score ≥ 4` (37,14%) → back-translate Việt→Trung **1.857/1.857** thành công → `Master_train_vi_zh_v2` (**105.738** dòng, ~**4,370M** token).
-- **Kết luận chính:** `TBD` (điền sau khi có đủ 3 khối số liệu).
+- **Kết luận chính:** Siêu Eval **khắt khe hơn** tập gốc (-0,0168), chủ yếu do title (-0,0360); description gần như tương đương. Title là điểm yếu nhất của mô hình.
 
 ---
 
@@ -67,20 +67,23 @@ Câu hỏi nghiên cứu:
 
 | Tập eval | Số dòng | Reference | COMET-da | Hyp rỗng |
 |---|---:|---|---:|---:|
-| `eval_1688_zh_vi` (gốc) | 231 | Người | **TBD** | TBD |
-| `eval_1688_super_vi` (Siêu Eval) | 231 | Qwen3.8-27B | **TBD** | TBD |
+| `eval_1688_zh_vi` (gốc) | 231 | Người | **0.6751** | 2 |
+| `eval_1688_super_vi` (Siêu Eval) | 231 | Qwen3.8-27B | **0.6583** | 2 |
 
 ### 3.2 Theo `pair_type`
 
 | Tập | attribute | title | description |
 |---|---:|---:|---:|
-| Gốc | TBD | TBD | TBD |
-| Siêu Eval | TBD | TBD | TBD |
+| Gốc | 0.7067 | 0.6158 | 0.7263 |
+| Siêu Eval | 0.6979 | 0.5798 | 0.7310 |
 
 ### 3.3 Nhận xét định tính
 
-- `TBD`: ví dụ 3–5 câu dịch tốt, 2–3 lỗi điển hình (số liệu, đơn vị, thuật ngữ TMĐT).
-- So sánh độ dài hyp/reference, mức độ giữ nguyên số/đơn vị.
+- Mỗi tập có **2/231 câu hypothesis rỗng** (COMET-da 0,24–0,34), kéo nhẹ điểm trung bình.
+- **Title là stratum yếu nhất**: 0,6158 (gốc) và 0,5798 (Siêu Eval) — output title thường ngắn, dễ mất thông tin.
+- **Description mạnh nhất**: 0,7263 (gốc) và 0,7310 (Siêu Eval) — câu dài, ngữ cảnh rõ hơn.
+- **Attribute ổn định**: 0,7067 → 0,6979.
+- Chưa thực hiện audit định tính từng câu; các nhận xét trên dựa trên COMET-da và phân bố `pair_type`.
 
 ---
 
@@ -88,16 +91,20 @@ Câu hỏi nghiên cứu:
 
 | Chỉ số | Tập gốc | Siêu Eval | Chênh lệch |
 |---|---:|---:|---:|
-| COMET-da trung bình | TBD | TBD | **TBD** |
-| Tỷ lệ câu COMET-da ≥ 0,8 | TBD | TBD | TBD |
-| Độ dài reference trung bình | TBD | TBD | TBD |
+| COMET-da trung bình | 0.6751 | 0.6583 | **-0.0168** |
+| Tỷ lệ câu COMET-da ≥ 0,8 | 40,26% | 34,63% | -5,63 điểm % |
+| Độ dài reference trung bình | 293,5 | 318,7 | +25,2 ký tự |
 
-**Diễn giải dự kiến:**
+**Diễn giải:**
 
-- Nếu Siêu Eval **cao hơn** tập gốc: reference LLM mạnh có xu hướng "trơn" hơn, có thể
-  dễ đạt COMET hơn; cần đọc định tính để tránh kết luận vội.
-- Nếu Siêu Eval **thấp hơn**: reference LLM khắt khe hơn hoặc khác văn phong.
-- Khuyến nghị: dùng tập gốc làm **metric xếp hạng chính**, Siêu Eval làm **chẩn đoán độ bền**.
+- **Siêu Eval khắt khe hơn tập gốc**, không phải dễ hơn: COMET-da thấp hơn **0,0168**.
+- Chênh lệch theo `pair_type`:
+  - **title**: 0,6158 → 0,5798 (**-0,0360**) — giảm mạnh nhất.
+  - **attribute**: 0,7067 → 0,6979 (**-0,0088**).
+  - **description**: 0,7263 → 0,7310 (**+0,0047**) — gần như tương đương, hơi nhích lên.
+- Reference của Siêu Eval dài hơn **+25,2 ký tự** (318,7 vs 293,5), có thể chi tiết hơn và đòi hỏi bản dịch đầy đủ hơn.
+- Tỷ lệ câu đạt ≥ 0,8 giảm từ **40,26% → 34,63%**, xác nhận Siêu Eval là phép thử khó hơn.
+- **Khuyến nghị:** dùng tập gốc làm **metric xếp hạng chính** (reference người); Siêu Eval làm **chẩn đoán độ bền** và kiểm tra mức độ đầy đủ thông tin.
 
 ---
 
@@ -195,7 +202,11 @@ Kiểm tra chất lượng nhanh:
 
 ### Kết luận
 
-- `TBD` — điền sau khi có COMET-da 2 tập + H1/back-translate.
+- Qwen3-4B + LoRA zh→vi hoàn thành **1.500 step**; COMET-da đạt **0.6751** trên reference người và **0.6583** trên Siêu Eval.
+- **Siêu Eval khắt khe hơn** tập gốc **0,0168**, tập trung ở title (-0,0360); description gần như tương đương (+0,0047).
+- **Title là stratum yếu nhất** (0,6158 / 0,5798); mỗi tập có **2/231 câu rỗng**.
+- **Data Enrichment thành công**: 1.857 câu H1 `score ≥ 4` → back-translate 100% → `Master_train_vi_zh_v2` 105.738 dòng, sẵn sàng làm hậu phương vi→zh.
+- Chất lượng tổng thể ở mức khá cho một mô hình 4B train 1.500 step; còn dư địa cải thiện ở title và các câu output rỗng/ngắn.
 
 ### Next steps
 

@@ -84,3 +84,5 @@
 [2026-12-12T10:11:47Z] launch eval zh->vi (A100)
 [2026-12-12T10:13:47Z] launch eval zh->vi (A100)
 [2026-12-12T10:18:51Z] launch eval zh->vi (A100)
+[2026-12-12T10:57:49Z] eval xong -> stop auto-resume
+[2026-12-12T10:57:49Z] auto-resume end
