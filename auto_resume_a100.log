@@ -81,3 +81,6 @@
 [2026-12-12T09:53:45Z] RUNNING [09:53:03] natural step 1425/1500 min=499.5
 [2026-12-12T10:05:45Z] RUNNING [10:05:02] natural step 1450/1500 min=511.5
 [2026-12-12T10:09:46Z] launch eval zh->vi (A100)
+[2026-12-12T10:11:47Z] launch eval zh->vi (A100)
+[2026-12-12T10:13:47Z] launch eval zh->vi (A100)
+[2026-12-12T10:18:51Z] launch eval zh->vi (A100)

@@ -66,17 +66,16 @@ export HF_TOKEN="${HF_TOKEN:-$(sed -n 's/^HF_TOKEN[[:space:]]*=[[:space:]]*//p' 
 export PYTHONPATH="$WORKDIR/tools:${PYTHONPATH:-}"
 
 PY=python3
-if ! $PY -c 'import comet' >/dev/null 2>&1; then
-  VENV="${VENV:-$WORKDIR/venv_comet}"
-  if [ ! -x "$VENV/bin/python" ]; then
-    log "tạo venv COMET tại $VENV"
-    python3 -m venv "$VENV" && "$VENV/bin/pip" -q install --upgrade pip
-  fi
-  log "cài comet + deps (có thể mất 5-10 phút)"
-  "$VENV/bin/pip" -q install "comet==2.2.7" sacrebleu pandas pyarrow openai peft transformers accelerate \
-    2>&1 | tail -5
-  PY="$VENV/bin/python"
+if ! USE_TF=0 USE_FLAX=0 $PY -c 'import comet' >/dev/null 2>&1; then
+  log "cài comet vào system python (có thể mất 3-5 phút)"
+  $PY -m pip install -q "unbabel-comet==2.2.7" || { log "pip install comet FAILED"; exit 1; }
 fi
+
+log "chờ trainer kết thúc để tránh tranh GPU..."
+while pgrep -f '[t]rain_weight_quota_gpu.py' >/dev/null 2>&1; do
+  sleep 30
+done
+log "trainer đã dừng, bắt đầu eval"
 
 $PY "$WORKDIR/tools/eval_zh_vi_campaign.py" \
   --ckpt "$CKPT" --model "$MODEL" --out-dir "$OUT_DIR" \
