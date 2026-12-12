@@ -110,11 +110,11 @@ launch_train() {
   local init=""
   [ -n "$adapter" ] && init="--init-adapter $adapter"
   say "launch train start_step=$start adapter=${adapter:-fresh}"
-  rsh "cd /content/zhvi && PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True nohup python3 tools/train_weight_quota_gpu.py \
+  rsh "cd /content/zhvi && PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True setsid nohup python3 tools/train_weight_quota_gpu.py \
     --model /content/zhvi/Qwen3-4B --dataset M --data-root data/zhvi_root --configs natural \
     --seed 42 --tokens 12000000 --steps $TARGET_STEPS --max-seq 1536 --eval-max-seq 1536 \
     --micro-batch 4 --save-every 50 --upload-script upload_qwen_zhvi_ckpt.sh \
-    $init --start-step $start --out runs/$RUN > train.log 2>&1 & echo LAUNCHED=\$!"
+    $init --start-step $start --out runs/$RUN > train.log 2>&1 < /dev/null & echo LAUNCHED=\$!"
 }
 
 download_ckpt() {
