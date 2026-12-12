@@ -1,0 +1,12 @@
+{
+  "h1_scored": 5000,
+  "h1_score_ge4": 1857,
+  "backtranslated": 1857,
+  "success": 1857,
+  "master_rows": 105738,
+  "master_by_source": {
+    "A": 103883,
+    "H1_aug": 1855
+  },
+  "master_tokens_million": 4.37
+}

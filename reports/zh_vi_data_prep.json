@@ -1,0 +1,131 @@
+{
+  "A_train_zh_vi": {
+    "rows": 103883,
+    "source_chars": {
+      "min": 1,
+      "p25": 5.0,
+      "median": 13.0,
+      "p75": 30.0,
+      "p95": 121.0,
+      "max": 4775,
+      "mean": 36.9
+    },
+    "target_chars": {
+      "min": 1,
+      "p25": 10.0,
+      "median": 27.0,
+      "p75": 85.0,
+      "p95": 272.0,
+      "max": 11611,
+      "mean": 85.67
+    },
+    "tokens_est_million": 4.287,
+    "tokens_est_median": 15.1389,
+    "by_data_source": {
+      "A": 103883
+    },
+    "by_group": {
+      "1688_attribute": 66501,
+      "1688_title": 14540,
+      "tiki_attribute": 12486,
+      "tiki_title": 10356
+    },
+    "by_pair_type": {
+      "attribute": 78987,
+      "title": 24896
+    }
+  },
+  "B_train_zh_vi": {
+    "rows": 15494,
+    "source_chars": {
+      "min": 2,
+      "p25": 30.0,
+      "median": 68.0,
+      "p75": 392.75,
+      "p95": 817.0,
+      "max": 1792,
+      "mean": 241.36
+    },
+    "target_chars": {
+      "min": 6,
+      "p25": 87.0,
+      "median": 144.0,
+      "p75": 989.75,
+      "p95": 1967.3499999999985,
+      "max": 5617,
+      "mean": 600.37
+    },
+    "tokens_est_million": 4.349,
+    "tokens_est_median": 73.36805,
+    "by_data_source": {
+      "B": 15494
+    },
+    "by_group": {
+      "1688_description": 4792,
+      "1688_title": 4535,
+      "tiki_title": 3315,
+      "tiki_description": 2852
+    },
+    "by_pair_type": {
+      "title": 7850,
+      "description": 7644
+    }
+  },
+  "H1_clean_zh_vi": {
+    "raw_rows": 394662,
+    "after_dedup": 57877,
+    "after_len10": 39423,
+    "eval_product_rows_removed": 461,
+    "eval_products_removed": 149,
+    "final_rows": 38962,
+    "unique_products": 14638,
+    "unique_pairs": 38962,
+    "eff_tokens_million": 3.86
+  },
+  "Master_train_zh_vi": {
+    "rows": 142845,
+    "source_chars": {
+      "min": 1,
+      "p25": 7.0,
+      "median": 15.0,
+      "p75": 31.0,
+      "p95": 170.0,
+      "max": 5115,
+      "mean": 42.75
+    },
+    "target_chars": {
+      "min": 1,
+      "p25": 14.0,
+      "median": 36.0,
+      "p75": 88.0,
+      "p95": 380.0,
+      "max": 13834,
+      "mean": 100.44
+    },
+    "tokens_est_million": 8.148,
+    "tokens_est_median": 22.7083,
+    "by_data_source": {
+      "A": 103883,
+      "H1": 38962
+    },
+    "by_group": {
+      "1688_attribute": 66501,
+      "1688_description": 38962,
+      "1688_title": 14540,
+      "tiki_attribute": 12486,
+      "tiki_title": 10356
+    },
+    "by_pair_type": {
+      "attribute": 78987,
+      "description": 38962,
+      "title": 24896
+    },
+    "cross_set_duplicates_removed": 0
+  },
+  "files": {
+    "A": "data/cleaned/A_train_zh_vi.parquet",
+    "B": "data/cleaned/B_train_zh_vi.parquet",
+    "H1": "data/cleaned/H1_clean_zh_vi.parquet",
+    "Master": "data/cleaned/Master_train_zh_vi.parquet"
+  }
+}

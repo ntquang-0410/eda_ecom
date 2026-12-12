@@ -1,0 +1,19 @@
+{
+  "rows": 5000,
+  "scored": 5000,
+  "fail": 0,
+  "pct_score_ge4": 37.14,
+  "score_distribution": {
+    "1": 2239,
+    "2": 729,
+    "3": 175,
+    "4": 1084,
+    "5": 773
+  },
+  "by_account": {
+    "NTQ": 2500,
+    "TNA": 2500
+  },
+  "latency_mean_s": 1.37,
+  "elapsed_min": 105.08
+}

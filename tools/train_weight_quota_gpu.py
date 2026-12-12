@@ -125,6 +125,16 @@ def train_one(args, config_name: str, config: dict | None, seed: int,
     if args.start_step:
         for _ in range(args.start_step):
             scheduler.step()
+
+    # Pre-tokenize một lần: tránh tokenize lại mỗi step (CPU bottleneck trên A100).
+    log("pre-tokenizing rows...")
+    encoded = []
+    for i in range(len(train)):
+        encoded.append(encode_row(tokenizer, train.iloc[i], args.max_seq))
+        if (i + 1) % 20000 == 0:
+            log(f"tokenized {i+1}/{len(train)}")
+    log(f"pre-tokenize done: {len(encoded)} rows")
+
     started = time.time()
     for step, idxs in enumerate(plan):
         if step < args.start_step:
@@ -135,7 +145,7 @@ def train_one(args, config_name: str, config: dict | None, seed: int,
             micro = idxs[start:start + args.micro_batch]
             items = []
             for idx in micro:
-                item = encode_row(tokenizer, train.iloc[idx], args.max_seq)
+                item = encoded[idx]
                 if item is not None:
                     items.append(item)
             if not items:
@@ -204,7 +214,7 @@ def train_one(args, config_name: str, config: dict | None, seed: int,
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default="/kaggle/input/models/qwen-lm/qwen-3/transformers/4b/1")
-    ap.add_argument("--dataset", choices=("A", "B", "H"), required=True)
+    ap.add_argument("--dataset", choices=("A", "B", "H", "M"), required=True)
     ap.add_argument("--data-root", default="/kaggle/input/tiki-weight-ab-processed")
     ap.add_argument("--out", required=True)
     ap.add_argument("--seed", type=int, default=42)

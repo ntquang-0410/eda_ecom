@@ -38,8 +38,8 @@ CONFIGS = {
     "title_heavy": {"title_1688": 0.30, "attr_1688": 0.30,
                     "desc_1688": 0.15, "tiki": 0.25},
 }
-SYSTEM = ("You are a professional Vietnamese-to-Simplified Chinese e-commerce translator. "
-          "Translate the user text into Simplified Chinese. Preserve numbers, units and brand names. "
+SYSTEM = ("You are a professional Simplified Chinese-to-Vietnamese e-commerce translator. "
+          "Translate the user text into Vietnamese. Preserve numbers, units and brand names. "
           "Return only the translation, no explanation.")
 BUCKETS = (64, 128, 256, 512, 1024, 1280, 1536, 1792, 2048)
 MODEL_PATH = ""
