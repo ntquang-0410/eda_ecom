@@ -118,7 +118,8 @@ launch_train() {
 }
 
 download_ckpt() {
-  local step="$1" path="/content/zhvi/hf/$RUN/step$step"
+  local step="$1"
+  local path="/content/zhvi/hf/$RUN/step$step"
   say "download HF checkpoint step$step"
   rsh "HF_TOKEN=\$(sed -n 's/^HF_TOKEN[[:space:]]*=[[:space:]]*//p' /content/zhvi/.env | tr -d '\r' | xargs) \
     python3 -c \"import os;from huggingface_hub import snapshot_download;snapshot_download('$HF_REPO',repo_type='model',local_dir='/content/zhvi/hf',allow_patterns=['$RUN/step$step/*'],token=os.environ['HF_TOKEN'])\"" || { say "download step$step FAILED"; return 1; }

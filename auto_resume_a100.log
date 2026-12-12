@@ -30,3 +30,12 @@
 [2026-12-12T01:27:50Z] bootstrap: ensure model
 [2026-12-12T01:27:50Z] download Qwen3-4B
 [2026-12-12T01:28:10Z] ckpt download failed
+[2026-12-12T01:29:12Z] trainer STOPPED; latest HF step=350
+[2026-12-12T01:29:12Z] ckpt download failed
+[2026-12-12T01:30:13Z] trainer STOPPED; latest HF step=350
+[2026-12-12T01:30:13Z] ckpt download failed
+[2026-12-12T01:30:25Z] auto-resume start pid=9782
+[2026-12-12T01:30:35Z] auto-resume start pid=9861
+[2026-12-12T01:30:36Z] trainer STOPPED; latest HF step=350
+[2026-12-12T01:30:36Z] download HF checkpoint step350
+[2026-12-12T01:30:37Z] launch train start_step=350 adapter=/content/zhvi/hf/qwen4b_zhvi_s42/step350
