@@ -16,3 +16,9 @@
 [2026-12-11T22:49:34Z] alerts=0 
 [2026-12-11T22:59:34Z] alerts=1 MILESTONE: back-translate H1 xong -> H1_vi_zh_augmented.parquet
 ⚠️ Watchdog A100/API 2026-12-11T22:59:34Z: MILESTONE: back-translate H1 xong -> H1_vi_zh_augmented.parquet; 
+[2026-12-12T01:24:30Z] watchdog start pid=7416
+[2026-12-12T01:24:30Z] alerts=1 A100 SSH/session không phản hồi
+⚠️ Watchdog A100/API 2026-12-12T01:24:30Z: A100 SSH/session không phản hồi; 
+[2026-12-12T01:26:53Z] watchdog start pid=8389
+[2026-12-12T01:26:53Z] alerts=1 A100 trainer STOPPED, chưa có adapter final
+⚠️ Watchdog A100/API 2026-12-12T01:26:53Z: A100 trainer STOPPED, chưa có adapter final; 

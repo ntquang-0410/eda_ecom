@@ -17,3 +17,16 @@
 [2026-12-11T22:39:40Z] RUNNING [22:39:09] natural step 250/1500 min=117.3
 [2026-12-11T22:51:42Z] RUNNING [22:50:59] natural step 275/1500 min=129.1
 [2026-12-11T23:03:43Z] RUNNING [23:02:56] natural step 300/1500 min=141.1
+[2026-12-12T01:24:30Z] auto-resume start pid=7415
+[2026-12-12T01:24:35Z] SSH fail #1
+[2026-12-12T01:25:35Z] RUNNING 0 MiB
+[2026-12-12T01:25:59Z] auto-resume start pid=8049
+[2026-12-12T01:25:59Z] trainer STOPPED; latest HF step=350
+[2026-12-12T01:25:59Z] bootstrap: push bundle
+[2026-12-12T01:27:00Z] trainer STOPPED; latest HF step=350
+[2026-12-12T01:27:00Z] bootstrap: push bundle
+[2026-12-12T01:27:49Z] auto-resume start pid=8812
+[2026-12-12T01:27:49Z] trainer STOPPED; latest HF step=350
+[2026-12-12T01:27:50Z] bootstrap: ensure model
+[2026-12-12T01:27:50Z] download Qwen3-4B
+[2026-12-12T01:28:10Z] ckpt download failed

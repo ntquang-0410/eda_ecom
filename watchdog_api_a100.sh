@@ -22,7 +22,7 @@ while true; do
     fi
   fi
   # A100
-  out=$($SSH colab_a100 'cd /content/zhvi 2>/dev/null || exit 2; pgrep -f train_weight_quota_gpu.py >/dev/null && echo RUNNING || echo STOPPED; stat -c %Y train.log 2>/dev/null; grep -aE "step [0-9]+/" train.log 2>/dev/null | tail -1' 2>/dev/null)
+  out=$($SSH colab_a100 'cd /content/zhvi 2>/dev/null || exit 2; pgrep -f "[t]rain_weight_quota_gpu.py" >/dev/null && echo RUNNING || echo STOPPED; stat -c %Y train.log 2>/dev/null; grep -aE "step [0-9]+/" train.log 2>/dev/null | tail -1' 2>/dev/null)
   rc=$?
   if [ "$rc" -ne 0 ]; then
     alerts+=("A100 SSH/session không phản hồi")

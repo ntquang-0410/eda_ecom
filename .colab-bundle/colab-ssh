@@ -1,0 +1,82 @@
+#!/usr/bin/env bash
+# colab-ssh — ProxyCommand cho ~/.ssh/config (VS Code Remote-SSH dùng).
+#
+# - Session có sẵn: kết nối ngay.
+# - Chưa có: tạo runtime (theo --gpu) rồi kết nối — có lock, chỉ tạo khi
+#   không còn assignment khác, poll `colab sessions` để không bị treo.
+# - Auth hết hạn (OAuth prompt): báo rõ, KHÔNG treo, KHÔNG gọi API tiếp.
+# Cần VS Code: "remote.SSH.connectTimeout": 180
+set -uo pipefail
+
+COLAB="${COLAB_BIN:-$HOME/.local/bin/colab}"
+[ -x "$COLAB" ] || COLAB="$(command -v colab || true)"
+
+name="${1:-}"
+[ -n "$name" ] || { echo "colab-ssh: thiếu tên session" >&2; exit 1; }
+shift
+
+gpu=""
+prev=""
+for a in "$@"; do
+  [ "$prev" = "--gpu" ] && gpu="$a"
+  prev="$a"
+done
+
+auth_hint() {
+  {
+    echo "colab-ssh: phiên đăng nhập Colab CLI đã hết hạn (cần re-auth)."
+    echo "  Chạy:  colab-relogin"
+    echo "  (mở URL được in ra, duyệt quyền, dán authorization code)"
+  } >&2
+}
+
+# 10s: tránh treo nếu CLI chờ OAuth hoặc mạng lỗi
+out=$(timeout 25 "$COLAB" sessions 2>&1)
+rc=$?
+
+if printf '%s' "$out" | grep -qiE "authorization code|To authorize|invalid_rapt"; then
+  auth_hint
+  exit 1
+fi
+if printf '%s\n' "$out" | grep -q "^\[$name\]"; then
+  exec "$COLAB" ssh --proxy-mode -s "$name" "$@"
+fi
+if [ "$rc" = "124" ]; then
+  echo "colab-ssh: 'colab sessions' không phản hồi sau 25s (mạng? IPv6? đăng nhập?)." >&2
+  exit 1
+fi
+
+lock="${XDG_RUNTIME_DIR:-/tmp}/colab-ssh-${name}.lock"
+exec 9>"$lock" || exit 1
+if ! flock -w 170 9; then
+  echo "colab-ssh: tiến trình khác đang tạo session '$name', thử lại sau." >&2
+  exit 1
+fi
+
+# Trong lúc chờ lock, session có thể đã được tạo
+out=$(timeout 25 "$COLAB" sessions 2>&1) || true
+printf '%s' "$out" | grep -qiE "authorization code|To authorize|invalid_rapt" && { auth_hint; exit 1; }
+if printf '%s\n' "$out" | grep -q "^\[$name\]"; then
+  flock -u 9
+  exec "$COLAB" ssh --proxy-mode -s "$name" "$@"
+fi
+
+# Chỉ tạo khi không có assignment khác. Nếu không đọc được -> không tạo.
+active=$(timeout 25 "$COLAB" usage 2>/dev/null \
+  | sed -n 's/.*Active assignments:[[:space:]]*\([0-9]*\).*/\1/p' | head -1)
+if [ -z "${active:-}" ]; then
+  echo "colab-ssh: không đọc được 'colab usage' (mạng/đăng nhập) — không tạo runtime." >&2
+  exit 1
+fi
+if [ "$active" -gt 0 ]; then
+  {
+    echo "colab-ssh: đang có ${active} assignment khác nên KHÔNG tạo thêm '$name'."
+    echo "  Dừng bớt: colab sessions / colab stop -s <tên>"
+    echo "  Hoặc tạo tay: colab new -s $name ${gpu:+--gpu $gpu}"
+  } >&2
+  exit 1
+fi
+
+echo "colab-ssh: chưa có '$name' — để colab ssh tạo runtime (có SSH) ${gpu:+($gpu) }..." >&2
+flock -u 9
+exec "$COLAB" ssh --proxy-mode -s "$name" "$@"

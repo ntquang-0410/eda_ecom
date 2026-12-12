@@ -11,10 +11,42 @@ cd /content/eda_ecom || exit 1
 
 LOG="auto_resume_a100.log"
 CTRL="/tmp/cm-colab-a100"
-BUNDLE="/tmp/zhvi_bundle2.tgz"
+BUNDLE="/content/eda_ecom/.bundle/zhvi_bundle2.tgz"
 HF_REPO="ntquang0410/qwen4b-zh-vi-campaign"
 RUN="qwen4b_zhvi_s42"
 TARGET_STEPS=1500
+COLAB="${COLAB_BIN:-/root/.local/bin/colab}"
+KEYRING_DIR="$HOME/.local/share/python_keyring"
+PERSIST_KEYRING="/content/eda_ecom/.secrets/keyring_pass.cfg"
+
+# Khôi phục token Colab đã persist (nếu /root bị reset)
+mkdir -p "$KEYRING_DIR" /content/eda_ecom/.secrets
+chmod 700 /content/eda_ecom/.secrets 2>/dev/null || true
+if [ ! -s "$KEYRING_DIR/keyring_pass.cfg" ] && [ -s "$PERSIST_KEYRING" ]; then
+  cp "$PERSIST_KEYRING" "$KEYRING_DIR/keyring_pass.cfg"
+  chmod 600 "$KEYRING_DIR/keyring_pass.cfg"
+  echo "[$(date -u +%FT%TZ)] restored keyring from $PERSIST_KEYRING" >>"$LOG"
+fi
+
+PERSIST_BUNDLE="/content/eda_ecom/.colab-bundle"
+# Khôi phục bundle SSH nếu /root bị reset
+if [ ! -x "$HOME/.local/bin/colab-ssh" ] && [ -x "$PERSIST_BUNDLE/colab-ssh" ]; then
+  mkdir -p "$HOME/.local/bin"
+  cp "$PERSIST_BUNDLE/colab-ssh" "$HOME/.local/bin/colab-ssh"
+  cp "$PERSIST_BUNDLE/colab-relogin" "$HOME/.local/bin/colab-relogin" 2>/dev/null || true
+  chmod +x "$HOME/.local/bin/colab-ssh" "$HOME/.local/bin/colab-relogin" 2>/dev/null || true
+fi
+if [ ! -s "$HOME/.ssh/config" ] && [ -s "$PERSIST_BUNDLE/config" ]; then
+  mkdir -p "$HOME/.ssh"
+  cp "$PERSIST_BUNDLE/config" "$HOME/.ssh/config"
+  chmod 600 "$HOME/.ssh/config"
+fi
+if [ ! -x "$HOME/.local/bin/colab" ] && [ -s "$PERSIST_BUNDLE/colab-wrapper" ]; then
+  cp "$PERSIST_BUNDLE/colab-wrapper" "$HOME/.local/bin/colab"
+  chmod +x "$HOME/.local/bin/colab"
+fi
+[ -x "$COLAB" ] || COLAB="$(command -v colab || true)"
+
 SSH_BASE=(ssh -F /root/colab-bundle/config -o BatchMode=yes -o ClearAllForwardings=yes
           -o ConnectTimeout=20 -o ControlPath="$CTRL" -o ProxyCommand=none)
 
@@ -38,6 +70,7 @@ PY
 start_master() {
   ssh -O exit -o ControlPath="$CTRL" colab_a100 >/dev/null 2>&1 || true
   rm -f "$CTRL"
+  sleep 3
   nohup ssh -F /root/colab-bundle/config -o BatchMode=yes -o ClearAllForwardings=yes \
     -o ControlMaster=yes -o ControlPath="$CTRL" -o ControlPersist=yes \
     -o ServerAliveInterval=30 -N colab_a100 >/tmp/colab_a100_master.log 2>&1 &
@@ -99,8 +132,8 @@ download_ckpt() {
 recover_session() {
   # Ưu tiên kiểm tra trainer qua colab exec (không cần SSH) trước khi stop.
   local st="unknown"
-  printf 'import subprocess\nprint(subprocess.run("pgrep -f train_weight_quota_gpu.py >/dev/null && echo RUNNING || echo STOPPED",shell=True,capture_output=True,text=True).stdout.strip())\n' > /tmp/check_train_status.py
-  st=$(timeout 120 colab exec -s colab_a100 -f /tmp/check_train_status.py --timeout 90 2>/dev/null | tail -1)
+  printf 'import subprocess\nprint(subprocess.run("pgrep -f '[t]rain_weight_quota_gpu.py' >/dev/null && echo RUNNING || echo STOPPED",shell=True,capture_output=True,text=True).stdout.strip())\n' > /tmp/check_train_status.py
+  st=$(timeout 120 "$COLAB" exec -s colab_a100 -f /tmp/check_train_status.py --timeout 90 2>/dev/null | tail -1)
   say "recover: colab exec trainer=$st"
   if [ "$st" = "RUNNING" ]; then
     # Runtime còn sống, chỉ SSH/proxy hỏng -> KHÔNG stop. Dọn proxy cũ rồi nối lại.
@@ -117,16 +150,16 @@ recover_session() {
   ssh -O exit -o ControlPath="$CTRL" colab_a100 >/dev/null 2>&1 || true
   rm -f "$CTRL"
   local bal
-  bal=$(timeout 40 colab usage 2>/dev/null | sed -n 's/.*Current balance:[[:space:]]*\([0-9.]*\).*/\1/p' | head -1)
+  bal=$(timeout 40 "$COLAB" usage 2>/dev/null | sed -n 's/.*Current balance:[[:space:]]*\([0-9.]*\).*/\1/p' | head -1)
   say "Colab balance=${bal:-unknown} CU"
   if [ -n "${bal:-}" ] && awk "BEGIN{exit !($bal < 20)}"; then
     say "QUOTA_ALERT: balance thấp (${bal} CU) — tạm dừng tạo session 30 phút"
     sleep 1800
     return 1
   fi
-  timeout 120 colab stop -s colab_a100 >/dev/null 2>&1 || true
+  timeout 120 "$COLAB" stop -s colab_a100 >/dev/null 2>&1 || true
   sleep 5
-  timeout 420 colab new -s colab_a100 --gpu A100 > /tmp/colab_new.out 2>&1
+  timeout 420 "$COLAB" new -s colab_a100 --gpu A100 > /tmp/colab_new.out 2>&1
   local newrc=$?
   cat /tmp/colab_new.out >>"$LOG"
   if [ "$newrc" -ne 0 ]; then
@@ -158,7 +191,7 @@ recover_session() {
 say "auto-resume start pid=$$"
 
 eval_done() { rsh 'test -f /content/zhvi/runs/zhvi_eval/score_report.json' >/dev/null 2>&1; }
-eval_running() { rsh 'pgrep -f eval_zh_vi_campaign.sh >/dev/null 2>&1' >/dev/null 2>&1; }
+eval_running() { rsh "pgrep -f '[e]val_zh_vi_campaign.sh' >/dev/null 2>&1" >/dev/null 2>&1; }
 pull_eval() {
   mkdir -p reports/zhvi_eval
   scp -F /root/colab-bundle/config -o BatchMode=yes -o ClearAllForwardings=yes \
@@ -172,10 +205,15 @@ run_eval() {
 
 fails=0
 while true; do
+  # persist token Colab (token có thể được refresh)
+  if [ -s "$KEYRING_DIR/keyring_pass.cfg" ]; then
+    cp -f "$KEYRING_DIR/keyring_pass.cfg" "$PERSIST_KEYRING" 2>/dev/null || true
+    chmod 600 "$PERSIST_KEYRING" 2>/dev/null || true
+  fi
   if ! ssh -O check -o ControlPath="$CTRL" colab_a100 >/dev/null 2>&1; then
     start_master
   fi
-  out=$(rsh 'cd /content/zhvi 2>/dev/null || exit 3; pgrep -f train_weight_quota_gpu.py >/dev/null && echo RUNNING || echo STOPPED; grep -aE "step [0-9]+/" train.log 2>/dev/null | tail -1; test -d runs/qwen4b_zhvi_s42/adapter_natural_seed42 && echo DONE || true; nvidia-smi --query-gpu=memory.used --format=csv,noheader 2>/dev/null | head -1' 2>/dev/null)
+  out=$(rsh 'mkdir -p /content/zhvi && cd /content/zhvi || exit 3; pgrep -f "[t]rain_weight_quota_gpu.py" >/dev/null && echo RUNNING || echo STOPPED; grep -aE "step [0-9]+/" train.log 2>/dev/null | tail -1; test -d runs/qwen4b_zhvi_s42/adapter_natural_seed42 && echo DONE || true; nvidia-smi --query-gpu=memory.used --format=csv,noheader 2>/dev/null | head -1' 2>/dev/null)
   rc=$?
   if [ "$rc" -ne 0 ]; then
     fails=$((fails + 1))
@@ -213,6 +251,13 @@ while true; do
     if eval_done; then pull_eval; say "đạt $TARGET_STEPS step + eval xong -> stop"; break; fi
     if eval_running; then say "đạt $TARGET_STEPS step, eval đang chạy"; sleep 120; continue; fi
     run_eval; sleep 120; continue
+  fi
+  # bootstrap runtime mới/trống
+  if ! rsh 'test -d /content/zhvi/data/zhvi_root' >/dev/null 2>&1; then
+    say "bootstrap: push bundle"; if ! push_bundle; then say "bootstrap: push_bundle FAILED"; sleep 60; continue; fi
+  fi
+  if ! rsh 'test -f /content/zhvi/Qwen3-4B/config.json' >/dev/null 2>&1; then
+    say "bootstrap: ensure model"; if ! ensure_model; then say "bootstrap: ensure_model FAILED"; sleep 60; continue; fi
   fi
   adapter=""
   if [ "${n:-0}" -gt 0 ]; then
