@@ -41,3 +41,4 @@
 [2026-12-12T01:30:37Z] launch train start_step=350 adapter=/content/zhvi/hf/qwen4b_zhvi_s42/step350
 [2026-12-12T02:48:08Z] auto-resume start pid=29963
 [2026-12-12T02:48:09Z] RUNNING [02:43:02] natural step 500/1500 min=69.5
+[2026-12-12T02:56:09Z] RUNNING [02:54:56] natural step 525/1500 min=81.3
