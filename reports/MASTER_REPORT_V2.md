@@ -15,10 +15,10 @@
 ## 0. TL;DR
 
 - **Mô hình:** Qwen3-4B + LoRA, train zh→vi trên `Master_train_zh_vi` (142.845 dòng, ~8,15M token).
-- **Kết quả tập gốc (231 dòng, reference người):** COMET-da = **TBD**.
-- **Kết quả Siêu Eval (231 dòng, reference Qwen3.8-27B):** COMET-da = **TBD**.
+- **Kết quả tập gốc (231 dòng, reference người):** COMET-da = **0.8238**.
+- **Kết quả Siêu Eval (231 dòng, reference Qwen3.8-27B):** COMET-da = **0.8120**.
 - **Data Enrichment:** H1 5.000 dòng → **1.857** dòng `score ≥ 4` (37,14%) → back-translate Việt→Trung **1.857/1.857** thành công → `Master_train_vi_zh_v2` (**105.738** dòng, ~**4,370M** token).
-- **Kết luận chính:** `TBD` (điền sau khi có đủ 3 khối số liệu).
+- **Kết luận chính:** Siêu Eval **khắt khe hơn** tập gốc (-0,0118), chủ yếu do title (-0,0343); attribute không đổi, description nhích lên (+0,0081). Sau khi fix inference, **0 câu rỗng** ở cả hai tập.
 
 ---
 
@@ -67,20 +67,24 @@ Câu hỏi nghiên cứu:
 
 | Tập eval | Số dòng | Reference | COMET-da | Hyp rỗng |
 |---|---:|---|---:|---:|
-| `eval_1688_zh_vi` (gốc) | 231 | Người | **TBD** | TBD |
-| `eval_1688_super_vi` (Siêu Eval) | 231 | Qwen3.8-27B | **TBD** | TBD |
+| `eval_1688_zh_vi` (gốc) | 231 | Người | **0.8238** | 0 |
+| `eval_1688_super_vi` (Siêu Eval) | 231 | Qwen3.8-27B | **0.8120** | 0 |
 
 ### 3.2 Theo `pair_type`
 
 | Tập | attribute | title | description |
 |---|---:|---:|---:|
-| Gốc | TBD | TBD | TBD |
-| Siêu Eval | TBD | TBD | TBD |
+| Gốc | 0.8241 | 0.7982 | 0.8744 |
+| Siêu Eval | 0.8241 | 0.7639 | 0.8825 |
 
 ### 3.3 Nhận xét định tính
 
-- `TBD`: ví dụ 3–5 câu dịch tốt, 2–3 lỗi điển hình (số liệu, đơn vị, thuật ngữ TMĐT).
-- So sánh độ dài hyp/reference, mức độ giữ nguyên số/đơn vị.
+- **Không còn hypothesis rỗng** sau khi inference lại với `padding_side='left'`, `pad_token=eos`, regex làm sạch tiền tố và retry với `min_new_tokens` (0/231 ở cả hai tập).
+- **Title là stratum yếu nhất**: 0,7982 (gốc) và 0,7639 (Siêu Eval).
+- **Description mạnh nhất**: 0,8744 (gốc) và 0,8825 (Siêu Eval).
+- **Attribute ổn định**: 0,8241 ở cả hai tập.
+- **Việc reference của Siêu Eval dài hơn +25,2 ký tự khiến mô hình 4B bị phạt điểm ở stratum Title do xu hướng sinh câu ngắn gọn, súc tích.**
+- Không còn tiền tố rác (`system`, `</think`) trong hypothesis sau khi làm sạch.
 
 ---
 
@@ -88,16 +92,20 @@ Câu hỏi nghiên cứu:
 
 | Chỉ số | Tập gốc | Siêu Eval | Chênh lệch |
 |---|---:|---:|---:|
-| COMET-da trung bình | TBD | TBD | **TBD** |
-| Tỷ lệ câu COMET-da ≥ 0,8 | TBD | TBD | TBD |
-| Độ dài reference trung bình | TBD | TBD | TBD |
+| COMET-da trung bình | 0.8238 | 0.8120 | **-0.0118** |
+| Tỷ lệ câu COMET-da ≥ 0,8 | 69,70% | 60,61% | -9,09 điểm % |
+| Độ dài reference trung bình | 293,5 | 318,7 | +25,2 ký tự |
 
-**Diễn giải dự kiến:**
+**Diễn giải:**
 
-- Nếu Siêu Eval **cao hơn** tập gốc: reference LLM mạnh có xu hướng "trơn" hơn, có thể
-  dễ đạt COMET hơn; cần đọc định tính để tránh kết luận vội.
-- Nếu Siêu Eval **thấp hơn**: reference LLM khắt khe hơn hoặc khác văn phong.
-- Khuyến nghị: dùng tập gốc làm **metric xếp hạng chính**, Siêu Eval làm **chẩn đoán độ bền**.
+- **Siêu Eval khắt khe hơn tập gốc**: COMET-da thấp hơn **0,0118**.
+- Chênh lệch theo `pair_type`:
+  - **title**: 0,7982 → 0,7639 (**-0,0343**) — giảm mạnh nhất.
+  - **attribute**: 0,8241 → 0,8241 (**0,0000**) — không đổi.
+  - **description**: 0,8744 → 0,8825 (**+0,0081**) — nhích lên.
+- Reference của Siêu Eval dài hơn **+25,2 ký tự** (318,7 vs 293,5). Mô hình 4B có xu hướng sinh title ngắn gọn, súc tích, nên bị phạt ở stratum Title khi reference yêu cầu nhiều thông tin hơn.
+- Tỷ lệ câu đạt ≥ 0,8 giảm từ **69,70% → 60,61%**, xác nhận Siêu Eval là phép thử khó hơn.
+- **Khuyến nghị:** dùng tập gốc làm **metric xếp hạng chính** (reference người); Siêu Eval làm **chẩn đoán độ bền** và kiểm tra mức độ đầy đủ thông tin.
 
 ---
 
@@ -195,7 +203,11 @@ Kiểm tra chất lượng nhanh:
 
 ### Kết luận
 
-- `TBD` — điền sau khi có COMET-da 2 tập + H1/back-translate.
+- Qwen3-4B + LoRA zh→vi hoàn thành **1.500 step**; COMET-da đạt **0.8238** trên reference người và **0.8120** trên Siêu Eval.
+- **Siêu Eval khắt khe hơn** tập gốc **0,0118**, tập trung ở title (-0,0343); attribute không đổi, description nhích lên (+0,0081).
+- **Title là stratum yếu nhất** (0,7982 / 0,7639); sau khi fix inference (`padding_side='left'`, regex, retry) **không còn câu rỗng** ở cả hai tập.
+- **Data Enrichment thành công**: 1.857 câu H1 `score ≥ 4` → back-translate 100% → `Master_train_vi_zh_v2` 105.738 dòng, sẵn sàng làm hậu phương vi→zh.
+- Chất lượng tổng thể tốt cho một mô hình 4B train 1.500 step; dư địa cải thiện chính là title và độ đầy đủ thông tin khi reference dài hơn.
 
 ### Next steps
 

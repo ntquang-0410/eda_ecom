@@ -1,0 +1,36 @@
+#!/usr/bin/env bash
+# Đăng nhập Colab CLI.
+#   colab-relogin          # đăng nhập nếu cần; nếu token còn hạn thì chỉ in usage
+#   colab-relogin --force  # xoá token (file + keyring) rồi đăng nhập lại
+set -uo pipefail
+
+COLAB="${COLAB_BIN:-$HOME/.local/bin/colab}"
+[ -x "$COLAB" ] || COLAB="$(command -v colab || true)"
+[ -n "$COLAB" ] || { echo "colab-relogin: không tìm thấy colab CLI" >&2; exit 1; }
+
+if [ "${1:-}" = "--force" ] || [ "${1:-}" = "-f" ]; then
+  rm -f "$HOME/.config/colab-cli/token.json"
+  # Token có thể nằm trong keyring hệ thống (SecretService) hoặc keyring file
+  python3 - <<'PY' 2>/dev/null || true
+import keyring
+for svc in ("google-colab-cli", "colab-cli", "google-colab"):
+    try:
+        keyring.delete_password(svc, "oauth_token")
+        print(f"[colab-relogin] đã xoá token keyring: {svc}")
+    except Exception:
+        pass
+PY
+  rm -f "$HOME/.local/share/python_keyring/keyring_pass.cfg"
+  echo "[colab-relogin] đã xoá token cũ — sẽ yêu cầu đăng nhập lại."
+fi
+
+tmp=$(mktemp)
+"$COLAB" usage 2>&1 | tee "$tmp"
+rc=${PIPESTATUS[0]}
+
+if [ "$rc" -eq 0 ] && ! grep -qiE "authorization code|To authorize" "$tmp"; then
+  echo
+  echo "[colab-relogin] Bạn ĐÃ đăng nhập sẵn — không cần re-auth."
+  echo "               Muốn đăng nhập lại/đổi tài khoản: colab-relogin --force"
+fi
+rm -f "$tmp"

@@ -1,0 +1,83 @@
+{
+  "generated_at": "2026-12-12T15:35:46Z",
+  "policy": "All adapter checkpoints are retained; no deletion.",
+  "zh_vi_campaign": {
+    "repo": "ntquang0410/qwen4b-zh-vi-campaign",
+    "base_model": "Qwen/Qwen3-4B",
+    "direction": "zh->vi",
+    "seed": 42,
+    "steps": [
+      50,
+      100,
+      150,
+      200,
+      250,
+      300,
+      350,
+      400,
+      450,
+      500,
+      550,
+      600,
+      650,
+      700,
+      750,
+      800,
+      850,
+      900,
+      950,
+      1000,
+      1050,
+      1100,
+      1150,
+      1200,
+      1250,
+      1300,
+      1350,
+      1400,
+      1450,
+      1500
+    ],
+    "n_step_checkpoints": 30,
+    "final_hf_path": "qwen4b_zhvi_s42/adapter_final",
+    "local_copy": "/content/eda_ecom/adapters/qwen4b_zhvi_s42_hf",
+    "local_final_copy": "/content/eda_ecom/adapters/qwen4b_zhvi_s42_final",
+    "final_size_bytes": 132187888,
+    "final_sha256": "5fc4b393e3bcbecb5ae4acac0e5d84987ce3bec119e31b02fef220539c6a69f0"
+  },
+  "legacy_vi_zh": {
+    "repo": "ntquang0410/qwen4b-tiki-campaign-1792",
+    "adapters": [
+      "legacy/qwen4b_a_natural_s42",
+      "legacy/qwen4b_b_balanced_s123",
+      "legacy/qwen8b_a_natural_s42",
+      "legacy/qwen8b_b_balanced_s42"
+    ]
+  },
+  "tiki_campaign": {
+    "repo": "ntquang0410/qwen4b-tiki-campaign-1792",
+    "adapters": [
+      "qwen4b_a_s42/final",
+      "qwen4b_a_s123/final",
+      "qwen4b_a_s2024/final",
+      "qwen4b_b_s42/final",
+      "qwen4b_b_s123/final",
+      "qwen4b_b_s2024/final"
+    ]
+  },
+  "nllb_campaign": {
+    "repo": "ntquang0410/nllb-tiki-campaign-1792",
+    "adapters": [
+      "nllb_a_s42/final",
+      "nllb_a_s123/final",
+      "nllb_a_s2024/final",
+      "nllb_a_s2025/final",
+      "nllb_a_s7/final",
+      "nllb_b_s42/final",
+      "nllb_b_s123/final",
+      "nllb_b_s2024/final",
+      "nllb_b_s2025/final",
+      "nllb_b_s7/final"
+    ]
+  }
+}

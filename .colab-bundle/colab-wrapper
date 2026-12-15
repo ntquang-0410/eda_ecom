@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+export PYTHONPATH="/root/.local/share/colab-cli-ipv4${PYTHONPATH:+:$PYTHONPATH}"
+export PYTHON_KEYRING_BACKEND=keyrings.alt.file.PlaintextKeyring
+exec /usr/local/bin/colab "$@"

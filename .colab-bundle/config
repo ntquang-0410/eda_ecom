@@ -1,0 +1,65 @@
+# ~/.ssh/config — Colab runtimes
+#
+# Quy uoc: Host "colab_<ten>" <-> session Colab ten "colab_<ten>"
+#   ssh colab_cpu    -> session colab_cpu  (CPU, khong xin GPU)
+#   ssh colab_a100   -> session colab_a100 (A100)
+#   ssh colab_t4     -> session colab_t4   (T4)
+#
+# ProxyCommand dung ~/.local/bin/colab-ssh: chi ket noi khi session ton tai,
+# tu tao runtime neu thieu (co lock + kiem tra assignment), va bao ro khi
+# auth het han (chay: colab-relogin).
+#
+# Luu y: LocalForward 49375 chi mo duoc 1 ket noi tai mot thoi diem
+# (moi lan chi chay 1 session nen cac host dung chung).
+
+Host colab_cpu
+  HostName localhost
+  User root
+  ProxyCommand ~/.local/bin/colab-ssh colab_cpu
+  LocalForward 127.0.0.1:49375 127.0.0.1:49374
+  StrictHostKeyChecking no
+  UserKnownHostsFile /dev/null
+  ServerAliveInterval 30
+  ServerAliveCountMax 4
+
+Host colab_a100
+  HostName localhost
+  User root
+  ProxyCommand ~/.local/bin/colab-ssh colab_a100 --gpu A100
+  LocalForward 127.0.0.1:49375 127.0.0.1:49374
+  StrictHostKeyChecking no
+  UserKnownHostsFile /dev/null
+  ServerAliveInterval 30
+  ServerAliveCountMax 4
+
+Host colab_t4
+  HostName localhost
+  User root
+  ProxyCommand ~/.local/bin/colab-ssh colab_t4 --gpu T4
+  LocalForward 127.0.0.1:49375 127.0.0.1:49374
+  StrictHostKeyChecking no
+  UserKnownHostsFile /dev/null
+  ServerAliveInterval 30
+  ServerAliveCountMax 4
+
+Host do-mi300x
+    HostName 134.199.206.176
+    User root
+    IdentityFile ~/.ssh/do_mi300x
+    IdentitiesOnly yes
+    ServerAliveInterval 30
+    ServerAliveCountMax 5
+    TCPKeepAlive yes
+    # OpenCode server
+    LocalForward 4096 127.0.0.1:4096
+    # AMD GPU metrics exporter (http://127.0.0.1:5000/metrics)
+    LocalForward 5000 127.0.0.1:5000
+    # TensorBoard theo dõi loss & tiến trình train (http://127.0.0.1:6006)
+    LocalForward 6006 127.0.0.1:6006
+    # Jupyter Lab (nếu dùng để chạy/kiểm tra notebook)
+    LocalForward 8888 127.0.0.1:8888
+    ExitOnForwardFailure yes
+    # Tái sử dụng 1 kết nối để giảm số lần mở TCP (tránh bị rate-limit)
+    ControlMaster auto
+    ControlPath ~/.ssh/cm-%r@%h:%p
+    ControlPersist 5m
