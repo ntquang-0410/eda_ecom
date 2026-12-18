@@ -169,6 +169,9 @@ async def proxy(path: str, request: Request):
     body = await request.body()
     headers = {k: v for k, v in request.headers.items()
                if k.lower() not in ("host", "content-length")}
+    clean_path = path.replace("//", "/").strip("/")
+    if request.method == "POST" and clean_path in ("v1", "chat/completions", "v1/chat/completions"):
+        path = "v1/chat/completions"
     url = f"{UP}/{path}"
     async with httpx.AsyncClient(timeout=300) as client:
         if request.method == "POST" and path == "v1/chat/completions":

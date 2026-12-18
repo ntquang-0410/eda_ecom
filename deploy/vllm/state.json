@@ -1,14 +1,18 @@
 {
-  "saved_at": "2026-12-12T18:10:00Z",
-  "public_url": "https://sensitivity-result-uniprotkb-mind.trycloudflare.com",
+  "saved_at": "2026-12-18T04:05:00Z",
+  "server": {
+    "gpu": "NVIDIA L4 23GB",
+    "runtime": "Colab current session"
+  },
+  "public_url": "https://maternity-mime-participate-pearl.trycloudflare.com",
   "ports": {
     "proxy": 8000,
     "vllm": 8001
   },
   "pids": {
-    "vllm": 18064,
-    "proxy": 22940,
-    "cloudflared": 3424
+    "vllm": 14913,
+    "proxy": 19716,
+    "cloudflared": 16870
   },
   "model": {
     "base_model": "Qwen/Qwen3-4B",

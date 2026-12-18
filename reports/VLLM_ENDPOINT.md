@@ -18,24 +18,24 @@ localhost:8001  — vLLM OpenAI server
   │  - base: Qwen/Qwen3-4B
   │  - LoRA: zh-vi (adapter_natural_seed42)
   ▼
-A100 40GB
+Colab L4 23GB
 ```
 
 ## Trạng thái hiện tại (snapshot)
 
 | Mục | Giá trị |
 |---|---|
-| Public URL | `https://sensitivity-result-uniprotkb-mind.trycloudflare.com` |
+| Public URL | `https://maternity-mime-participate-pearl.trycloudflare.com` |
 | Endpoint | `/v1/chat/completions` |
 | Model | `zh-vi` |
 | Proxy | port **8000** |
 | vLLM | port **8001** |
-| vLLM PID | 18064 |
-| Proxy PID | 22940 |
-| cloudflared PID | 3424 |
-| GPU | ~34.4 GB / 40 GB |
+| vLLM PID | 14913 |
+| Proxy PID | 16842 |
+| cloudflared PID | 16870 |
+| GPU | ~18.6 GB / 23 GB |
 
-> URL Quick Tunnel chỉ sống theo session A100. Nếu session bị thu hồi, chạy lại
+> URL Quick Tunnel chỉ sống theo session Colab. Nếu session bị thu hồi, chạy lại
 > `setup.sh` hoặc `start_vllm.sh` + `start_tunnel.sh` để lấy URL mới.
 
 ## Cài đặt từ đầu
@@ -102,7 +102,7 @@ curl "$URL/v1/chat/completions" \
 ```python
 from openai import OpenAI
 
-client = OpenAI(base_url="https://sensitivity-result-uniprotkb-mind.trycloudflare.com/v1",
+client = OpenAI(base_url="https://maternity-mime-participate-pearl.trycloudflare.com/v1",
                 api_key="dummy")
 resp = client.chat.completions.create(
     model="zh-vi",
