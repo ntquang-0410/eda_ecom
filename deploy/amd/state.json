@@ -1,0 +1,13 @@
+{
+  "endpoint": "http://165.245.128.151:8000/v1",
+  "model": "zh-vi",
+  "api_key_file": "/shared-docker/api_key.txt",
+  "gpu": "AMD Instinct MI300X VF (gfx942, 196288 MB)",
+  "container": "rocm",
+  "server_pid": "729",
+  "paths": {
+    "base_model": "/shared-docker/models/Qwen3-4B",
+    "adapter": "/shared-docker/adapters/adapter_natural_seed42",
+    "server": "/shared-docker/zhvi_server.py"
+  }
+}
